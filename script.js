@@ -117,6 +117,12 @@ function formatDay(timestamp, timezoneOffset) {
   }).format(date);
 }
 
+function localDateKey(timestamp, timezoneOffset, daysAhead = 0) {
+  const date = new Date((timestamp + timezoneOffset) * 1000);
+  date.setUTCDate(date.getUTCDate() + daysAhead);
+  return `${date.getUTCFullYear()}-${date.getUTCMonth()}-${date.getUTCDate()}`;
+}
+
 function startLocalClock(offset) {
   currentTimezoneOffset = offset;
   clearInterval(localClockTimer);
@@ -900,6 +906,10 @@ function appendAssistantMessage(role, text) {
 }
 
 function localWeatherGuideAnswer(question) {
+  const query = question.toLowerCase();
+  if (/\b(news|headline|stock|stocks|market|gold|world event)\b/.test(query)) {
+    return "I’m the free, local Weather Guide, so I can’t generate live news or market answers. Open the Live briefing section for current publisher links and topic filters.";
+  }
   if (
     !latestCurrentWeather
     || !latestForecastData?.list?.length
@@ -909,18 +919,30 @@ function localWeatherGuideAnswer(question) {
     return "I’m still waiting for the weather to load. Try again once the current conditions appear.";
   }
 
-  const query = question.toLowerCase();
   const current = latestCurrentWeather;
   const city = currentLocation.name;
   const condition = current.weather[0].description;
   const currentTemp = temp(current.main.temp);
   const feelsLike = temp(current.main.feels_like);
   const hours = latestForecastData.list.slice(0, 8);
-  const peakRain = hours.reduce((best, item) => item.pop > best.pop ? item : best, hours[0]);
-  const dryWindow = hours.reduce((best, item) => item.pop < best.pop ? item : best, hours[0]);
-  const lowTemp = Math.min(...hours.map((item) => item.main.temp));
-  const highTemp = Math.max(...hours.map((item) => item.main.temp));
+  const forecastDayOffset = /\btomorrow\b/.test(query) ? 1 : /\btoday\b/.test(query) ? 0 : null;
+  const forecastPeriods = forecastDayOffset === null
+    ? hours
+    : latestForecastData.list.filter((item) =>
+      localDateKey(item.dt, latestForecastData.city.timezone)
+      === localDateKey(current.dt, current.timezone, forecastDayOffset)
+    );
+  if (!forecastPeriods.length) return "That day’s forecast isn’t available yet. Try again after the forecast refreshes.";
+  const peakRain = forecastPeriods.reduce((best, item) => item.pop > best.pop ? item : best, forecastPeriods[0]);
+  const dryWindow = forecastPeriods.reduce((best, item) => item.pop < best.pop ? item : best, forecastPeriods[0]);
+  const lowTemp = Math.min(...forecastPeriods.map((item) => item.main.temp));
+  const highTemp = Math.max(...forecastPeriods.map((item) => item.main.temp));
   const rainPercent = Math.round(peakRain.pop * 100);
+  const forecastLabel = forecastDayOffset === 1
+    ? "tomorrow"
+    : forecastDayOffset === 0
+      ? "the rest of today"
+      : "the next 24 hours";
   const airIndex = latestAirQuality.list[0].main.aqi;
   const airLevel = AQI[airIndex - 1];
   const windKmh = unit === "metric" ? current.wind.speed * 3.6 : current.wind.speed * 1.60934;
@@ -928,24 +950,26 @@ function localWeatherGuideAnswer(question) {
   const updated = formatTime(current.dt, current.timezone);
   const snapshot = `${city}: ${condition}, ${currentTemp} (feels like ${feelsLike}).`;
 
-  if (/\b(news|headline|stock|stocks|market|gold|world event)\b/.test(query)) {
-    return "I’m the free, local Weather Guide, so I can’t generate live news or market answers. Open the Live briefing section for current publisher links and topic filters.";
-  }
   if (/\b(umbrella|rain|raincoat|precipitation|precip)\b/.test(query)) {
     const outlook = rainPercent >= 30
       ? `Rain is possible, with a peak chance of ${rainPercent}% around ${formatHour(peakRain.dt, latestForecastData.city.timezone)}. Carrying an umbrella is a sensible precaution.`
-      : `The highest rain chance in the next 24 hours is ${rainPercent}%, around ${formatHour(peakRain.dt, latestForecastData.city.timezone)}. Rain risk looks low.`;
-    return `${outlook}\n\nWhy: I checked the next eight forecast periods for ${city}. Updated ${updated} local time.`;
+      : `The highest rain chance ${forecastLabel} is ${rainPercent}%, around ${formatHour(peakRain.dt, latestForecastData.city.timezone)}. Rain risk looks low.`;
+    return `${outlook}\n\nWhy: I checked the forecast for ${forecastLabel} in ${city}. Updated ${updated} local time.`;
   }
   if (/\b(wear|clothes|clothing|outfit|dress)\b/.test(query)) {
-    const feelsLikeC = unit === "metric" ? current.main.feels_like : (current.main.feels_like - 32) * 5 / 9;
+    const forecastMidpoint = (lowTemp + highTemp) / 2;
+    const adviceTemperature = forecastDayOffset === null ? current.main.feels_like : forecastMidpoint;
+    const feelsLikeC = unit === "metric" ? adviceTemperature : (adviceTemperature - 32) * 5 / 9;
     let suggestion = "A comfortable outfit with an optional light layer should work.";
     if (feelsLikeC >= 29) suggestion = "Choose light, breathable clothing and take shade and water breaks.";
     else if (feelsLikeC <= 7) suggestion = "Wear a warm jacket and cover exposed skin.";
     else if (feelsLikeC <= 14) suggestion = "Bring a light-to-medium jacket for comfort.";
     if (rainPercent >= 40) suggestion += " Add a rain layer or umbrella; showers are possible.";
     if (windKmh >= 35) suggestion += " A wind-resistant outer layer may help.";
-    return `${suggestion}\n\nWhy: ${snapshot} The next 24-hour range is ${temp(lowTemp)} to ${temp(highTemp)}.`;
+    const reason = forecastDayOffset === null
+      ? `${snapshot} The next 24-hour range is ${temp(lowTemp)} to ${temp(highTemp)}.`
+      : `The forecast for ${forecastLabel} is ${temp(lowTemp)} to ${temp(highTemp)}.`;
+    return `${suggestion}\n\nWhy: ${reason}`;
   }
   if (/\b(air quality|aqi|pollution|pm2\.?5|pm10|ozone)\b/.test(query)) {
     return `Air quality in ${city} is rated ${airLevel.title} (AQI ${airIndex}/5). ${airLevel.description}\n\nWhy: this rating comes from the latest air-quality reading loaded by the app. It is general guidance, not medical advice.`;
@@ -979,10 +1003,10 @@ function localWeatherGuideAnswer(question) {
       : rainPercent >= 35 || airIndex >= 3
         ? "A short outdoor plan may work with a little preparation"
         : "Conditions look broadly favorable for a short outdoor plan";
-    return `${rating} in ${city}. The driest forecast period is around ${formatHour(dryWindow.dt, latestForecastData.city.timezone)} (${Math.round(dryWindow.pop * 100)}% rain chance). Air quality is ${airLevel.title} (AQI ${airIndex}/5), and current wind is ${windDescription}.\n\nWhy: I combine the next 24 hours of rain chances with current wind and the latest air-quality reading.`;
+    return `${rating} in ${city}. The driest forecast period for ${forecastLabel} is around ${formatHour(dryWindow.dt, latestForecastData.city.timezone)} (${Math.round(dryWindow.pop * 100)}% rain chance). Air quality is ${airLevel.title} (AQI ${airIndex}/5), and current wind is ${windDescription}.\n\nWhy: I combine the selected forecast periods with current wind and the latest air-quality reading.`;
   }
   if (/\b(forecast|today|tomorrow|weather|temperature|temp|cold|hot|conditions)\b/.test(query)) {
-    return `${snapshot}\n\nOver the next 24 hours, temperatures range from ${temp(lowTemp)} to ${temp(highTemp)}. Peak rain chance is ${rainPercent}% around ${formatHour(peakRain.dt, latestForecastData.city.timezone)}. Air quality is ${airLevel.title} (AQI ${airIndex}/5). Updated ${updated} local time.`;
+    return `${snapshot}\n\nFor ${forecastLabel}, temperatures range from ${temp(lowTemp)} to ${temp(highTemp)}. Peak rain chance is ${rainPercent}% around ${formatHour(peakRain.dt, latestForecastData.city.timezone)}. Current air quality is ${airLevel.title} (AQI ${airIndex}/5). Updated ${updated} local time.`;
   }
   return "I can help with your current conditions, forecast, rain and umbrella planning, clothing, outdoor plans, wind, air quality, visibility, humidity, pressure, sunrise, and sunset. For live headlines, use the Live briefing section.";
 }
