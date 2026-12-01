@@ -656,6 +656,16 @@ button { cursor: pointer; }
   animation: assistant-glow 3s ease-in-out infinite;
 }
 .assistant-launcher svg { width: 18px; fill: currentColor; }
+.app-footer {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 0 4px;
+  color: var(--muted);
+  font-size: .78rem;
+}
+.app-footer a { color: inherit; }
+.app-footer a:hover { color: var(--ink); }
 .assistant-panel[hidden] { display: none; }
 .assistant-panel {
   position: fixed;

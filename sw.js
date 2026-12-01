@@ -1,5 +1,15 @@
-const CACHE_NAME = "atmos-weather-v7";
-const APP_ASSETS = ["./", "./index.html", "./style.css", "./script.js", "./manifest.webmanifest", "./news.json"];
+const CACHE_NAME = "atmos-weather-v8";
+const APP_ASSETS = [
+  "./",
+  "./index.html",
+  "./privacy.html",
+  "./terms.html",
+  "./style.css",
+  "./script.js",
+  "./manifest.webmanifest",
+  "./news.json",
+  "./icons/atmos-icon.svg",
+];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_ASSETS)));

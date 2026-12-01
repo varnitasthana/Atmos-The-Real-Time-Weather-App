@@ -7,5 +7,26 @@
   "display": "standalone",
   "background_color": "#0b131f",
   "theme_color": "#09111f",
-  "icons": []
+  "icons": [
+    {
+      "src": "./icons/atmos-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/atmos-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/atmos-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "orientation": "portrait-primary",
+  "categories": ["weather", "news", "utilities"]
 }
