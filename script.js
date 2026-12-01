@@ -2,6 +2,26 @@ const API_KEY = "0c7957cac0080768dfbe57fcb8c2b2f0";
 const BASE_URL = "https://api.openweathermap.org";
 const FAVORITES_KEY = "atmos-favorites";
 const UNIT_KEY = "atmos-unit";
+const NEWS_COUNTRY_KEY = "atmos-news-country";
+const NEWS_CACHE_TTL = 15 * 60 * 1000;
+const NEWS_TOPICS = [
+  { id: "weather", label: "Weather", query: (region, city) => `${city} weather forecast ${region.name}` },
+  { id: "country", label: "Country news", query: (region) => `${region.name} latest news` },
+  { id: "stocks", label: "Stock markets", query: (region) => `${region.name} stock market stocks` },
+  { id: "gold", label: "Gold prices", query: (region) => `${region.name} gold price bullion` },
+];
+const NEWS_REGIONS = {
+  IN: { name: "India", language: "en-IN", edition: "IN:en" },
+  US: { name: "United States", language: "en-US", edition: "US:en" },
+  GB: { name: "United Kingdom", language: "en-GB", edition: "GB:en" },
+  CA: { name: "Canada", language: "en-CA", edition: "CA:en" },
+  AU: { name: "Australia", language: "en-AU", edition: "AU:en" },
+  JP: { name: "Japan", language: "en-US", edition: "JP:en" },
+  SG: { name: "Singapore", language: "en-SG", edition: "SG:en" },
+  AE: { name: "United Arab Emirates", language: "en-US", edition: "AE:en" },
+  DE: { name: "Germany", language: "en-US", edition: "DE:en" },
+  FR: { name: "France", language: "en-US", edition: "FR:en" },
+};
 
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
@@ -17,6 +37,11 @@ let activeSuggestion = -1;
 let localClockTimer = null;
 let refreshTimer = null;
 let currentTimezoneOffset = 0;
+let selectedNewsCountry = localStorage.getItem(NEWS_COUNTRY_KEY) || "";
+if (!NEWS_REGIONS[selectedNewsCountry]) selectedNewsCountry = "";
+let selectedNewsTopic = "weather";
+let newsRequestId = 0;
+const newsCache = new Map();
 
 const elements = {
   form: document.querySelector("#searchForm"),
@@ -184,13 +209,16 @@ async function loadWeather(lat, lon, name = "", country = "") {
       name: name || current.name,
       country: country || current.sys.country,
     };
+    if (!selectedNewsCountry) {
+      selectedNewsCountry = NEWS_REGIONS[currentLocation.country] ? currentLocation.country : "US";
+    }
 
     renderCurrent(current);
     renderForecast(forecast);
     renderAirQuality(air);
     renderBrief(current, forecast);
     renderFavorites();
-    loadWeatherNews();
+    void loadWeatherNews();
     scheduleWeatherRefresh();
     setStatus("");
   } catch (error) {
@@ -497,73 +525,258 @@ document.querySelectorAll(".unit-button").forEach((button) => {
   });
 });
 
+const newsCountrySelect = document.querySelector("#newsCountrySelect");
+const newsRefreshButton = document.querySelector("#newsRefreshButton");
+
+document.querySelectorAll("[data-news-topic]").forEach((button) => {
+  button.addEventListener("click", () => {
+    selectedNewsTopic = button.dataset.newsTopic;
+    document.querySelectorAll("[data-news-topic]").forEach((item) => {
+      const active = item.dataset.newsTopic === selectedNewsTopic;
+      item.classList.toggle("active", active);
+      item.setAttribute("aria-pressed", String(active));
+    });
+    renderSelectedNews();
+  });
+});
+
+newsCountrySelect.addEventListener("change", () => {
+  selectedNewsCountry = NEWS_REGIONS[newsCountrySelect.value] ? newsCountrySelect.value : "US";
+  localStorage.setItem(NEWS_COUNTRY_KEY, selectedNewsCountry);
+  void loadWeatherNews();
+});
+
+newsRefreshButton.addEventListener("click", () => {
+  void loadWeatherNews({ force: true });
+});
+
+document.querySelector("#newsTrending").addEventListener("click", (event) => {
+  const button = event.target.closest("[data-trending-topic]");
+  if (button) {
+    document.querySelector(`[data-news-topic="${button.dataset.trendingTopic}"]`)?.click();
+  }
+});
+
 document.addEventListener("click", (event) => {
   if (!elements.suggestions.contains(event.target) && event.target !== elements.input) {
     elements.suggestions.classList.remove("visible");
   }
 });
 
-async function loadWeatherNews() {
-  const grid = document.querySelector("#newsGrid");
-  const updated = document.querySelector("#newsUpdated");
-  const locationName = currentLocation?.name || "your city";
-  document.querySelector("#newsLocation").textContent = locationName;
-  try {
-    const cityQuery = encodeURIComponent(`weather forecast ${locationName} ${currentLocation?.country || ""}`);
-    const rssUrl = `https://news.google.com/rss/search?q=${cityQuery}&hl=en-US&gl=US&ceid=US:en`;
-    const response = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}&count=6`, { cache: "no-store" });
-    if (!response.ok) throw new Error("News feed unavailable");
-    const feed = await response.json();
-    if (feed.status !== "ok" || !feed.items?.length) throw new Error("No news items available");
-    updated.textContent = `Updated ${new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeStyle: "short" }).format(new Date())}`;
-    grid.innerHTML = feed.items.slice(0, 6).map((item) => `
-      <article class="news-card">
-        ${item.image ? `<img src="${escapeHtml(item.image)}" alt="" loading="lazy" />` : '<div class="news-image-placeholder" aria-hidden="true"></div>'}
-        <div class="news-card-copy">
-          <div class="news-meta"><span>${escapeHtml(item.author || "Local weather news")}</span><time datetime="${escapeHtml(item.pubDate)}">${escapeHtml(formatNewsDate(item.pubDate))}</time></div>
-          <h3>${escapeHtml(item.title)}</h3>
-          ${item.description ? `<p>${escapeHtml(stripHtml(item.description).slice(0, 160))}</p>` : ""}
-          <a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer">Read full story <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-    `).join("");
-  } catch {
+function newsImageUrl(item) {
+  const candidates = [
+    item.image,
+    item.thumbnail,
+    item.enclosure?.link,
+    item.enclosure?.url,
+  ];
+  const description = item.description || item.content || "";
+  if (description) {
+    const parsed = new DOMParser().parseFromString(description, "text/html");
+    const image = parsed.querySelector("img[src], img[data-src]");
+    if (image) candidates.push(image.getAttribute("src"), image.getAttribute("data-src"));
+  }
+
+  for (const candidate of candidates) {
+    if (typeof candidate !== "string" || !candidate.trim()) continue;
     try {
-      const fallback = await fetch(`./news.json?cache=${Date.now()}`, { cache: "no-store" });
-      if (!fallback.ok) throw new Error("Fallback unavailable");
-      const feed = await fallback.json();
-      updated.textContent = feed.updated
-        ? `Latest feed • Updated ${new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeStyle: "short" }).format(new Date(feed.updated))}`
-        : "Latest weather feed";
-      const stories = (feed.items || []).slice(0, 5).map((item) => `
-        <article class="news-card">
-          <div class="news-image-placeholder" aria-hidden="true"></div>
-          <div class="news-card-copy">
-            <div class="news-meta"><span>${escapeHtml(item.source || "Weather news")}</span><time datetime="${escapeHtml(item.published)}">${escapeHtml(formatNewsDate(item.published))}</time></div>
-            <h3>${escapeHtml(item.title)}</h3>
-            ${item.summary ? `<p>${escapeHtml(item.summary)}</p>` : ""}
-            <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">Read full story <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-      `).join("");
-      const citySearch = `https://news.google.com/search?q=${encodeURIComponent(`weather forecast ${locationName}`)}`;
-      grid.innerHTML = `
-        ${stories}
-        <article class="news-card news-city-search">
-          <div class="news-image-placeholder" aria-hidden="true"></div>
-          <div class="news-card-copy">
-            <div class="news-meta"><span>${escapeHtml(locationName)}</span><time>Live search</time></div>
-            <h3>Explore live weather coverage for ${escapeHtml(locationName)}</h3>
-            <p>Open today’s latest forecast, storm, travel, and climate reports for this location.</p>
-            <a href="${citySearch}" target="_blank" rel="noopener noreferrer">Search live news <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-      `;
+      const imageUrl = new URL(candidate, window.location.href);
+      if (imageUrl.protocol === "https:" && imageUrl.hostname) return imageUrl.href;
     } catch {
-      updated.textContent = "Latest weather coverage";
-      grid.innerHTML = '<article class="news-card news-empty"><h3>Live briefing</h3><p>Weather conditions remain available. Open <a href="https://news.google.com/search?q=weather" target="_blank" rel="noopener noreferrer">live weather news</a> for the latest reports.</p></article>';
+      // Ignore malformed image URLs and continue to the next feed-provided candidate.
     }
   }
+  return "";
+}
+
+function normalizeNewsItem(item, topicId) {
+  const link = safeNewsUrl(item.link || item.url);
+  if (!link || !item.title) return null;
+  return {
+    source: item.author || item.source || "News publisher",
+    title: item.title,
+    summary: stripHtml(item.description || item.content || item.summary || "").slice(0, 180),
+    published: item.pubDate || item.published || "",
+    url: link,
+    image: newsImageUrl(item),
+    topic: item.category || topicId,
+  };
+}
+
+function safeNewsUrl(value) {
+  if (typeof value !== "string") return "";
+  try {
+    const url = new URL(value, window.location.href);
+    return url.protocol === "https:" ? url.href : "";
+  } catch {
+    return "";
+  }
+}
+
+async function fetchNewsTopic(countryCode, topic, force) {
+  const region = NEWS_REGIONS[countryCode];
+  const city = currentLocation?.name || region.name;
+  const key = newsCacheKey(countryCode, topic.id);
+  const cached = newsCache.get(key);
+  if (!force && cached && Date.now() - cached.fetchedAt < NEWS_CACHE_TTL) return cached;
+
+  const query = topic.query(region, city);
+  const rss = new URL("https://news.google.com/rss/search");
+  rss.search = new URLSearchParams({
+    q: query,
+    hl: region.language,
+    gl: countryCode,
+    ceid: region.edition,
+  }).toString();
+  const proxy = new URL("https://api.rss2json.com/v1/api.json");
+  proxy.searchParams.set("rss_url", rss.href);
+  proxy.searchParams.set("count", "6");
+
+  const response = await fetch(proxy, { cache: "no-store" });
+  if (!response.ok) throw new Error(`${topic.label} feed unavailable`);
+  const feed = await response.json();
+  if (feed.status !== "ok" || !Array.isArray(feed.items)) {
+    throw new Error(`${topic.label} feed returned no stories`);
+  }
+  const result = {
+    items: feed.items.map((item) => normalizeNewsItem(item, topic.id)).filter(Boolean),
+    fetchedAt: Date.now(),
+    cached: false,
+  };
+  newsCache.set(key, result);
+  return result;
+}
+
+function newsCacheKey(countryCode, topicId) {
+  const city = topicId === "weather" ? (currentLocation?.name || "") : "";
+  return `${countryCode}:${topicId}:${city.toLowerCase()}`;
+}
+
+async function loadFallbackStories(countryCode, topicId) {
+  const response = await fetch(`./news.json?cache=${Date.now()}`, { cache: "no-store" });
+  if (!response.ok) throw new Error("Cached headlines unavailable");
+  const feed = await response.json();
+  const items = (feed.items || [])
+    .filter((item) => (item.country || "US") === countryCode && (item.category || "weather") === topicId)
+    .map((item) => normalizeNewsItem(item, topicId))
+    .filter(Boolean);
+  return { items, fetchedAt: feed.updated ? new Date(feed.updated).getTime() : 0, cached: true };
+}
+
+function updateNewsHeading() {
+  const region = NEWS_REGIONS[selectedNewsCountry] || NEWS_REGIONS.US;
+  const topic = NEWS_TOPICS.find((item) => item.id === selectedNewsTopic) || NEWS_TOPICS[0];
+  document.querySelector("#newsTopicHeading").textContent = topic.label;
+  document.querySelector("#newsLocation").textContent = selectedNewsTopic === "weather"
+    ? (currentLocation?.name || region.name)
+    : region.name;
+  document.querySelector("#newsCountryName").textContent = region.name;
+}
+
+function renderNewsTrends(results) {
+  const target = document.querySelector("#newsTrending");
+  target.innerHTML = NEWS_TOPICS.map((topic) => {
+    const result = results[topic.id];
+    const count = result?.items.length || 0;
+    const active = topic.id === selectedNewsTopic;
+    return `
+      <button type="button" class="news-trend-item${active ? " active" : ""}" data-trending-topic="${topic.id}" aria-pressed="${active}">
+        <span class="news-trend-name">${topic.label}<small>${count ? `${count} recent headlines` : "Coverage unavailable"}</small></span>
+        <span class="news-trend-count" aria-label="${count} headlines">${count}</span>
+      </button>
+    `;
+  }).join("");
+}
+
+function renderSelectedNews() {
+  updateNewsHeading();
+  document.querySelectorAll("[data-news-topic]").forEach((button) => {
+    const active = button.dataset.newsTopic === selectedNewsTopic;
+    button.classList.toggle("active", active);
+    button.setAttribute("aria-pressed", String(active));
+  });
+  document.querySelectorAll(".news-trend-item").forEach((button) => {
+    const active = button.dataset.trendingTopic === selectedNewsTopic;
+    button.classList.toggle("active", active);
+    button.setAttribute("aria-pressed", String(active));
+  });
+
+  const result = newsCache.get(newsCacheKey(selectedNewsCountry, selectedNewsTopic));
+  const grid = document.querySelector("#newsGrid");
+  const updated = document.querySelector("#newsUpdated");
+  const stories = result?.items || [];
+  if (stories.length) {
+    grid.innerHTML = stories.map(renderNewsCard).join("");
+    const updatedTime = result.fetchedAt
+      ? new Intl.DateTimeFormat("en", { dateStyle: "medium", timeStyle: "short" }).format(result.fetchedAt)
+      : "time unavailable";
+    updated.textContent = `${result.cached ? "Cached headlines" : "Live publisher feed"} · Updated ${updatedTime}`;
+    return;
+  }
+
+  const topic = NEWS_TOPICS.find((item) => item.id === selectedNewsTopic) || NEWS_TOPICS[0];
+  const region = NEWS_REGIONS[selectedNewsCountry] || NEWS_REGIONS.US;
+  const query = encodeURIComponent(topic.query(region, currentLocation?.name || region.name));
+  const searchUrl = `https://news.google.com/search?q=${query}&hl=${region.language}&gl=${selectedNewsCountry}&ceid=${region.edition}`;
+  updated.textContent = "Live feed temporarily unavailable";
+  grid.innerHTML = `
+    <article class="news-card news-empty">
+      <h3>No live ${escapeHtml(topic.label.toLowerCase())} headlines right now</h3>
+      <p>Try refreshing the briefing or open the publisher search for ${escapeHtml(region.name)}.</p>
+      <a href="${searchUrl}" target="_blank" rel="noopener noreferrer">Explore ${escapeHtml(region.name)} coverage <span aria-hidden="true">↗</span></a>
+    </article>
+  `;
+}
+
+function renderNewsCard(item) {
+  const image = safeNewsUrl(item.image);
+  const storyUrl = safeNewsUrl(item.url);
+  const imageMarkup = image
+    ? `<img src="${escapeHtml(image)}" alt="" loading="lazy" referrerpolicy="no-referrer" />`
+    : '<div class="news-image-placeholder" role="img" aria-label="Publisher did not supply a story image">Photo not supplied by publisher</div>';
+  return `
+    <article class="news-card">
+      ${imageMarkup}
+      <div class="news-card-copy">
+        <div class="news-meta"><span>${escapeHtml(item.source)}</span><time datetime="${escapeHtml(item.published)}">${escapeHtml(formatNewsDate(item.published))}</time></div>
+        <h3>${escapeHtml(item.title)}</h3>
+        ${item.summary ? `<p>${escapeHtml(item.summary)}</p>` : ""}
+        <a href="${escapeHtml(storyUrl)}" target="_blank" rel="noopener noreferrer">Read full story <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+  `;
+}
+
+async function loadWeatherNews({ force = false } = {}) {
+  if (!NEWS_REGIONS[selectedNewsCountry]) selectedNewsCountry = "US";
+  newsCountrySelect.value = selectedNewsCountry;
+  updateNewsHeading();
+  newsRefreshButton.disabled = true;
+  newsRefreshButton.textContent = "Updating...";
+  document.querySelector("#newsUpdated").textContent = "Fetching regional headlines...";
+  const requestId = ++newsRequestId;
+
+  const topicResults = await Promise.all(NEWS_TOPICS.map(async (topic) => {
+    try {
+      return [topic.id, await fetchNewsTopic(selectedNewsCountry, topic, force)];
+    } catch (error) {
+      let result = { items: [], fetchedAt: Date.now(), cached: true };
+      try {
+        result = await loadFallbackStories(selectedNewsCountry, topic.id);
+      } catch {
+        result.error = error instanceof Error ? error.message : "News feed unavailable";
+      }
+      newsCache.set(newsCacheKey(selectedNewsCountry, topic.id), result);
+      return [topic.id, result];
+    }
+  }));
+  if (requestId !== newsRequestId) return;
+
+  const results = Object.fromEntries(topicResults);
+  renderNewsTrends(results);
+  renderSelectedNews();
+  newsRefreshButton.disabled = false;
+  newsRefreshButton.textContent = "Refresh briefing";
 }
 
 function formatNewsDate(value) {

@@ -27,7 +27,7 @@
             <span id="localTime">--:--</span>
             <small id="localDate">Local time</small>
           </div>
-          <a class="nav-link" href="#weather-news">Local news</a>
+          <a class="nav-link" href="#weather-news">Live briefing</a>
           <div class="unit-switch" role="group" aria-label="Temperature unit">
             <button type="button" class="unit-button active" data-unit="metric" aria-pressed="true">°C</button>
             <button type="button" class="unit-button" data-unit="imperial" aria-pressed="false">°F</button>
@@ -182,10 +182,46 @@
         <div class="news-heading">
           <div>
             <p class="eyebrow">Live briefing</p>
-            <h2 id="newsHeading">Today in <span id="newsLocation">your city</span></h2>
+            <h2 id="newsHeading"><span id="newsTopicHeading">Weather</span> in <span id="newsLocation">your city</span></h2>
           </div>
-          <p id="newsUpdated" class="news-updated">Loading latest coverage</p>
+          <div class="news-heading-actions">
+            <p id="newsUpdated" class="news-updated" role="status" aria-live="polite">Loading latest coverage</p>
+            <button type="button" id="newsRefreshButton" class="news-refresh-button">Refresh briefing</button>
+          </div>
         </div>
+        <div class="news-toolbar">
+          <label class="news-country-label" for="newsCountrySelect">
+            <span>Country coverage</span>
+            <select id="newsCountrySelect">
+              <option value="IN">India</option>
+              <option value="US">United States</option>
+              <option value="GB">United Kingdom</option>
+              <option value="CA">Canada</option>
+              <option value="AU">Australia</option>
+              <option value="JP">Japan</option>
+              <option value="SG">Singapore</option>
+              <option value="AE">United Arab Emirates</option>
+              <option value="DE">Germany</option>
+              <option value="FR">France</option>
+            </select>
+          </label>
+          <div class="news-topic-tabs" role="group" aria-label="Briefing topic">
+            <button type="button" class="news-topic-button active" data-news-topic="weather" aria-pressed="true">Weather</button>
+            <button type="button" class="news-topic-button" data-news-topic="country" aria-pressed="false">Country</button>
+            <button type="button" class="news-topic-button" data-news-topic="stocks" aria-pressed="false">Stocks</button>
+            <button type="button" class="news-topic-button" data-news-topic="gold" aria-pressed="false">Gold</button>
+          </div>
+        </div>
+        <section class="news-trending" aria-labelledby="newsTrendingTitle">
+          <div class="news-trending-heading">
+            <div>
+              <p class="eyebrow">Regional pulse</p>
+              <h3 id="newsTrendingTitle">Trending coverage in <span id="newsCountryName">your region</span></h3>
+            </div>
+            <p>Counts show matching live headlines, not search-volume rankings.</p>
+          </div>
+          <div id="newsTrending" class="news-trending-list" aria-live="polite"></div>
+        </section>
         <div id="newsGrid" class="news-grid" aria-live="polite">
           <article class="news-card news-skeleton"><span></span><div></div><div></div></article>
           <article class="news-card news-skeleton"><span></span><div></div><div></div></article>

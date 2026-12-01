@@ -1,4 +1,4 @@
-const CACHE_NAME = "atmos-weather-v4";
+const CACHE_NAME = "atmos-weather-v5";
 const APP_ASSETS = ["./", "./index.html", "./style.css", "./script.js", "./manifest.webmanifest", "./news.json"];
 
 self.addEventListener("install", (event) => {
