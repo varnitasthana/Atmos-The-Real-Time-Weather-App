@@ -22,6 +22,7 @@ jobs:
         run: |
           python - <<'PY'
           import asyncio
+          import http.client
           import html
           import ipaddress
           import json
@@ -146,7 +147,7 @@ jobs:
                   parser = ImageParser()
                   parser.feed(page)
                   return valid_image(parser.image)
-              except (OSError, URLError, TimeoutError) as error:
+              except (http.client.HTTPException, OSError, URLError, TimeoutError) as error:
                   print(f"Publisher image unavailable for {article_url}: {error}")
                   return ""
 
@@ -199,7 +200,7 @@ jobs:
                   try:
                       with urllib.request.urlopen(request, timeout=20) as response:
                           root = ET.fromstring(response.read())
-                  except (OSError, ET.ParseError) as error:
+                  except (http.client.HTTPException, OSError, ET.ParseError) as error:
                       print(f"Skipping unavailable {country_name} {category} feed: {error}")
                       continue
 
