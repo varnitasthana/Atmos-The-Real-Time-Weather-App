@@ -1,101 +1,1445 @@
 {
-  "updated": "2026-12-01T01:32:36.149608+00:00",
+  "updated": "2026-12-01T08:13:19.931099+00:00",
   "items": [
     {
+      "source": "India Today",
+      "title": "India was hit by extreme climate on 92% of days in 2026, new report reveals - India Today",
+      "summary": "India was hit by extreme climate on 92% of days in 2026, new report reveals India Today",
+      "published": "Mon, 30 Nov 2026 03:06:03 GMT",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZkkwUGFjX1ZYZ2ZJQWZMd2NGTThsVVpLZlNKRzhwX1A0SjNDNzUtWlA0WkxFWUVWNEdlYTcyXzNzXzZYY1F1VV9zS0VuRFRNdTFzNjBZcDY0YkhtMkI4a2ZlYmxhbktTWmtjUDY0MzBjbXBXemZQYlNRMVZQRmhVRFlHZnplZktMRkdBOVNFTWJKS0xqUjYya215cm9Ta2h5SGF3LXBoSC16aGNuSi1zUUlkNUNWLTZXZTB1QmdfMDNvdVpPUUp5RmpTVk9PUdIB0wFBVV95cUxOdjNuQlZ5alp3bFNacV9lQjc0VDZvMWE1Y211QjZycXRWM1JuWWYzZ09wREdpS3NzMGI2WFphQlhzYzc5LTZYNjk1d21pbERGbE9BZEtGdkFrNXdIVE5RSkZzTWlnQnhlSUlURnVBS2gyOF9LRFdDSW1lT3BWQ3ctdTJ0ZHY0NEpmWGo1X1VzemxjcEh1eXByRDVwWkRnVXNSUFBCTm1uSUs0dDV4NVJmWHhwaUxNdkZWNVN2Sm9HQzNoWEJlc19BczVnd09tVXNKZi1j?oc=5",
+      "image": "",
+      "country": "IN",
+      "category": "weather"
+    },
+    {
+      "source": "Britannica",
+      "title": "Climate of India | Weather, Seasons, Temperature, Rainfall, Climatic Regions, Map, & Factors - Britannica",
+      "summary": "Climate of India | Weather, Seasons, Temperature, Rainfall, Climatic Regions, Map, & Factors Britannica",
+      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Wa1YwQVBHUWtDRkIwYVRvajVxcVhhWU5YelZJYnFVdmgycWVpNV9Qd2lIdUNXeFlEQ0k1R2JIeDBrVnRLUEtmNEs0VW5oOGVNLVpTTUVjTnNmMEpzbFZLUg?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "IN",
+      "category": "weather"
+    },
+    {
+      "source": "Down To Earth",
+      "title": "Daily weather tracker: Weather set to shift across North India as rain brings relief - Down To Earth",
+      "summary": "Daily weather tracker: Weather set to shift across North India as rain brings relief Down To Earth",
+      "published": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObFNxU2Mzc2h3bkE1UnZjNmRKSkJQSUpyek55dzhDMkdTZkt6cVJhS0wzb0xGZFFOOS1VWlFxUGxEVEd6WGc0TnphRkZVRnk5OUg4RDFWQXBvMDBzR3FLUzB5U1p6U003N3pXVGZzS1FYRWZzcFpsOE83b3NwbDV6aWU5UzF0aWhsWVpkMkwyTnZSbmJiX3hhY2dHeEg4SzM1dGxUcWpOckI3S0Ezd1pMU05nZTE3aXZBdEp5Y3dBaU12Y0g1MklSVdIB1gFBVV95cUxNb3JMQU82ZVZJQzF6U2FNXzZYR0dXWk9CN3M3Q181RW1ENHZYYnFnOFpWX1BDbzZfUGp6bTRaTU9WQ0t2QmI5c21hejZpTURNdlpRNHFjWmFFRWZ5TWZIOExNaFpiNHN5TVo3bmxTNXMyajRDQmUxRTd3UF9WSjBuR3l1UTE2NzRrSmNyWU1CcFFwNzRFc3FBRXFKUUJsSTdDTVR0OHVHTDd3OTdsRlA2TC1wYjFsTE96ZzZIVWRLQjJWRFVyNVEtSVl2OVRFdGNFUmVTajJR?oc=5",
+      "image": "",
+      "country": "IN",
+      "category": "weather"
+    },
+    {
+      "source": "World Meteorological Organization WMO",
+      "title": "El Niño set to become very strong, raising risks of extreme weather into 2027 - World Meteorological Organization WMO",
+      "summary": "El Niño set to become very strong, raising risks of extreme weather into 2027 World Meteorological Organization WMO",
+      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVXJMY3dxaEtBaEtTMzJQZERydE15ektRX0o2SVdEUFlyS2xGYjVsYVZ5UXVtUjNuQnBqbUUzenJiWS1UYnA2blRtck83a3NGMTZsbG9abWlpTllIT2tOa1BKVHpGNWN4RTZQSEJ0N3k3Q0ppR3NteFJxd1FVSHFOeW9MZHBDUnVWTXlPbDBkTEQ5TldRZ2llZmVTNUVEQmNWeXRscg?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "IN",
+      "category": "weather"
+    },
+    {
+      "source": "The Times of India",
+      "title": "'Only weak teams come up with excuses': India coach Gautam Gambhir under fire after New Zealand series - The Times of India",
+      "summary": "'Only weak teams come up with excuses': India coach Gautam Gambhir under fire after New Zealand series The Times of India",
+      "published": "Tue, 01 Dec 2026 07:29:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNTEJUczEyTTBBX0ZEUDl3cUNTWFJEM3Q4U3E1MGk1WEQtdmJhU1pzQ1UtSVpfY2M1SVdOUExvX1JMRzMwNG94Q2FYcWFqMjdTU1JBeWdiSGpoaEFud2xYYW9NTU9yU1FkYTFFVXhLaG1MMDl4a202SGd6N08wMTNSUUk1Q0wwekN6aWZPNGtPWS1oM1ZNLWlES3RGeDdxUFRQSmhxMDRWQlVXdEdUYVlJblBTOFJzeWQ2amFBNGtMNVB0NE9oTzMxNXBQSHRsRnhvNUVSdzZzRENoU0hJOFc4SUNaNWxtano5MU9NdnNXazBNZFZnbzhXajFuODRKNjluSU56R1IwMF8xWTdM0gGSAkFVX3lxTE42UUFuSjFmTnExSkZPTEVwOXJWNEtXWEMtd0FGUzFZSUY3aTFPUXpFa2lXc2RiYVFiaV9QdjFWaVFBbXJZS2tfMnBqMVVNamhXOU1GcWpBQ1RWNzdyQ2lIbEFwd3dWUGFJNlZiamJzSW02OW5NQlZYSlZhUnZ3dm1FUjlQSTlEZnRYa3FCQkVRcUpyNDJIMTdxWVMzRGdkTkp5Z0hWSTBRVzZHTXJidVNIaDN6SGNnLXZhalc2WkhfZ3ZEbWx6UXEtaTN5SEhUTUNSOXB4OUxkd2ZIY3BKUjJyVmlWTEVERmk4b240Tk5OaDVQX2hNSVRKLXVyWTQyWHBBSjhGTzR3Y1ZCUmx2Z0JMd2c?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "IN",
+      "category": "country"
+    },
+    {
+      "source": "NDTV",
+      "title": "Delimitation Bill LIVE Updates: \"Won't Return In 2029 Or 2034\": Amit Shah Takes Aim At Rahul Gandhi In Lok Sabha - NDTV",
+      "summary": "Delimitation Bill LIVE Updates: \"Won't Return In 2029 Or 2034\": Amit Shah Takes Aim At Rahul Gandhi In Lok Sabha NDTV Parliament Delimitation Bill Live Updates: 'Will have zero gov",
+      "published": "Tue, 01 Dec 2026 08:06:19 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQeUVPSHBpNUJIMEljek1vYWZOU0NkN19aMFcyVjhodlFJcldkNDh0eDgtOEtta1h4Vnp6V2lFNWZYOXBMdWJmMzZjaFFaSEpQc3VVZzJRQ3NSZkdOeHdER2ZhcXRvenBNMEc0YTBoOUpWY2NTMDE4VDJLNHZVLV9tRHhrb1ZNbWhaTEk1V2xWMm95d1ZQSjBBUW16eVdERDJrbjFQT1J1VmtwZzc0d3M3M3VpY3ZNRU5taktYb3Q4d2JHSGFxLVZaeDZZZFVuUVhvNHRkdjlkYzdtZVNwcXdDeWV2OEFYV2FMN0pMY3hRODNrYnBZZHpwWDBPWFZZSzlvVk1ib0VlVEY4SW9vWHhVWmdsZ2pMd2tHNDZN0gGjAkFVX3lxTE9JTHhWLWNNX3JEV0duLVUweDVETHVPTzRJTmhxY0x3MWJCMEFvQXpyeWVEYm9wRGFoOGV4RWU4UkdsVjRROG51bTN1VG5uaWxaZTk5cUQtaWhEWENwTmZUNkt6UmZibGY0d0pINWdEUXd2SUViZ1duTGFBOWVBVEhyck0yLXNNcU9mZjIxVXJuak5WR3ZHYS1ndFZGSEwtcW9oT25WV2NPU0piaDZmYzhjYjdvclFfb2tXQlB1dkxKSjZkWkdNTmxIZVFfMGxxaU9UMnMwZG9DcHJod05IZ1lKMFNfV196c0ZUb2xna0Nvc19IMFliZW9iRnRnYXZKbkxCa200NVhuNFBCVG85N1hfS2toakJZNXp1cGxnbHdLWk5Qcw?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "IN",
+      "category": "country"
+    },
+    {
+      "source": "Reuters",
+      "title": "India's GDP growth beats forecasts as consumers keep spending - Reuters",
+      "summary": "India's GDP growth beats forecasts as consumers keep spending Reuters",
+      "published": "Mon, 30 Nov 2026 12:14:19 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzRKS0pya2w3TGFwRXViR3dCUHhDaU1wd1UzUGRyNFVqQU5ET0pvamM2ODU5SnlmNDdLV3d2ZHZVdERvRlAzZnpidXlXengxaWc2N1FMd3dOeHozd21iQVBaS0lBYlk0TXFveU5hTnQ0UENOVHpEa0JnbmVjNlQ0d25BZVNMdFRRdVE?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "IN",
+      "category": "country"
+    },
+    {
+      "source": "The Hindu",
+      "title": "IND vs NZ, 2nd Test: Match ends in draw as rain stops play; Test series drawn 0-0 - The Hindu",
+      "summary": "IND vs NZ, 2nd Test: Match ends in draw as rain stops play; Test series drawn 0-0 The Hindu",
+      "published": "Mon, 30 Nov 2026 23:23:23 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONEFGcldCOTk4RVllM2dUemd1VnliQ3FHNUg0di16Wmp2Zm9USElvVGJHUEk4amJHTU00aG9ZdTA3N0RJVjlHWXNfWGVPNmNqQ0ptQmU1QmwxREdUNDlieldocU4zTkRvOGNlTUM2andQTGFydXNPVFdmYjVUNWhzRFJtUWpHSlNzZnExS09aR2dVUEtPYWxLWEpGSEcwWFdsRl9nMV9FNDbSAa8BQVVfeXFMTk11TTZfMFRjT3RmekFWd2Mya1NQcXgzNF80d2JDYmU2TGVsZGxyVTRmekJHaG1aSW1aS0hjX3RKdEEwTWF0cXZsQmNoc2RRZy1OSjl1YkNuVkFIRy1WaDk4OXYtaW5ZaUdPSFpRSmx5Q0hxY05Sd09mZUlRUnAycEtRZzRJdGV4b1FOZjI1XzNxMnRHa1JEQWxMZWdMRUNsSHc5YjN5SF9NRFdEVzFiNA?oc=5",
+      "image": "",
+      "country": "IN",
+      "category": "country"
+    },
+    {
+      "source": "Reuters",
+      "title": "India's Nifty 50 turns positive for 2026 after best month in over six years - Reuters",
+      "summary": "India's Nifty 50 turns positive for 2026 after best month in over six years Reuters",
+      "published": "Mon, 30 Nov 2026 02:25:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNzE1eXRnR1JUWkdFTHlYbnFXR05WWFdmNkJVZEItMVRBR05NOVRjbVJqUHlCMlExeDRTTndMdVFVV3dZN3NZQ0thOWo0WXFBWVgxRm5kRUY0NC1zWHVUUkVGeXBFVXBIbWVaRHJXV3ZmSkJ4YVRNTkVoTkdwV2w3SGNRbkd4R1J0NTJaYUt1NEphSzVXd0xNMElHMWNYYi0xM1ZDdk1DWWtlUEw0ZW9oMA?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "IN",
+      "category": "stocks"
+    },
+    {
+      "source": "Bloomberg.com",
+      "title": "Nifty Bulls Hedge Bets as India Rate Hike, AI Trade Revival Risks Loom - Bloomberg.com",
+      "summary": "Nifty Bulls Hedge Bets as India Rate Hike, AI Trade Revival Risks Loom Bloomberg.com",
+      "published": "Mon, 30 Nov 2026 14:37:52 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTllEODh1cklEQ3BSeFdvdi1GQVJFcWJ5bFgzVHZhajFZSy1zQjJweHk2TnVqa0hMNDJpWVdPcmxyaG9OMTNGejJFbWxwODA1LU1KaGQyb1MxYllYSHhNWkdrYjJUenE2dVFSaWVFeGtkY1E0MWRZODhvOGcwMWwxMXlNbExDd3QwV1FyYkhuWExISnQzZW96N1J4WlgtcmVKQTRuZ0JzT0xrZURibldkY2Y1azlfM0x2eTlEMjRDWU8?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "IN",
+      "category": "stocks"
+    },
+    {
+      "source": "Kotak Neo",
+      "title": "US Stock Market to Move Towards 23-Hour Trading From December 6; Check Nasdaq's Revised Timings in IST - Kotak Neo",
+      "summary": "US Stock Market to Move Towards 23-Hour Trading From December 6; Check Nasdaq's Revised Timings in IST Kotak Neo",
+      "published": "Mon, 30 Nov 2026 06:27:27 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeE5PRVlRWnJpbERCb0txWDBNel9IbW5iTkxuNUFEODB6enJ5ZG4xMW9kdE5tWWtGc3FKWXliSWsyRHpTSUEzbEZtdWN3MWpmc1A2NS11WFBlelBqaG8yQUFIZ1lVOWJLX1ZkUW00MHpoMERYSWVYZWdJMFA2UGdPdE1wWXJ6U3luaEVRbU5aZHBxRmx2aHYzdG00bWF4bS1kTHcxX1RJNmJHSXFTakFXUjkyWk91X3hoVDlJ?oc=5",
+      "image": "",
+      "country": "IN",
+      "category": "stocks"
+    },
+    {
+      "source": "Outlook Money",
+      "title": "“Much Healthier Than America's”: Why Jefferies' Christopher Wood Sees An Advantage In India's Stock Market - Outlook Money",
+      "summary": "“Much Healthier Than America's”: Why Jefferies' Christopher Wood Sees An Advantage In India's Stock Market Outlook Money",
+      "published": "Mon, 30 Nov 2026 10:33:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU01LY2pqdGdlTzg1TW44MmtBZnhUTDhpSXlIM08zSjdwM3VBLW11d0swX05TLWNtQjdlbEduYmNxcnk4aHM0QWZZWERlVnFDM1l0SHJaaWx4QUVRaUdsUE9QRGJIZXdzc3hnU2N6Q0NYOXBHWnJpSEUwVHNEWEc3SjlIaEN2M1pnLWVhUkc4U2l2TkXSAaABQVVfeXFMTmQ3aVJrSDg0X1ZnU2JHaEVsbUVvbGxoT3d2b2MwaEphZFd4QmY4Zl9HeGZtTElqS09KSGZxUktQcG9yVFU1bjg5dGhYMFpfREtUOFZ1ZVNfdzlHSEV0X08wM2NESnhIekQ4SHJfeWtWQ0l3SklxYl84OWhUcmdrNWZ1UkNka1VVYVBabFVjUmpsZ2FpSEFwSFVFcDl2ejZzNA?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "IN",
+      "category": "stocks"
+    },
+    {
+      "source": "Jagran Josh",
+      "title": "Gold Rate Today, December 1, 2026: Check 24K, 22K City-Wise Gold Prices in India and Why Bullion Is Falling - Jagran Josh",
+      "summary": "Gold Rate Today, December 1, 2026: Check 24K, 22K City-Wise Gold Prices in India and Why Bullion Is Falling Jagran Josh",
+      "published": "Tue, 01 Dec 2026 04:55:33 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMHBIdVRfN3B5QnpoSEdMUzFTYzNQT3kxUzlMS00ydHlTSURLVTNUdjREbUlkXzJBZjZBVTJUZUg1aWZ2TkwzNGx2VlR5N0ZBTHVlbWlBMzFXeVFoNE9vaHVuS2NNWWVrVUdmOWNkQkpZSjVVSm55Ti1MQUFsRlctejhLUmVjc1ozRFpBajNvNUh5cmM4NlNMVTdJRGFUN2VBOTI2QlBlV3U3ZG05enRtdGdQWVN0b3V3ck4yQmJjNlRXQ3MyMUxHRlZiT0JLSl9TVWZLYUVB0gHcAUFVX3lxTFBnbUlWd01NRHM1R1VrRUZjSWYtSmMzOXhzX182dW80SDBTbExUUXE5LUNUckFFTm4ybmpna1hwc2N1QWg3cXRSZHFrZkY0WG1oeVJNbnA2OEktRDhldTB6czk3NVh2ZkFtcU5tcEYzUmI3NENFaVlnanllMkxBRlZmOUF4V29rTG5jTEhqd1FUaVR5d1JVYWoxdUg5X3NCU1h0Vm8tVHBxRlh4YXIwUHc3TUFjTXhwS01lN21uSTJDMnIxX3ZSb0Z6cFVuMF81TUhqclZ4OTRMUng1Rkc?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "IN",
+      "category": "gold"
+    },
+    {
+      "source": "Livemint",
+      "title": "Is gain in gold prices short-term? Here's what experts feel about move towards $4,500 levels - Livemint",
+      "summary": "Is gain in gold prices short-term? Here's what experts feel about move towards $4,500 levels Livemint",
+      "published": "Sun, 29 Nov 2026 07:47:49 GMT",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM0ZZLWNPN3l4d2ZzYzJwcThUTk1CN0JwNG1lLVF3UDdob0FjVm1ITmNNYS0yem5RWUJTdWFibG5xZWJ3RWtlM29JSEg4RzRmSUM3LVpyV0h6cllCS25LbDhyQWIzbzg1Tk52X2NESnloZW5GcktxZWFuZVdwekNJS1BmNzA2d3BVa3hnV21lQldlM01qSjRnbWtfOTQ5bG5xVTNtV3JCWG5nMDc5NnZuemxZWWNmeWtfM3dSYTZUQzY1bTdpYkI4NUdvWDZxTWotb1AyaXZ5Q1E3RGF2VzdWZVp4UEtESGRvRG1lN1Vyd1hPZTJ6RW5uRGRjMC1OaU5j0gGGAkFVX3lxTE1DVkN6WDc2SzJYUllIZDQxd2w5Y0w3X0RiOWRHTXlGS2RxQVNhSU8xcy1KbmJWY1NPdjNjLWZDTmc2Z243dkxlLVpkd0FwTkxGS0ZrM0U2RkR1SU1zNVU0UGRzV3dIUF9FMjl4aFZ3Zk5oMGdoWmVHUDE3THZmVWVxSjFXcXJ6b3hSbWZ5Q3o3Vk1lN0lBXzBhNFZOSzhVejE2cDRick83V0pFa1RqcHN2M1RRS2p0TU1IN3RFN0xxVWJJTVRFS0hVbFMzWENWbXNCNlBmcU52TmVhZTdEdWtxRnM4Y3ozY29jVDN3bVNMN3NwVXM0bk1haER0UjdCM0ZXR2hITXc?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "IN",
+      "category": "gold"
+    },
+    {
+      "source": "The Times of India",
+      "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week - The Times of India",
+      "summary": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week The Times of India",
+      "published": "Sun, 29 Nov 2026 17:35:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMlJ3aGFLeFJsOGNDelJnejk5TXRzMTB2U3pVTlZfa213NmxYNjVhNU1hLXZUeXJIUEhyTWVwR1RzTHZNSVE0aXdIakp6S3Vfcm9STHlNRWN6TGJIN3NDb1hDb3ZoS1JlZlZuUDZidVE1MWVrUnFzR0k0elh3ZVVSaFdoWUpkeEY1MkY2S1ZJTUpxcnN0WmNxaEI0czlfX2YwMEpsT0JiNHdHREdLTDBrVXBVaGI0NHZWd3ltejBDQ1dhdXFuNnRCLTRGT2YtZzdiMXBlSXVoNjR4bFBOR1RqRVdDMlR2NnBLcDJXa2tmSjd2Y1hYbTJQQ1NuNmlPZ9IBgwJBVV95cUxPemN3Q3ZPQ0JDbVFGdlEwMUpWeExScFU2bnNMRmZMMGtnN2VGNFZRMXB4QnN3M202akNlLTd2RXo5R0toX1RKZm4wY1c4QlFyOEVlc3l1OEd1MGpNWmVjbVNCbk5HaHRxeEQwZDVZMjVzV1lRMklPaHJ6ZWloRmZNRWxRZVFzNHVjODgzSUdYZmEzNjlUcTlBeVgyNnRHUHlELTRPazdQUURMbzk3VDlIWGd5NEl3ZE93MXBnV1IycHJORldrYVRRdzRHQ1VJWXN0ejFJMUE3R0dhWktDRDkzTDNkeXhXWGlPcWpZeWVnM0J6VXAxVWN3VzZJS2dEZU9QMDZZ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "IN",
+      "category": "gold"
+    },
+    {
+      "source": "India Infoline",
+      "title": "Gold Prices Today November 27: MCX Gold Rises 1.63%, Silver Jumps 4%; Check City-Wise Rates - India Infoline",
+      "summary": "Gold Prices Today November 27: MCX Gold Rises 1.63%, Silver Jumps 4%; Check City-Wise Rates India Infoline",
+      "published": "Fri, 27 Nov 2026 06:41:09 GMT",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR3hocmVwVy1GUGc4UVNxR3hwNzMtbmdmYWtpRUNqeVY5QTBOR1JqRHk2WkFSa1RTY3dWUW5sSUw3LXRuVmFIYWZ4ZVNkVG1NeXFCRHJ2RFl3dHlvQ2FlNDBaTTVhOTlqeFZmTkg2OE1adkpwdDZEdnhEUlQ4YVRxT19qeXZheG1zcTg2cFVZVjlYS28tc3hQSTdLSWpJN29XS3dWVVJyWHZzTThUeGE5NHlpSXpXdllVWFRtcHhFM1FtaWJZ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "IN",
+      "category": "gold"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "This Winter’s Forecast Could Get Very Weird - The Atlantic",
+      "summary": "This Winter’s Forecast Could Get Very Weird The Atlantic",
+      "published": "Sat, 28 Nov 2026 14:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZktuU0hfbXFjU3pZbnVzS3RtbmpQNFNfRS1uTm9kR0FVR25JUkF4Vk14MUU4QWk5QUNwY2JoWS1WV0RjM1ZqV2VnaTU2bFB1UjhvXzJ6eGR5X1ZveEppWnVnT2NiS2hyWmxLTm03c3R1OHhZOC0xTkJnaTRjUjZUdHRCZ2MtbUhQc2M3aUdwd0ZIR0g1?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "US",
+      "category": "weather"
+    },
+    {
+      "source": "Men's Journal",
+      "title": "Historic El Nino Forecast Shows US States Facing Most Snow This Winter - Men's Journal",
+      "summary": "Historic El Nino Forecast Shows US States Facing Most Snow This Winter Men's Journal",
+      "published": "Mon, 30 Nov 2026 07:37:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUERlbXdYWW9IbktuRUx1c2poc3ZmM1ZBd3ZMMjhFb19YYTctSHJfcTAydHdUbEROU1lwN3NVTFRfcFd4T1dSOTdlYnlOZzUwZ0lVdUpyNjhCQWh3alJLMzZhenp3SUsyb0FGT0ZpeEg0TklhTXlUY3V4Y3BLYUVIbjlCWFNzTXdXVThQWkRWS21wNG9zTExWVnJDU1N1b3hvQloyV2VB?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "US",
+      "category": "weather"
+    },
+    {
+      "source": "Newsweek",
+      "title": "Old Farmer’s Almanac predicts December weather across the U.S. - Newsweek",
+      "summary": "Old Farmer’s Almanac predicts December weather across the U.S. Newsweek",
+      "published": "Sun, 29 Nov 2026 10:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeUJJdS1qYU94YlpWR2l2eURVcmlGR1dqbDFNT0JPWFItaVFXMTZfcHRfYlI3cXRCNkVfTVItOEs5MzB3LUFQZ29DdWhQSHRDcnd5b2E2WDN6NUl4b3BnZURCdTN5eFBJOXMyTnRfNk55NklMUlk4MUVlN2plQlJKSW4zUzFIbFM2bjFXQUVPNDVvX29RdV81VA?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "US",
+      "category": "weather"
+    },
+    {
+      "source": "Autoblog",
+      "title": "NOAA Map Shows 10 States Facing Heavy Snow Next Month - Autoblog",
+      "summary": "NOAA Map Shows 10 States Facing Heavy Snow Next Month Autoblog",
+      "published": "Mon, 30 Nov 2026 16:45:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYllIOFF3eWtwa09UeDhISExvc254RVFnTjgyVDVmYkhGdHFsR0pKNllBN3F2MDZmY0EzbjMxZzh2OVd3eVJjYkFpY2huWFZ2aURYaGhXd1RsSGpJSTl1MXNhbnVTYzlSeWRqNHI0LUJjYUF0dnJxTWRhR0d4U2pfbWFQQmxxODIwZWZz?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "US",
+      "category": "weather"
+    },
+    {
+      "source": "NBC News",
+      "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News",
+      "summary": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles NBC News",
+      "published": "Sun, 29 Nov 2026 05:20:05 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "US",
+      "category": "country"
+    },
+    {
+      "source": "The Guardian",
+      "title": "US military kills six people in latest strike on boat in Caribbean - The Guardian",
+      "summary": "US military kills six people in latest strike on boat in Caribbean The Guardian",
+      "published": "Tue, 01 Dec 2026 02:32:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUnlzcFNDZVBXb0RuRTJnXzRFT3FiVmVPaVNUTlhBVXluZi1hYjBRRUVkdHluNzRQcDY1MXdyRkYxYzBZREVldWY2eGduQkF5RXluQVdaRE1XREJWR1phSFBQMklkamx1ejNEd2FiQy1zNTJXR2hXeWg1OUJYT1NZVjRsUnhSNmlI?oc=5",
+      "image": "",
+      "country": "US",
+      "category": "country"
+    },
+    {
+      "source": "CIDRAP",
+      "title": "US measles activity rises before holiday season, tops 6,000 cases - CIDRAP",
+      "summary": "US measles activity rises before holiday season, tops 6,000 cases CIDRAP",
+      "published": "Mon, 30 Nov 2026 21:20:38 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1Q3LTJDX0tzbXhnYzc5d0VjU2pOZ0hWRV9CUUQwc2x0Q0dPU3E1dEFDQ3d3azJkcGRsckxHd3hrcHdSeEdCUFVLUzFER1hwYmpESTFNa2U3UE9naDgwZW5KQV9ZX0t4MU1WRHQwYUZpc0ZpLXZGUDhSOVE4MmQtM1JBMllQODZVLXVEdmsxLWJKRjlzS3c?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "US",
+      "category": "country"
+    },
+    {
+      "source": "CNBC",
+      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses - CNBC",
+      "summary": "U.S. warns new Chinese rules pose 'heightened risks' for businesses CNBC",
+      "published": "Mon, 30 Nov 2026 22:02:52 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yNV9BMmRqWUMxV0ZaNFpYSDRvRENVQXEwQ05hdWlsYU4xRDJUYXNxaTl4SnkzTzExem5XMmktVHlWbUJUZFJuZTNIQWQ4aUVXV3NCQUc5WmdhamxBRGd4MWIwUVFhVl9Rbll5aHg4NlhQT3pZSFFxLTZR0gF_QVVfeXFMUFkxemxUYTU5d25XbFFzSVdyV0VKYzVQUXBHeWROMERsakl5dHNlT29VTlhqampXQWROMDFmZjZ6bTBzY2ZHMUR3MVJOLTczdWtiWkRCcFVpQ0V0cFVFREh2bzBUOHp4WldTYk9zaF9vNXBDanQxTG4tbWlFSDZJMA?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "US",
+      "category": "country"
+    },
+    {
       "source": "The New York Times",
-      "title": "Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings - The New York Times",
-      "summary": "",
-      "published": "Mon, 30 Nov 2026 23:37:13 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tOFpXNmw4OU9BY1BRbjIyZXd5X0lPRGNQN1BqWk1acW5KRHBkT01tM3UxT3k4TXZFNHllN3RmcGk4SWVyT3RmQXhTSDEzNUUzd1FFeHBkYTNsVlp3bEZjZEVaT2FlcFJud0ptT193V2cxY3JaU09wT19n?oc=5",
-      "image": ""
+      "title": "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels - The New York Times",
+      "summary": "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels The New York Times",
+      "published": "Mon, 30 Nov 2026 11:33:37 GMT",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XMml6U0RhN2pxY3lnQnVUQk54T0JWTk83Q3pVWWtOU083N0hEenlaRHFjSzZFZDAza0NaZEQ3YUk5cUg1eTZwSTk5YkdwbDJBX3VpS2xKcXduMUtDektGV0xCVTBoWV9naVZnc2trSGpRSTd1bzFkdFNITFA5LUE?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "US",
+      "category": "stocks"
     },
     {
-      "source": "CNN",
-      "title": "Millions face ‘life-threatening’ flood forecast across Los Angeles, Southern California from El Niño-fed storm - CNN",
-      "summary": "",
-      "published": "Mon, 30 Nov 2026 21:14:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVW0tX0kwVUJzT0FQZ3NlbkxWZ3hGdkE1OVVsemE5V2dvRldYNmwwdUptU1N0Z1pWMVR5SEVha1NGWkg3Y0FhaGhMQUtHOGZUYU5UNnoyUHR0TGp0aTJ6ejNsSThIRVNfZDFEY3hRZEZVaUFNRG1KUjg0LU5RRjhKLXhtVDJZMjJ1LTBrRC1sUzdRT1ZsdXVTcVBzOWJ6M3FqbXpkNENSbDNqTV9MMGc3OFgzLVgxbHNiUTN3?oc=5",
-      "image": ""
+      "source": "Yahoo Finance",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq rally to cap volatile month, Anthropic stock surges as AI trade reignites - Yahoo Finance",
+      "summary": "Stock market today: Dow, S&P 500, Nasdaq rally to cap volatile month, Anthropic stock surges as AI trade reignites Yahoo Finance Stock Market News, Nov. 30, 2026: Tech Stocks Keep ",
+      "published": "Mon, 30 Nov 2026 21:28:59 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmE3bG1Fd1pZV0YzYU5DYTB5SHA4alVWXzJaWEVNZXp4SFhNZVBsSlQ5N3BUM3lPd2tHeHpzcHNYeU8zSVJ5SjlsZDlvdUFXQ056eWU0MkpycDlFaEt5NlhUSlRXbTFQN1dueGQ3SGEtdEt5N0ctSVRIbkM2QzRxQktmU0g4cjRHQ2g1aXMyMjUyYTlvT3UxU0FCOVNUeEZxWnU3STVLTHloLXhlYTI2UWpkaTd3WlJnUVNoS1d3?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "US",
+      "category": "stocks"
     },
     {
-      "source": "ABC7 Los Angeles",
-      "title": "Los Angeles weather: See rain timeline as Southern California braces for potential life-threatening storms - ABC7 Los Angeles",
-      "summary": "",
-      "published": "Mon, 30 Nov 2026 23:57:53 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHBveFJoaFppc1F5bWJYdDNscnYtM1BEb1l3UHI0UDFkUkdZdWpLcHo2UGNtLXVMbFl6cTRFYW96UjBScDJFbHJCelZLaE5oSnZJeFhUWmFfVGZtS1Znd3RHWnpEVnFWVXlQWFBtX2VJZGtSWTFYMnJuTFprdzdsWDJsY1ZqaEFJ0gGOAUFVX3lxTE53M1lpY0dkY2g2RXVsR1hYcUlVeThwUWdHS29WUVhuMDg1dXkzWlFFTVBxTFNZOXIwQXIxY2dJemRDdjQ1THFXa0EtWERDZ1VMcE5RblZuOWRqOHdJOXpEVG5yVUd5STFUYU5aNHdvbFZ6d0dSZFFQMG9SakhPY3pZZHNDQ05EdXBsdGVES1E?oc=5",
-      "image": ""
+      "source": "CNBC",
+      "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates - CNBC",
+      "summary": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates CNBC",
+      "published": "Tue, 01 Dec 2026 07:29:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tTDJQZ3hGdElIM3plQlpIQTlsQ3REZElyQmxMaWVYOWhDMENpNlN4TXI4NnhpMmVvZDMweUE0YUFnZ05XNjNLN3k0akQ0QTRmeTFfZWVBMGhuM1lMREtBM3JaRXVOemQzcGhwbHhraENHYzFTalBR0gF8QVVfeXFMTzdtemp4aUlIT3U3ejAxempRd3paWHRvVGIzYUhnSmVWSnp3VEhiM3EtOGxpZldzNWRoRlg2MHlSMjFGWmJLeXJfaWluTGkwZ29fTl9iN2pybHQ1RHdFbVViZlh0bHFiZDNLQmdHN1MxYUdyYm5WLUNPaFh2Uw?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "US",
+      "category": "stocks"
     },
     {
-      "source": "The Desert Sun",
-      "title": "Sandbags available as Coachella Valley under flood watch. See forecast - The Desert Sun",
-      "summary": "",
-      "published": "Tue, 01 Dec 2026 00:46:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMGtzTDkxeHlmR3daTmZlOWI2aFNtR0I2am0wV2RKUEV6ajJpQy1xVkVhOEtXQlpRUkVJTGVfQ3dteHhLUHJ4UDNrWm5OQ1d0NElTXzMtYkJET0NETGV3aEVaeHp2dmdIUFpoWndTeGVYRkE1SjFfSGxQSWJqMl9PSlZQVS1MMk9GQzliMWVzYnZiRjA0U2tmZGxWSzZfck5PZVpGR0kzUjFFbHJVbkNZelZXazZmT2dTdE9TUkRPYVo?oc=5",
-      "image": ""
+      "source": "Reuters",
+      "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks - Reuters",
+      "summary": "Wall Street ends up, led by rebounding Alphabet, other AI stocks Reuters",
+      "published": "Mon, 30 Nov 2026 23:51:41 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "US",
+      "category": "stocks"
     },
     {
-      "source": "FOX 13 Seattle",
-      "title": "Seattle weather: Wind Advisory, rain on Monday - FOX 13 Seattle",
-      "summary": "",
-      "published": "Mon, 30 Nov 2026 23:00:35 GMT",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xY1NxaXRSOFdXeHBhVm5oMUFoMVBvSE16dWdBeWFvSGRTeXh3S1NxN0VDSnI5Nm9ta1FYbElvQnc2RTZnSGlhVDhJRlFpUXZpem5TblZoYlJLWnNNTzRFeFAyQnI5VXZnV2g1M0taUQ?oc=5",
-      "image": ""
+      "source": "SD Bullion",
+      "title": "Silver Price Today | Live Spot Price Per Ounce & Charts - SD Bullion",
+      "summary": "Silver Price Today | Live Spot Price Per Ounce & Charts SD Bullion",
+      "published": "Sun, 29 Nov 2026 16:37:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hT3hFTEstRXBaRUNWQ0NITm80Q0pVS0tOaXhEZXVCWF93MGhBaFNVOVRLamxfZElqVEx0S1hKaUhkbGx6aWY0R2Ywaw?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "US",
+      "category": "gold"
     },
     {
-      "source": "The Weather Channel",
-      "title": "Cross-country storm forecast this week: Here's your timing - The Weather Channel",
-      "summary": "",
-      "published": "Mon, 30 Nov 2026 21:18:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUVvOU9tcDVIVnl1LWlkSkcwOGtLVVJUUS1aWEVfNzVGYVhPVEZXYkNZUzF3ZU1rcFQyX1dkanNYUHdoa0xYd19GSjlXVnI0MTl5NHU3dHAyZS1RWFQ5d1c1b1l6clpoYWNqTjgzNEpSVU9CQUlKNzBPcFJ4cjlLRnZWYmpNUU0xa3RHRHFxYnpJTlVOTnBEUUM4U2hqcXI4SlA4MmlrMW5FblkxWFgtOXBEczE?oc=5",
-      "image": ""
+      "source": "CNBC",
+      "title": "Gold heads for third monthly drop on higher dollar, rate-hike bets - CNBC",
+      "summary": "Gold heads for third monthly drop on higher dollar, rate-hike bets CNBC",
+      "published": "Mon, 30 Nov 2026 04:42:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTEViTGd2QzJWR3Z5UnE2d1dxY3lNaWtiR1dnZ01ZazdUdll3WlZ2ZW1TaGtvaG5DemNCZUZtazZtb0JqYkNLblh3WjN3cEowZGZjQmk3Ty1OdTJZNWFVc285dWExR1JfZmhUUGx6bmFGaXREODFRQnpSUnFEQ0F0RW1YMS1mZ9IBiwFBVV95cUxOaTBUZURSNDh5LVZTb1BFeHpwQnhSa0NKdk90bU1veU9ydkNVS1I1N2NzZkFqVDFERWhuZHp1MExaNVA5am1sQndwYS12VmN0ZEJrNmZCTHhSWndSQXl0WjVvT0MtdkxQdDFlVkZTUkFGNmFaS1dQNWxmMW40ejI5Q1JjTHZRZ09BSkRR?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "US",
+      "category": "gold"
     },
     {
-      "source": "NBC Los Angeles",
-      "title": "Rain, flooding and powerful winds are in the forecast. See the storm timeline - NBC Los Angeles",
-      "summary": "",
-      "published": "Mon, 30 Nov 2026 15:30:57 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQk9HVWhLWkg3ZnA4M0kxb3VDMENoeEpOdFZ1YXFDZlM0ekVjTU12MmhsTEZBSzZzZjJLNWNER0hmOWp6Mk80Mlh2b3BwQ3hlZjllNm12VXlvWmxza2JJUlZiRVE4aVB1UWxHUGNOdVNnUWNRQ2dEU1RyZDZoY2djZEVjS1RYVFpKZlBkZEdPRnlkOWVJN2fSAZ4BQVVfeXFMTjB2c09MaGp5aGpZaDJueFVTejFrQW1RV3c2YlFHQUFPQXZkTXpRQXZlVG5ZQmZoVGt5RFFhQXgxNkE2Wks1dk9PTkVPWTUwNGZNVURLclBUcGU1M2NCNkZCLWdEdFVsUUpxaFVDamRXREIwNDhHbUcwMDl0T2dwb0RLdEcwcWpDOURCQTdnYTl1VWxybUlpeG9sUlFrR3c?oc=5",
-      "image": ""
+      "source": "Yahoo Finance",
+      "title": "Gold Prices Mixed as Stronger US Dollar Pressures Spot Bullion While Futures Advance - Yahoo Finance",
+      "summary": "Gold Prices Mixed as Stronger US Dollar Pressures Spot Bullion While Futures Advance Yahoo Finance",
+      "published": "Thu, 26 Nov 2026 09:58:40 GMT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRnlfVEJMcWJYVzVPSUx1MFk3TDI0Nk5wS3lqODd1ZmoxY1kxMGpxUDM1SWY5bnRMMGx3N2pvSHVTQ1llb0U0ay1VZXZVYnY2UGlHVGJsaVFsazdxcFVOSnBfM0JvcENIQkM2VXkxOHpScWdTNl9TYWdrUm5vTllLRTNWanJ2X2Y3X05hQVdPUDNXRWVGOEZSeXBYbVBfdlY0?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "US",
+      "category": "gold"
     },
     {
-      "source": "San Luis Obispo Tribune",
-      "title": "Heavy rain could bring flooding to SLO County. Here’s where and when - San Luis Obispo Tribune",
-      "summary": "",
-      "published": "Mon, 30 Nov 2026 20:46:03 GMT",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kNUdDa2w0S2g5eEtKOC03Q3lmXzMtRlVNcFhTd3VYUnRrbTNiUDFlRE5CdW5qMy1IQm03bGhESzlWZ2xPY25PUjFJckthSlF2UFFFZ25qeWY2TlJYWjJoYXRacU1Jc2MzMzhua08zNVcwRnFKYTQ4N9IBeEFVX3lxTE1KV1BqRmdKMTBGZ1hIaEl6ZHE4YjV0UnZHMEZGMzNxQUo5Y1hYaWltSjRuTHVLQ2ZzZEFfM3NqVWhLenRuMjJyQjJlWHp0QmUxWTlWM01OVWlfOUJIclkxOXMxX0VJcjJBWk9VYWhOaS15SHRmTHV6bw?oc=5",
-      "image": ""
+      "source": "Livemint",
+      "title": "Is gain in gold prices short-term? Here's what experts feel about move towards $4,500 levels - Livemint",
+      "summary": "Is gain in gold prices short-term? Here's what experts feel about move towards $4,500 levels Livemint",
+      "published": "Sun, 29 Nov 2026 07:47:49 GMT",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM0ZZLWNPN3l4d2ZzYzJwcThUTk1CN0JwNG1lLVF3UDdob0FjVm1ITmNNYS0yem5RWUJTdWFibG5xZWJ3RWtlM29JSEg4RzRmSUM3LVpyV0h6cllCS25LbDhyQWIzbzg1Tk52X2NESnloZW5GcktxZWFuZVdwekNJS1BmNzA2d3BVa3hnV21lQldlM01qSjRnbWtfOTQ5bG5xVTNtV3JCWG5nMDc5NnZuemxZWWNmeWtfM3dSYTZUQzY1bTdpYkI4NUdvWDZxTWotb1AyaXZ5Q1E3RGF2VzdWZVp4UEtESGRvRG1lN1Vyd1hPZTJ6RW5uRGRjMC1OaU5j0gGGAkFVX3lxTE1DVkN6WDc2SzJYUllIZDQxd2w5Y0w3X0RiOWRHTXlGS2RxQVNhSU8xcy1KbmJWY1NPdjNjLWZDTmc2Z243dkxlLVpkd0FwTkxGS0ZrM0U2RkR1SU1zNVU0UGRzV3dIUF9FMjl4aFZ3Zk5oMGdoWmVHUDE3THZmVWVxSjFXcXJ6b3hSbWZ5Q3o3Vk1lN0lBXzBhNFZOSzhVejE2cDRick83V0pFa1RqcHN2M1RRS2p0TU1IN3RFN0xxVWJJTVRFS0hVbFMzWENWbXNCNlBmcU52TmVhZTdEdWtxRnM4Y3ozY29jVDN3bVNMN3NwVXM0bk1haER0UjdCM0ZXR2hITXc?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "US",
+      "category": "gold"
+    },
+    {
+      "source": "BBC",
+      "title": "Met Office issues amber weather warning as heavy rain could bring floods to parts of UK - BBC",
+      "summary": "Met Office issues amber weather warning as heavy rain could bring floods to parts of UK BBC",
+      "published": "Tue, 01 Dec 2026 00:13:15 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BV1RhTnFaRGpnOWdjLVpfMXhiTmQ1elR2ODNqN1hCV3EzOWE3NTNGNVNqOHJlelY2ZjFIUGxmcjdqZk1oejhnN3BRcHFpSlhfNjk5U3ZzXzFINmtCcnlJUnZB?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "GB",
+      "category": "weather"
+    },
+    {
+      "source": "The Independent",
+      "title": "Met Office gives verdict on whether UK will be hit by snow this week - The Independent",
+      "summary": "Met Office gives verdict on whether UK will be hit by snow this week The Independent",
+      "published": "Tue, 01 Dec 2026 05:58:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVXdfU3lZM0tGS1pVTGgwdEx4SWZkTUpzXzBlREhBOWFwWTlWQ2U1b3cyQi1Zb1BNV2FnQ2lNYVlpc1pLUW0ybi1vdkw0LXRweE5FMm0xUGV4SC1fNTVEUnFSUmVGM2JZSHpfUjZaSU9jQzZHelRSR2hPSkE1ZnZjZUVOZTdpR0UtanFmNllLUTFkNS1MSmo3TUJJQzRqbVNp?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "GB",
+      "category": "weather"
+    },
+    {
+      "source": "BBC",
+      "title": "Cold, snow and ice more likely according to Met Office winter forecast - BBC",
+      "summary": "Cold, snow and ice more likely according to Met Office winter forecast BBC",
+      "published": "Mon, 30 Nov 2026 11:57:58 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRQlZaYkNNQTVFckxPUGpUNllfN0RHU3hIWmx3bU1YdnJycldfOFVCOVZOTmVWSVhmOExWNmJVRlJFTGxhcWhxZFFPSDIyMXp4N3VGOUlJVGZmR1oyNHVfNTFB?oc=5",
+      "image": "",
+      "country": "GB",
+      "category": "weather"
+    },
+    {
+      "source": "Netweather",
+      "title": "Coldest November since 2019 for the UK amid record global warmth, with a mild interlude before December turns colder - Netweather",
+      "summary": "Coldest November since 2019 for the UK amid record global warmth, with a mild interlude before December turns colder Netweather",
+      "published": "Sat, 28 Nov 2026 15:08:30 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSUJGSU1yZWctLUE5N2o2UUhRaFhwbVpyaVNaSVhnLVV1cFBDUEEwakdvUFdQLVNyYUc1S0J0YXhqVGpIZi02UGFSS2JBZTZGY0phYmROTUtvX2gwcmJMLTFMQldpTWQ3d2xsVy1HU3p0a2hYMGdUelI2aVRVR3pacXdmY0FWdy1qTERMUF9Ib0hrakN1OWNyTy1fRDJMaXhJRndELTJidC1GQ1hpclhXQy1lWkN3MS04QzVrYVM2Qjc1UzJPR1pyVWVvVUFCMl9KTWcyNnI2MVQ1OHV5VHhWQzB6cGtldkxZMU9PVWJsc2EyZE9xbXNwNkhMWEdFR2M?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "GB",
+      "category": "weather"
+    },
+    {
+      "source": "Time Out Worldwide",
+      "title": "The Happiest Place to Live in Every UK Region (2026) - Time Out Worldwide",
+      "summary": "The Happiest Place to Live in Every UK Region (2026) Time Out Worldwide",
+      "published": "Mon, 30 Nov 2026 16:03:40 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWlZBYzM0UXp4dG5IajNtbGlIQTV0RndGRUZXYVJvSTBHZHllUUpZaFRqVWsycVJEVHZscV9WYVQtZnJac1JlUkVjOWMwdF93aVdXYmxUemNfU1NoVEFGcEZTbnFVUG5JNE1ILW1ieEJkNDUzSkl1UEJ4U0Z0TkdFSFhCTGs0Zw?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "GB",
+      "category": "country"
+    },
+    {
+      "source": "The House of Commons Library",
+      "title": "Changes to UK visa and settlement rules after the 2025 immigration white paper - The House of Commons Library",
+      "summary": "Changes to UK visa and settlement rules after the 2025 immigration white paper The House of Commons Library",
+      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXb3hZSG02UTNOZXFvbVV6aHdkZ1FBcTI5QmlrYnFCX0ZnQ0MyOGFULTlkZ2N1UGloZHd3N0xkT3J6VE1KRFdfN3RxLVV5Q3BEbmhwTVJ2Zld6M2owTTNuZDZnQVZ3cXp5X0ktakVGUEJna29h?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "GB",
+      "category": "country"
+    },
+    {
+      "source": "kbbreview",
+      "title": "KBBG rebrands as ‘DER KREIS UNITED KINGDOM’ - kbbreview",
+      "summary": "KBBG rebrands as ‘DER KREIS UNITED KINGDOM’ kbbreview",
+      "published": "Mon, 30 Nov 2026 10:47:35 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMjIwMUJYV3p1dXUwRTVWMUxzcjNocmwtTGkwUUtQbTJMRUR1M09jNExKekhVU0ZfMWVEVnRPWlFGOTR3SXk1RndaOV9FTTZHSnBoVWlhcjJ1SW9RYUd3R3AwUzRJWDhfMVBkOF95Ukl6TnI2MU1GZHliREFlanBUR3VnVWgtdw?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "GB",
+      "category": "country"
+    },
+    {
+      "source": "Hürriyet Daily News",
+      "title": "Türkiye, UK target 2027 for expanded trade deal - Hürriyet Daily News",
+      "summary": "Türkiye, UK target 2027 for expanded trade deal Hürriyet Daily News",
+      "published": "Mon, 30 Nov 2026 05:24:27 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORjRsYzcxTEdaeEpIejBneXROQjR0Z3ljMkpwbFpjc0xMTzk1aGVJbkFGWXdZWVJJUlpNcTV6OUZPV2tqOG1pOWc4amh3MWpsN0RBTWhaNmF1bUlrb3JjdzA5QmZZUTNGd1dub1A4NElQRUxua0haTTNZbHU5LVZSM1lSZlJwX3ZnV09PaV90UkI?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "GB",
+      "category": "country"
+    },
+    {
+      "source": "Financial Times",
+      "title": "How to get more UK money into UK equity markets - Financial Times",
+      "summary": "How to get more UK money into UK equity markets Financial Times",
+      "published": "Sat, 28 Nov 2026 05:02:57 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcXo0b1hzQU82XzUwVzY5WWpBTVRtei1QN28wNTh2TnhjVGxMdWpYRHJyTG1wN0FEMjJiQWdTUFZ5ekFvSTBsNXd6bThfVkxiRWVNajRDQjZRaHViNEVqUnE2TjVabkgyQlVGTHZqWURoT3hkRkx1OUNpNWlPY3VJc3Q2Ny0?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "GB",
+      "category": "stocks"
+    },
+    {
+      "source": "Yahoo Finance UK",
+      "title": "Stocks struggle as Vistry warning knocks builders - Yahoo Finance UK",
+      "summary": "Stocks struggle as Vistry warning knocks builders Yahoo Finance UK",
+      "published": "Mon, 30 Nov 2026 17:37:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONGNGa2tDemU4NGRxTU9oY3pIUHlqWGVtRk9pcG91Y05yckltcGFXUVRUODd3MVBqZnhyb2pyTlJDSWZiZWFYRnFEaExYT25lV3VsQTdfaHg5M04xTnRCRmw0ZWdBSDhXUkw2U19CRnBzaTV6MDdUNWh6OXR0N1Z4RmhVZ3g0Ry1xaGFLaWFJZw?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "GB",
+      "category": "stocks"
+    },
+    {
+      "source": "Interactive Investor",
+      "title": "Insider: two more FTSE 100 bosses sell shares worth millions - Interactive Investor",
+      "summary": "Insider: two more FTSE 100 bosses sell shares worth millions Interactive Investor",
+      "published": "Mon, 30 Nov 2026 07:50:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWx0clBRcGlMXzU4UnJkd0ZZaXlXMmlheFVJaGEtMVV3QXpvRkNIR0syQ2dma2RGNVN1UzZFeHBYLTFRWVdRaWtIYWlIaU16NUxHMlJ3YzYzdlZwaGh3SlZSdGI0MGFLd3prQ25ZMHI2dDVyN3A3YnIxTXBuTUJCVks2VHJrWmRaQ29Vb2UwTGFlemNiMEFNRm1QMmhmdHdXRTJISlZPdVhtbG1VYXc?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "GB",
+      "category": "stocks"
+    },
+    {
+      "source": "Morningstar",
+      "title": "UK Markets Brief: Capita’s 74% Plunge Becomes Westminster’s Problem, and London’s Stock Exodus Continues - Morningstar",
+      "summary": "UK Markets Brief: Capita’s 74% Plunge Becomes Westminster’s Problem, and London’s Stock Exodus Continues Morningstar",
+      "published": "Mon, 30 Nov 2026 09:02:32 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnZORGJtbE1TS3NFTTROYlZpdDd4OFloRVRzcUpSWUxFRU9KX2c0b2toQU9xb2cxX0xQR3JmNVFYTW5vVXVnNkJqWS1ialR1bkE4YmExLVhTVVExR1RQSkRoWUV6dGgtbk9LQ2x5WHB3ZW1qd1ByU3pwbVZZSktFZUhGVHRwVDFkRnQ3TjBHYXFRT2p0cElwTEQzT0FSR3UwOUlCV2J1T3h4Rzc0ZUxCaURXWC1zMnR6ZHpvUVdLVE9qb2Z3N3FzcC1vNFRWSGs4ZEhhbHJB?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "GB",
+      "category": "stocks"
+    },
+    {
+      "source": "ING Think",
+      "title": "Why it matters where central banks keep their gold - ING Think",
+      "summary": "Why it matters where central banks keep their gold ING Think",
+      "published": "Fri, 04 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZUhNanRfUktOS2Q2dlJNeUZQMERlMVhTRDFUR0pNRlpmQ3dCN1UzSUhDeV9ucmVfUVAwbV9yU09oQ2VKd1dnbFJtcXFnZ1VHQlBoWTg2M2ZieFRrNGRsRlJ6Mk15QjVKUDRuSnpYcVgzMlRWTlMzZ1pZYWZ4Rjg1Ri1sdHc3QQ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "GB",
+      "category": "gold"
+    },
+    {
+      "source": "BullionVault",
+      "title": "Gold and Silver Jump as Weak Jobs Data Crushes Fed Rate-Rise Bets - BullionVault",
+      "summary": "Gold and Silver Jump as Weak Jobs Data Crushes Fed Rate-Rise Bets BullionVault",
+      "published": "Thu, 02 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNam00d25SV20wNktEVFZpTVZlVjQ1SUtkVlI5dXFsWmpJRURqeGJDMHhldmE3RjVmaW9OU0l3WVBSeXJteXRGZHhRTUVGOWFwN2R5ZmN5ZFJjcVEwZThKbFNRNnIwTDduVWtqeVh2MHQyRk15Ym5uaEtmMkYzVkViTFZfUXFmS0FibDdkNVVCTDJwa1U?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "GB",
+      "category": "gold"
+    },
+    {
+      "source": "FashionNetwork France",
+      "title": "Laopu Gold sees earnings growth slowing as bullion retreats - FashionNetwork France",
+      "summary": "Laopu Gold sees earnings growth slowing as bullion retreats FashionNetwork France",
+      "published": "Mon, 27 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQmRUdXZ6VmlHcEhCTzBmbWdISUJodFo5MEhiaFhwR0JUaTkwaFZBMDVva2lUZjVLN3FaLVY5SF9DajZvSHJpZWZGbzBLakZnVG1QbEYyQU1IcEszTlZ1TlU1QUxQWW5nb3hnWU15ejJWc3ZLc1VXakUyb3hxNjVVT196VlRIOUZ3TEEzUlN2WWh3aXZQLVpTWXJZVjc3VVRsQ1IwRWstWjl6RWc?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "GB",
+      "category": "gold"
+    },
+    {
+      "source": "Forbes",
+      "title": "Gold Price Today In The UK, 30 November 2026 - Forbes",
+      "summary": "Gold Price Today In The UK, 30 November 2026 Forbes",
+      "published": "Wed, 21 Jan 2026 16:49:49 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wMW1PejZjZzZlR2QwWlFWQ3JzNHpoUjg2X1NhX2t0LUhIdEJjUHktanJZVHVYekttd1ZjRlFBTlFsbWZvalMxbjR5TnhpRGZTSTZ1SjRLcEJuTVNXbURSTkNwMTMzUQ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "GB",
+      "category": "gold"
+    },
+    {
+      "source": "The Weather Network",
+      "title": "Where's the chill? Record-breaking heat hit Canada in November - The Weather Network",
+      "summary": "Where's the chill? Record-breaking heat hit Canada in November The Weather Network",
+      "published": "Mon, 30 Nov 2026 22:41:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNFRtWVo4bEtlRWhXQzBSeGRHWjNiZGI4NEJRZldncThYNnh4ZDc4R09pRW1Vd1NMd21IdEZkYWJRbzhlVTUyVTZab2J0Z21CU0x3cDB1eVlDb2hVWEhoVGlFVGNtOWxIbC1FTWc5dEt5Smp5LWd5NzFNaWM3WDl0TU5WTGRQOGRTVFZpYzQtd1o0VE0wR2loNU9YR2FsbEJ2Vm54V191X1hWTEItYS1RQXl6d3ZWZkZGcW5wMA?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "CA",
+      "category": "weather"
+    },
+    {
+      "source": "Thunder Bay News - TBNewsWatch.com",
+      "title": "November the warmest on record, Environment Canada says - Thunder Bay News - TBNewsWatch.com",
+      "summary": "November the warmest on record, Environment Canada says Thunder Bay News - TBNewsWatch.com",
+      "published": "Mon, 30 Nov 2026 21:05:56 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOODdSc1FqeVgyV09TeXE5U1F0NHJGajBDRlduRTJxdWR5LUY3TTR3MTlSZFYySGNGb3ktZ0xSRDlEVHNBZFA5aEVUOWZjVEVLclRaTnBQa3J3d1RBdXBkclNKRkRfYXpmeWZ6WjJYaTJZLW5tU0k4X3A5M3JPTVhYemVlb3ctOXNzSVRqZU1lcnZxZmdFdzI3Wk03TTFNU1VOV0U0UA?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "CA",
+      "category": "weather"
+    },
+    {
+      "source": "CBC",
+      "title": "No-snow November sets new weather record in Ottawa - CBC",
+      "summary": "No-snow November sets new weather record in Ottawa CBC",
+      "published": "Mon, 30 Nov 2026 23:04:03 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUFfOWk4WjdwSFVYMkdIOG9BTzh5M2k4NkswY1dBai1kZ2YxaFNrOHgtVVp4STlTdTh3Qlp0NnhDb0RIS0NxRzBYX21JYXdacmZLckV6YnhMRnJ0SktaY3FTRFZ5d1hpYlJfMzJkeDR2aWZtQVBXajVsT2lQdHhiSER6NWtoTkYyQnV2WEE0dFRaMjFrSlE?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "CA",
+      "category": "weather"
+    },
+    {
+      "source": "CTV News",
+      "title": "What will the winter weather be like in Ottawa? - CTV News",
+      "summary": "What will the winter weather be like in Ottawa? CTV News",
+      "published": "Mon, 30 Nov 2026 12:42:02 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPenZrQzVXQ3BQS05JcVVRTXYtSVJSbm81Z21ZTVluYzBWTF9RUEhIN3VqcWlHS2c3aUJlYVJnUDJRZFBoV0JMQ3J5aUVCR2tEeFFidUtPWUtuUFRkUU80a2tob2JjQ3B6ZE9lbEpKVFljYmI5R2J2QmlrZXp5RHhWLU5JZmIzRW8xbG1tVGRJZEM?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "CA",
+      "category": "weather"
+    },
+    {
+      "source": "The Globe and Mail",
+      "title": "2 Safer Canadian Stocks to Buy Now With $7,000 - The Globe and Mail",
+      "summary": "2 Safer Canadian Stocks to Buy Now With $7,000 The Globe and Mail",
+      "published": "Tue, 01 Dec 2026 05:14:12 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeUZEdzdEeUdZVXNrTHgxY2pJUno1Zk9LZnBaWVJmSExNNkZ6Wjg3NHNERWV6Z1d2QVE4NjZCYnQwdzl3RnhJeWJoTm1fWGh4NEJ4elRVbko5QTR4OTRIR0ttQklUUVJIUk90NmJOSGFDSUQ3bFRHSVF2TDVfdXVsb0ZGeE9POWdmVXRoSlVic2xwYnN4ZGNIT2F0WEk5QWpiRl9fckdSRi1PUHZEdkZvLWxCd29xdHVxbmtyMnk0a01tVmFlZGhzODBR?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "CA",
+      "category": "stocks"
+    },
+    {
+      "source": "Morningstar",
+      "title": "Can Canada’s Stock Market Stay Ahead of the US? - Morningstar",
+      "summary": "Can Canada’s Stock Market Stay Ahead of the US? Morningstar",
+      "published": "Wed, 04 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSzM2ZzFpV1BKX1gtUkFHd05zVTFoUGFqZWVDeG9ta1Zic0JfNXhzVEhSamh1N3dVZFc1bkZsamUxekdNREIwWkswZzBjVXdCLXFLcklDbFlraWlIRTZHTnVvSm9mblJLaUNRdEdxU0RtdW5BMHJlR2lSa0l4QlhMM2dzX3BVb2tHU0tF?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "CA",
+      "category": "stocks"
+    },
+    {
+      "source": "Investing.com UK",
+      "title": "Canada shares higher at close of trade; S&P/TSX Composite up 0.32% - Investing.com UK",
+      "summary": "Canada shares higher at close of trade; S&P/TSX Composite up 0.32% Investing.com UK",
+      "published": "Mon, 30 Nov 2026 21:30:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdTNid09tLWVoWFd5dUd3M2NnVkJPOVdxamhNTXliWnN2S3ZzalVsQnV3aDI4NmtsUFBOTk1IOEpxUkMwUHU1WGJ0bGxfUGIxdi0wYVk0eE5FSUlnVEd3bjQxbUVGYXQ2U3QyUzVnbGZjU0xuV2pJdXlJR0VjTmZPenAwejBicWNNZDBLc252M3RuRFh5VzVGRnpsa2pTNkQwdi1rTGlBLW9MbW5KRjlMZlc0RTJ1NXlJ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "CA",
+      "category": "stocks"
+    },
+    {
+      "source": "The Motley Fool Canada",
+      "title": "TSX Today: Why the Canadian Stock Market Sell-off Could Intensify on Wednesday, November 18 - The Motley Fool Canada",
+      "summary": "TSX Today: Why the Canadian Stock Market Sell-off Could Intensify on Wednesday, November 18 The Motley Fool Canada",
+      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbldlUE9NUGZzWXRxYWRwV1plRnhpSkRFbU9pU2xqRngzODY2SGl6cGM3SDhwQTBWRWZKUG1mQkpTWC1ZbU9DYXp2Ym14WEVGM1pKN2xrMUxjTURpNFhxOUgzOTkyZEV0YkdnZFd2OWV6ZVN0ajBTMHZoTHhzUFZhM3E4VFhtaTZHWmxWNWtOSHFoVWxqSThMRmJNVUJmSlZQNGxYY1d1TEZnVXoxNU9tMlFCbjVCaGxG?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "CA",
+      "category": "stocks"
+    },
+    {
+      "source": "Kitco",
+      "title": "Silver Price Today | Price of Silver Per Ounce | 24 Hour Spot Chart - Kitco",
+      "summary": "Silver Price Today | Price of Silver Per Ounce | 24 Hour Spot Chart Kitco",
+      "published": "Mon, 30 Nov 2026 19:38:14 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yMEZVZlBMcVNiamZhXy0zc09ncWhlZDByYTFoUnhVWTBZUExUVXdKYzFGNkUzdGg5cG9EUXZUVXJuaVRITHE1bnhtbw?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "CA",
+      "category": "gold"
+    },
+    {
+      "source": "Canadian Coin News",
+      "title": "Gold, silver showing signs of a rebound - Canadian Coin News",
+      "summary": "Gold, silver showing signs of a rebound Canadian Coin News",
+      "published": "Wed, 19 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HOS1FcWdsMHR2clh6ZFN4ZDRvQnkyN1VzVV9qcUdvVTBuT1pycVpaNzdUbXZ2MHJhTUF4Ujh6U2c4aFhTblFCX1JBR2d1V252dUs0Umx0bExvZV9acTYxZ1NMU2xJMGxfT1pwZW44NC1ZelBQQlBj?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "CA",
+      "category": "gold"
+    },
+    {
+      "source": "RBC",
+      "title": "Surging gold prices, inroads to foreign markets cushion Canada’s exports - RBC",
+      "summary": "Surging gold prices, inroads to foreign markets cushion Canada’s exports RBC",
+      "published": "Wed, 20 May 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaHdqVk5aUXZNV29pTHJqbFpDUEhBSFFFdzh0RXZNUUtYdUFxWmVkTWVfNGprU0RUYjV2Q21TOHVpNV9lZE1MN0o2QjQ0MmY3TzBILXBSMm5IbVZvRnQ2eVBWSlNfWFdrYVVxLU5fZ1ZUY0tqQ2tvb0R2RkJSWHU3ejQ5RFMtS0p5VmFMYS14OXBkS1RXQzZjQWdWajZNQkxOT3R2aW5wSENTZkxfMlhYNk9OamdHdjJac0lUMDkyLVRubEFrVzJpM05UaDVjbkpVelZHRzNVMU9sRXZnd0FNdDNsNA?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "CA",
+      "category": "gold"
+    },
+    {
+      "source": "Financial Post",
+      "title": "Posthaste: If you think this gold price plunge is bad — just wait - Financial Post",
+      "summary": "Posthaste: If you think this gold price plunge is bad — just wait Financial Post",
+      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lMER4cmo0c2R0R254VjFyM2h6SWRVQmtGQktGQjNyTEQ3aldIRzlYUFVTSlFGeGtvZkpXOHVOdlB2c0F2WEFTUy10dGRHWEc3ZkhaVVRiXzIwaGdZMlE0OW93Ui1zU0ktV1hLQ01ZZk5rQQ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "CA",
+      "category": "gold"
+    },
+    {
+      "source": "The Guardian",
+      "title": "Two children die hours after father drowns in Sydney, with mother later pulled from water - The Guardian",
+      "summary": "Two children die hours after father drowns in Sydney, with mother later pulled from water The Guardian",
+      "published": "Mon, 30 Nov 2026 19:46:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaEJqbDQ5dzlMMXVkZElaM2JsYUJUbTNVSUpSTGdWN2ptZkJFWERGTFdHR2FUVjlwNm5FMXIwOU45XzNzbmlsREtjWUJ4UmswcVV3c0E2YW55UEtyMkkyNXdOaEh3MFdXNzhZbkh2N2RwZ1ByTlNvNTJpNlZGdGp6R1g1UC1DZENmOHktXzBRbUxVM002V19WMEpDZHlCYTZWRDZueW44dG5Db0F5Vno2Qm1nb0xaSG4xN3o1R0dXNVZWT2piNXZYcg?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AU",
+      "category": "country"
+    },
+    {
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "title": "PM distances federal government from Labor's defeat in Victoria — as it happened - ABC News & Headlines – Australian Broadcasting Corporation",
+      "summary": "PM distances federal government from Labor's defeat in Victoria — as it happened ABC News & Headlines – Australian Broadcasting Corporation",
+      "published": "Mon, 30 Nov 2026 19:59:58 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ2ZHWm01cmJSc3FkNzZwVWk3TjRrd1ZyR0U5bkxmQllRUGZzbm8tMk1hWWlla3poblhkVXJKb3k3Y2xkaXlXMzRUQzFGZTNDME96ajQxandLZEV1UGRwU0J6WkpKN2ItZ19vcGlOYUl2N2doTHlocXdWdmZFNGRHVXl3Vk1XOURN?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AU",
+      "category": "country"
+    },
+    {
+      "source": "Nine.com.au",
+      "title": "‘May have been me’: Head’s admission over ball-tampering report - Nine.com.au",
+      "summary": "‘May have been me’: Head’s admission over ball-tampering report Nine.com.au",
+      "published": "Tue, 01 Dec 2026 04:18:08 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmE2V2NLWXhTLXJfRHF3cTNCSldXWkVhSlJBWTlQNTNXNnBCUzdfVFNKQ2hCUmZmSjdocWx1VEwyMncxTWpJT1M1bEx4MHhURVByazZxN1FBOThJUWVBcE02S1NZSV9VblJ1WENqMF9GNmdCRno3SWE2VHRQT2toNVo3T2wyalpIYUlOUmZmaVV1Tnc2U2w1UkdyaDRwMmZwRnVaOTZ3QW1ndC1BbFZ0eGlfZGZBXzQ5WC1VR3dxV21ubHB4R21oZGk1QkVQZzBjYl81eGw3Vjg3UVRPS2c?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AU",
+      "category": "country"
+    },
+    {
+      "source": "News.com.au",
+      "title": "Bunnings releases CCTV as it makes big move - News.com.au",
+      "summary": "Bunnings releases CCTV as it makes big move News.com.au",
+      "published": "Tue, 01 Dec 2026 03:16:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZjF0enNkdkc0aEVXUy04eElRUjhVek5CUWRPeGViVmJ0YUxFTm4zNlJDNS1ZSlVvSFloaGdCaVpYZjQ4SHBEWmp6NnREemlKVHNUdFNXYnNRa2JOR1F5MXUwMEk0MnZFcmtWVXM0RzlpSExncml1eVVibENVamJBcHR2dENHYlhKbHpuTjczTzhiUFR1Y2Z1SWVLVWY1UHp6c2VTeC1HczV3aF9vRmlEMEowNnNlTTBfamktLWdYQ2UyYTBUOEZ2N05GY0hBdkI1c01NNlBzOWdVTXRQSzM2VjUtMNIB6AFBVV95cUxPUzZ5djJUSDR5SzhGYXRvTVNUR0lKQVpqY3diaXhqaGxCSjdsRTYwVUcyZjB4ek9pTkZXTDN3R3NVaWRpWFZveUo0czJTVnVhMEtqNXBCanV3RVhDa1F4Xy1XTkhvZ2hLNFNoUVZkTmxmb01kY0lZLTFkWllETTB0OU5ZcnhrSEdWSDktSTA5dEtlSlloVUxNbWNtYl9EWDZadWNuSncxMXQ5ZFUwb3I2cXFtT1ptSkdlLVFocHR4T1dDSnZPeElENktKSFFGNmI2Y0FTY1dBTzJBbEZCV2lJNWUxVEplanoz?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AU",
+      "category": "country"
+    },
+    {
+      "source": "SMH.com.au",
+      "title": "ASX finishes higher as rising oil price boosts energy stocks - SMH.com.au",
+      "summary": "ASX finishes higher as rising oil price boosts energy stocks SMH.com.au",
+      "published": "Tue, 01 Dec 2026 06:53:34 GMT",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZExkRFpHTFZfSW03dXRITWN4ejBJNk05LVl0TVJlUUtSdWxfWUhwRW9jTW5aVUhlVDMxTVNDZXVzd0E4bGR4YjZpcTZfXzg0Mm41ZjM3WFo0dUhPbXBNZ1RFX2pBWnlwVUZSWHR5cGZGNlZUTW5YcGtVcUE0V1ZnV21XR3JDaVF5N3duX3pqdWg1Z3NRUkREUHlUZ3ZWWGxJN1M0VVZTcmZJaG1lMVJ4cw?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AU",
+      "category": "stocks"
+    },
+    {
+      "source": "AFR",
+      "title": "Too pricey, too bullish: ASX investors may be fooling themselves twice - AFR",
+      "summary": "Too pricey, too bullish: ASX investors may be fooling themselves twice AFR",
+      "published": "Tue, 01 Dec 2026 01:55:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQelJXOU05X21wQUx1N1RjckQ2ZnJSRGJJcWlpNUVmREI5Um05RThfNkJPRW54Wkp2UWtaTDVSQmcwY1hrcEVwUUlSU2FQLTU3N1RrOVBsX3Z5bkZSbU5HM0FpdzBUUnhEQnZKbXhoc3ZTM2tHRFFjQ2tvT2p1dkVHMDAwVE00Z3dpaUhDaFVVY0wtbHF6azEzSDViLWZMd0t6WGE1SlZoeXlOV25XOWdkc0IxNkRXUlU?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AU",
+      "category": "stocks"
+    },
+    {
+      "source": "CommBank",
+      "title": "Aussie shares gain as miners, tech stocks rally - CommBank",
+      "summary": "Aussie shares gain as miners, tech stocks rally CommBank",
+      "published": "Mon, 30 Nov 2026 06:03:07 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOW1ZZkpCYXVZOThNNEt5Rmc3M1d1YWhuSnNPRlRyMnlJOWxJTUoteDk3V19CWTdEUy1BdEt3Y1M5X0oybHllcURpaV9penBPN3RXVmhvNXd3YjBLb2Zfa2l5MWNjUlJzZ3loaEVpZlZORUlOR0Y4eGlfeG1jZkxHOFhyalZNcGxVZXhSY2RSQUNZWXZSNFdKWUVHdkV3a2I5VnF5TDNZVmE?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AU",
+      "category": "stocks"
+    },
+    {
+      "source": "Mitrade",
+      "title": "Market News Today Australia: Gold Retreats From $3,700, US Dollar Surges as AI Stocks Rally - Mitrade",
+      "summary": "Market News Today Australia: Gold Retreats From $3,700, US Dollar Surges as AI Stocks Rally Mitrade",
+      "published": "Tue, 01 Dec 2026 03:16:15 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQlVFdTE5WlZieU02VzBHYVJpRFRId2VNbUw1Um0wNFNMQndwY1VROUhtYnV1NV9Cb1RWLXFPR3pRSXBRRFZ3WVJTWXhvRmNZTUxRS1lkem1xQTEwblNLa21qR01rZlE1SnY4dUxDLUxySXdQVXZ5UmhwZzFPZ3FtbFVSS1BsSjVVZEdfRmZ2ci0yWG9jZU9HYjR3bHFlZ0lodkkwYWQ4aXBIZw?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AU",
+      "category": "stocks"
+    },
+    {
+      "source": "News.com.au",
+      "title": "Price of gold in total freefall, $22.5t vanishes - News.com.au",
+      "summary": "Price of gold in total freefall, $22.5t vanishes News.com.au",
+      "published": "Sun, 29 Nov 2026 04:52:03 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRm5rbGxNOVBWZS1FTThGbjNTa0k5RXlwZDFtS1VaSWtCZllUR0g4Um1BZWt4c0dRZW1GZEt2RkNxSkViZjNNcF9EeVBGUTRQUkFzdndJNDlSTzVWR0RfLXdGazlvR0daYVc1Sk82YnYzTkJyS0Q2dzV2aEFwamtuSC1SWlZWemFNWkN4TWRsVnZlcXpBRTFKNlotU2psZmxiYk4za3lTd1cyeFVxeGI2aVlKUmc5SlFYSWhXcEo4TmZMaUlLQ1psRUdnUTdLdjVIU3ZQN2JRejNsT0dPWFdiMWhhMjQwUURVa01JNF9xZHJSejRPb2FB0gH8AUFVX3lxTE1hY3lSWFViR2pTN3NtaE5JM29odVRaMTZCMmVtUDUzV3lwOW0zWXRwSlowY1dvM1NTMXZoRDFoZVQ1eEI0dmtmdkxYVFV0aHhoWG10ajEzeDNfdkZESjdybVp2NUJfejhxSWE4WVRkSkJfejZvcFhqNm5mdnFfQTNRY1B2dzkxbVJUaDlwelpQXzNLRUtnR2ZMSE5TMEVoeDFYVm5LeDgxQ3dfTzRhQWtlY2hTajVjdUlHekJKbjVKWExfMGFHNEc1Ukx0bWQtc05hSDJ3eG1qRkZOVjh0bFB5dHB3NnFXOE51TXVDSFFaeEhmLWQ0SWdhaEdhZA?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AU",
+      "category": "gold"
+    },
+    {
+      "source": "Yahoo Finance Australia",
+      "title": "Gold steadies as investors return to precious metals despite mounting US rate hike fears - Yahoo Finance Australia",
+      "summary": "Gold steadies as investors return to precious metals despite mounting US rate hike fears Yahoo Finance Australia",
+      "published": "Fri, 27 Nov 2026 03:38:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaFFEdlVId2pvaGJVdXJHUGxJei1Mc0RrVFNIUFZadlBIWFpDeFZteHB6RXdyVkR6a29nbHBLN0pNQXhneVNhTzFQbmw1eHpnUjJKUDB5WWtaMHpLZGhsUFdWN3loQlhoS2ttQUYwdU90Z0VFTTdXNHdqOVJrcFhTaGJ2TjNyWEtRN0RMUVV0Uk5vUQ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AU",
+      "category": "gold"
+    },
+    {
+      "source": "eFXdata",
+      "title": "Gold - Australian Gold Miners Fall On Weak Bullion Prices - eFXdata",
+      "summary": "Gold - Australian Gold Miners Fall On Weak Bullion Prices eFXdata",
+      "published": "Mon, 30 Nov 2026 23:28:02 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lTl9KX0hBRGlDNkJhOG5TY3B5clU4SWtsWVE4ZUFCYkgtY08xS29tTGx3dVh1OFVYVWhDY1drelBLbkJTaFFfc3ByTGdkcWtZcE15VS12MjdfMFZKVVRaWThILWhTaWlITy10eEthZFhsQ0pWUXlab2pn0gF_QVVfeXFMT1NHcGZnYTNIY2ZVbHdGai1pbFZhN1NyOWZibnBHTGsxa0I5QUVyU09sbkRmZGJrNDFXay1kZXBlTGVvcGNOR2pnOV9UZHhzWTZtak1qRUtEcHg2YmdBRWhHSlNCX3RPdnFNTC1uakFYMGRwTkptTWlncGtpRmVwTQ?oc=5",
+      "image": "",
+      "country": "AU",
+      "category": "gold"
+    },
+    {
+      "source": "Kalkine",
+      "title": "Gold Spot Price Exposure in Australian Dollars: GXLD Tracks Bullion Through Gold Interests (ASX:GXLD) - Kalkine",
+      "summary": "Gold Spot Price Exposure in Australian Dollars: GXLD Tracks Bullion Through Gold Interests (ASX:GXLD) Kalkine",
+      "published": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPT2Q0UnpMY0tUcEQwNkZlSVBtSk9WZG0yT1JRSWpkZHVhQlFBMVNvNldXTUo2eUhaMFhmVGtzWG5YMm1yMHMzcDBjSHVCQmY3MXpCbWE5T01jZVpyTkFBR0ZMNkZocGVod2Nva2lDRkxwTmFnQ0U0Y0hEUVpvaDBBWnJQZEh1NDgtWmxUWDZGaGI1NXlLME5IbmNuMWdXQnVTVE9Ob3RYNDFFNDhnMHdodGpHSmM0d1k3Zi1RS0tXbVp0TVdZdzBzcE1HTWx3NFg3UG1FeW1aMlcyLTg?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AU",
+      "category": "gold"
+    },
+    {
+      "source": "UN News",
+      "title": "Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future - UN News",
+      "summary": "Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future UN News",
+      "published": "Tue, 25 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YUzdGZHVhQ0w1NWJwVzVMVnZkdDRtSUtrbWM4RVNRZ2xsbVNHQ254WWQ5UkJxZWNDZFJZaW1zWWNNSUhJRFFKYVpJem5sVjJDSzU0a0dnUQ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "JP",
+      "category": "weather"
+    },
+    {
+      "source": "World Meteorological Organization WMO",
+      "title": "El Niño set to become very strong, raising risks of extreme weather into 2027 - World Meteorological Organization WMO",
+      "summary": "El Niño set to become very strong, raising risks of extreme weather into 2027 World Meteorological Organization WMO",
+      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVXJMY3dxaEtBaEtTMzJQZERydE15ektRX0o2SVdEUFlyS2xGYjVsYVZ5UXVtUjNuQnBqbUUzenJiWS1UYnA2blRtck83a3NGMTZsbG9abWlpTllIT2tOa1BKVHpGNWN4RTZQSEJ0N3k3Q0ppR3NteFJxd1FVSHFOeW9MZHBDUnVWTXlPbDBkTEQ5TldRZ2llZmVTNUVEQmNWeXRscg?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "JP",
+      "category": "weather"
+    },
+    {
+      "source": "news - Mongabay",
+      "title": "Tokyo records historic 35-day rain streak driven by El Niño and stalled fronts - news - Mongabay",
+      "summary": "Tokyo records historic 35-day rain streak driven by El Niño and stalled fronts news - Mongabay",
+      "published": "Wed, 30 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb1FycEp1Mlp3dzdvUFZxbzFuYXl3cml0WGE5QnhEam9JbHREekRCWU1vRjQyTTk3bEQzUlRRV2hqUW9sbXBsdVRKcEhSZnFJb1FwaTZka1B2eTdOdmpNNlZ6cXB5Y3pqOXlLSlN3c0Nqa1JPR096bUhualpRSDdFRkNPbWJ1ZnNmaDZRQm9OUVpTOGQxc2k0Y3hYMXJSMTl1bDVGN20zWFQya1lfcUhOOUVQZFZkOFc0cjlR?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "JP",
+      "category": "weather"
+    },
+    {
+      "source": "World Economic Forum",
+      "title": "Facing extreme heat with public-private sector solutions - World Economic Forum",
+      "summary": "Facing extreme heat with public-private sector solutions World Economic Forum",
+      "published": "Fri, 12 Jun 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQkZENG5yYkJIQmlPWDQ5X2ZlSW1XYkpKRXh4UjVHMmUycEtRZkdoR0NBXzlCSk5oUF9yVDJOcEdNajluQVBiV1NaeEExalRVakp4WWdfYk1zNzM4TXFlRGUyWTYwcGtIU19udzItekhZYkM5VEdEXzFMd1J4eEM3ZWlGUzNWSUlLaUlMWTQ2UHEtZmplQ0RPTUFXaHRQQQ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "JP",
+      "category": "weather"
+    },
+    {
+      "source": "Goldman Sachs",
+      "title": "Japanese Stocks Are Projected to Rally Again in the Coming Year - Goldman Sachs",
+      "summary": "Japanese Stocks Are Projected to Rally Again in the Coming Year Goldman Sachs",
+      "published": "Tue, 24 Nov 2026 14:20:57 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcjBac3ZmVDN6RUJ6STYwcVRCeTFoUTRneW9Qbi1FdVhkbWpnQVdNUFVlbUVTd1BzNnYxRVYtdXdPcXMxUkdZQ1BWcWNEdmxub3Rpc1VaTVpFVmdaUG9SME1IMkNnZnptcWY3N1dadVVRMC1Pb2h3UVdjX2FYNXJqemNHOHkwMHN2Y2hKYmpXY1dCSWhyR2ZUc29zVXdtMm1hTnpfN0FuRExJMHpNVTdv?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "JP",
+      "category": "stocks"
+    },
+    {
+      "source": "Yahoo Finance",
+      "title": "3 Japanese Exporter Stocks Facing A Stronger Yen Including Fanuc Stock - Yahoo Finance",
+      "summary": "3 Japanese Exporter Stocks Facing A Stronger Yen Including Fanuc Stock Yahoo Finance",
+      "published": "Mon, 30 Nov 2026 12:10:52 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYkZlTk0xOXdLQ0ZYN2JoeU11SEVpSXk1U2ZzNTVtR2l2M1J4ZlU2WXo2d0xMWHpPQ29pc3JJOG1LV1VYeU1qUzh3czUtNTBpMDkyUGJKU2RiRDJLdVNSMFRSUXZOeFg4QkRuNEtUUVhmWEF1NlA0S3M3ekpCZ0dhUk4ySnRWLVNzMkJMTE4zbko0UDNfbnp4WmxiUHlGM1k?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "JP",
+      "category": "stocks"
+    },
+    {
+      "source": "Reuters",
+      "title": "Global markets rally as end of bruising month approaches - Reuters",
+      "summary": "Global markets rally as end of bruising month approaches Reuters",
+      "published": "Fri, 27 Nov 2026 13:06:48 GMT",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeDB1T1E2SVA0LVpuZFR6d2d5dWFobkEwdkN5aFVmZUZKN1pSVWExbEJzWlZhV0tKcklRQ09yZlFTZklkLTBNSGFwbHBfbHR2SWZoQTdXcWtFdEViWGdQamN2a0JjWjZ4M0Mydmlpc1lrQUdYaFBNVkFBdTQ4djVpbjZrRQ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "JP",
+      "category": "stocks"
+    },
+    {
+      "source": "BigGo Finance",
+      "title": "U.S. Stocks to Launch 23-Hour Trading on Dec. 6; Tokyo Stock Exchange's Hiromi Yamaji Weighs Extending Japanese Trading Hours - BigGo Finance",
+      "summary": "U.S. Stocks to Launch 23-Hour Trading on Dec. 6; Tokyo Stock Exchange's Hiromi Yamaji Weighs Extending Japanese Trading Hours BigGo Finance",
+      "published": "Tue, 01 Dec 2026 01:55:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JUVRXYmpOSFF3V1FqQjd6TTg2bzEwak9sNmVYeUd3ajF3VHZad0R3VTlYTUI3UzRwNHBQWGE1U01hZ1ZMeE5mb2RWbEVVa3JOTWtuVlFJTFdIRHYzNXZzZEhWQkR1SW9ubHdkMTZOZnE3bUhOZ3c?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "JP",
+      "category": "stocks"
+    },
+    {
+      "source": "BullionVault",
+      "title": "$5000 Gold Halves 21% Crash as China Cuts US Bonds, Japan Votes for Stimulus | Gold News - BullionVault",
+      "summary": "$5000 Gold Halves 21% Crash as China Cuts US Bonds, Japan Votes for Stimulus | Gold News BullionVault",
+      "published": "Mon, 09 Feb 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWFwN1VmOWhlczg4RENGLS1QTmN1UC1Hb3ZJQktBb09ZWGNFMFNrdWdYSmsxMzJFM0Uzd21FZkJFR3dGMXQ0bzBRV1l3WjROWnRfcmY1NlY2VUpKRWJqeUxxbGNOeFN6dnhfRkZxaGVXeTVHZlhiVlY3TEtzN0dhM2NKOTlVZGpud04zUmVyY0ZmeHdTb2t3dA?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "JP",
+      "category": "gold"
+    },
+    {
+      "source": "SD Bullion",
+      "title": "US Debt $40T, Japan Currency Intervention, Record Gold Bar - SD Bullion",
+      "summary": "US Debt $40T, Japan Currency Intervention, Record Gold Bar SD Bullion",
+      "published": "Sat, 01 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSnJsY1lGcU1RTl9FV1JtdzliR3pFOGwtX0MwdWNYeWJ3ZDVYOEp5djE3TlhaV3d2QzNRZ3QtNkltOXgyTDN1ek41cXdDWmZCYUE1ZW5TRk5QN3B3eHc3Q3VDX1JUU3h3V0dkemxvRm1mNzlhRGg3VFNjVmRXQkIxY2xRN3kzTkJYb2dscVVQazJFaEJSaWNoYThYR1h3WnpaSTVyYmVCOHhsNkxabmhV?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "JP",
+      "category": "gold"
+    },
+    {
+      "source": "The Times of India",
+      "title": "Gold sliver rate outlook: Fed, Bank of Japan decisions in focus; US-Iran deal and crude oil to guide bull - The Times of India",
+      "summary": "Gold sliver rate outlook: Fed, Bank of Japan decisions in focus; US-Iran deal and crude oil to guide bull The Times of India",
+      "published": "Sun, 14 Jun 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOTi1RMEdlR0hkOVZBZkdKbWgyWTRRaGh4d09ReUt5aDhBZkNfM2NVWHM1dUpYdzdtdHdBb3Bta3c4SHNYYnZOMFhCRHQ5M2piay0tRkUxVEFJNzU2NU5yMkpWY3FxcDNqb1ZsbE5kRE9HaXdkNS1xME12VlZ5WElEVUNrZlJpQU5VUVNYVF9FU21aTXZZUTBGWVlzRXRINHpMSV91cmRKc01lM3gxZGNrQ1B6LVVFbnVUdkpEeGo3N3pna0xkR0Y1SEdrSnN1UEFGbGM5UUpGWVU3TlNob1VYV0FmenNJZnhNUjh3WnJ2cmtObVNzMkx3ZlFXY3gxMkQ0S09xWDdTTTg5RTNvOS1kOGJMQVM4aER6eV9aY0U1bkdwNURv0gGqAkFVX3lxTE02b1gxZmJ6bzFDblFPTHNTOXktclFmZ0xQSkZZWndXamlqeGFPbjNUMVQ4c1d6MzRTck5qVlVNdVNGYUNBMnZWTkVkTldtNDVVcVBVQ19rMFlqclhTWHNTQXptWjIySGNZQk95V05TeTdvNGR5cFM0ZE1XTzM3OEhNYlp4bmJNblBWbnFreGRlTW9XeVZrR0hCTFhEZ2dQQ0MxTVdMdzllaHB0cHVFb25rSGlLMGJCLURNX1JqbnNSTTA1VGc4MTVsa2hHUW54dEk4Vnp3VVlPSmRVbjFnWHhVWDJKX1V3NHpTOGZwcGVUdXlEdVVIWGhDak5XSVc0XzVCcFBoZW9ENUVJLWVSQ0I5ZnZTT2ZLWDhCUWVwQjFVUEJwOURyTWhKNWc?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "JP",
+      "category": "gold"
+    },
+    {
+      "source": "BullionVault",
+      "title": "Central Bank Gold Reserves By Country | Map - BullionVault",
+      "summary": "Central Bank Gold Reserves By Country | Map BullionVault",
+      "published": "Mon, 17 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMVZqS0tBZ1pnd0kyZzhaYUxKV2V2UUFURzlJVmVaUGJPMmhxZ1hSemEwVnhRVTRid0RPVDVJbjZIbnRvaFNQWTVQaUdnWlEzRnpLNXdaakI4b19uVTd0bHdWbU4tbFBjOWFYaGdoOXhqTGFZUDBiY3JicDJzN3JOa0F5NDdoZWhVNUxIOW9pLXJVU01EZk5TbHdnd2NfNU91cGE0?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "JP",
+      "category": "gold"
+    },
+    {
+      "source": "The Straits Times",
+      "title": "Covid-era tech used in Singapore heads to Antarctica to help track climate change - The Straits Times",
+      "summary": "Covid-era tech used in Singapore heads to Antarctica to help track climate change The Straits Times",
+      "published": "Mon, 30 Nov 2026 12:37:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaUlyZGRWY0JHQzQ1MWU2R1ZpVjB3U3B1bWFfUTFfTjI5UlZnazhTUDJtTENxWGduZEJoWXVjamRpdW9MMUhXVTY3djlTckt3dThRVVhVYV9aY0lwaXVXMFdjSlFfNlk4QmxyUUVQcGRQNVM1VlZwX0h1Nkl3RzJ2MVJ5WVhERnY3Wm9zelBSenZ5MGRLR1pnVk5VTWo1QU1ZdFBoNF9LQW1sMkNEajNFTGhfbTMxdlU?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "SG",
+      "category": "weather"
+    },
+    {
+      "source": "NEA website",
+      "title": "Onset Of Inter-Monsoon Period Expected To Bring Improvement To Haze Situation - NEA website",
+      "summary": "Onset Of Inter-Monsoon Period Expected To Bring Improvement To Haze Situation NEA website",
+      "published": "Thu, 29 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT2xSNXVxOXEtazhGR1NaOHVidjNnaDZGM21zaXdfRDVFTUl6WnljaUZlWnl0UGJJMlV6d3hZeVdDTlF1c1QxY3RkQmNvRU5NY3NHS243dGYxT0FkakVKMk9BYjcwV0xzMjVKWE5YVHRLQUxfU3hOcjNrREtabl9ObE1wY3d5dTFvcnZ0WUlzRVFYX3kzRHFPMUtMVUJvYkRKTVMzc2o0LTJ0bGhGaWVLRm1RVHhxV0FYWXFMSzNCcEppWVhhVE1Z?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "SG",
+      "category": "weather"
+    },
+    {
+      "source": "World Meteorological Organization WMO",
+      "title": "El Niño set to become very strong, raising risks of extreme weather into 2027 - World Meteorological Organization WMO",
+      "summary": "El Niño set to become very strong, raising risks of extreme weather into 2027 World Meteorological Organization WMO",
+      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVXJMY3dxaEtBaEtTMzJQZERydE15ektRX0o2SVdEUFlyS2xGYjVsYVZ5UXVtUjNuQnBqbUUzenJiWS1UYnA2blRtck83a3NGMTZsbG9abWlpTllIT2tOa1BKVHpGNWN4RTZQSEJ0N3k3Q0ppR3NteFJxd1FVSHFOeW9MZHBDUnVWTXlPbDBkTEQ5TldRZ2llZmVTNUVEQmNWeXRscg?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "SG",
+      "category": "weather"
+    },
+    {
+      "source": "The Straits Times",
+      "title": "Sweater weather in Singapore as temperature falls to 20.1 deg C, lowest so far in 2026 - The Straits Times",
+      "summary": "Sweater weather in Singapore as temperature falls to 20.1 deg C, lowest so far in 2026 The Straits Times",
+      "published": "Fri, 12 Jun 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdDZNcUxjcGlmcllhUkc2cWVXLXRmbmtHeWoxSXUyeWljb1RwVGxhZ1JULTJOVDYzN296dEUzck9nWTRxNEpmRGVUejlfeHFzVVlhNUFBZWpKYm1ENzFyX0hxZW8zV3BaUEpkSzhIdThwckZJMlF4S1k5N2J4aklvRF9WWVdlU2NmNHdoMUdpUVVqZE00SU1ZdjN0XzZVa3Z5ZlNSZ3A4U2lHUlFUZGhoYm5OMXlqZ09MLTVqZw?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "SG",
+      "category": "weather"
+    },
+    {
+      "source": "CNA",
+      "title": "New family size requirements for buying, converting new jumbo flats from Dec 1: HDB - CNA",
+      "summary": "New family size requirements for buying, converting new jumbo flats from Dec 1: HDB CNA",
+      "published": "Mon, 30 Nov 2026 15:59:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOellrY0RLOEFyTWY0VVptekhOR3RfMG9MUXE2RXZ1emstd3lBREpFZDRneXZOMWVsek0tRTRWTFNZbHlNOC15TFhraWhERXEyVVpfejFvN2g4akIyNFpBUFlfSlBEVHVsUmI3WFBhNGQ2Nk54U28zZXpWOUFuMlh2XzNYdzk0QllROWFuaEc5cnVqTU1xNjA5ekJPVmM5cEZzWTI2NjlB?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "SG",
+      "category": "country"
+    },
+    {
+      "source": "CNA",
+      "title": "Singapore to vigorously contest US tariff hike, PM Wong rejects Washington's claims as 'misguided and wrong' - CNA",
+      "summary": "Singapore to vigorously contest US tariff hike, PM Wong rejects Washington's claims as 'misguided and wrong' CNA",
+      "published": "Mon, 30 Nov 2026 09:30:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcDBScFNZMTZldkl0eHo4WnRBSURVcC1TSzU1SXJ2SE9zZmprMXR3TFNTemJTcV90bEYxS2RHMTFST2N5bmV3UHU5cGhxZDhRZllVQXdBd0ZmaEpyelVkcU0wOHNaOGhsRnFJaUpPY1hEaExlY1BydjB0MmJhTnEtOWlkNk04cmpzM0pXbDlTVVFaNm1HY0JsVTRhVzFxRGxS?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "SG",
+      "category": "country"
+    },
+    {
+      "source": "South China Morning Post",
+      "title": "Why Singapore is talking tough on US tariffs - South China Morning Post",
+      "summary": "Why Singapore is talking tough on US tariffs South China Morning Post",
+      "published": "Mon, 30 Nov 2026 14:23:48 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM0ZlVTU0VWktQWpRVnFHR0F5U3lkVWpYZEllMlp2QldRS25BTzdTQ3ZJX3UzUHRvbmxSX3I0Yi0wNlVHUXhLeGlMZlV1NjQxY25LRGMxTEc3cmhpd2lwRFpNdnJoVXBpcnA1dnY0al9MUmxBbk02Sk83eUw3MjZEdzRRYnZoLUVuMkRxSklITGlhYWlVUkdTZnB30gGaAUFVX3lxTE94ck9zVU1Eekg0U2kzQTMzTUdEMFdfZFJlODZNWGM4LUsxcWFTUkc2UWxVaURkMnhaYjY2SGx0dTVzQ3ROX3A4blpUeTc0WjVXRG44ZjQtME9OX2RuR2ZhdVVTVDRoMERzZDZqaXdmZDhMN25wbnpMb2NMX2R5SGRMUmt1V3hVV09GRkh0R3hvNUFNVDBPMnM0dkE?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "SG",
+      "category": "country"
+    },
+    {
+      "source": "The Straits Times",
+      "title": "Deals with Trump rarely hold, yet Singapore may still need one on tariffs - The Straits Times",
+      "summary": "Deals with Trump rarely hold, yet Singapore may still need one on tariffs The Straits Times",
+      "published": "Tue, 01 Dec 2026 06:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS0xxSWRMaGw0OHlSZ3E1V2xvUWo3RXdkT3JiMUE5cU13Rm9KN09lNmRtWG9oRXAxT2xzcTd4ZGYtUlh6T1ktaTNxNDFNNHBlNXdFNmMtc2lkcnNRVFY0OHM2TzViZE9qa3RtLUxZaTRrTF83MkxURDFQTVN3V3ZXWUp4S1I1V0ZpdDI0dERoTnZMSWsxU3lmRTREU25VY2UtcGswVXZsam5iMG84QUE?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "SG",
+      "category": "country"
+    },
+    {
+      "source": "联合早报",
+      "title": "Stocks to watch on Tuesday - 联合早报",
+      "summary": "Stocks to watch on Tuesday 联合早报",
+      "published": "Tue, 01 Dec 2026 00:59:47 GMT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HalJQbXE2QVZBOF81blZpelNzZ1JkMjBsbnRoT0t4QzZjVHFSd2Y3LTZ1Y1JaZ3duRWZaeENmc3dCTVlaQkwtUnUwVmtuZmJVTkRvMmZkNF9SUEdVX2g3N2hFcTFiVENXZDdzYkh2dmdES1BDYXRB?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "SG",
+      "category": "stocks"
+    },
+    {
+      "source": "The Economist",
+      "title": "Can Singapore ever build a proper stock market? - The Economist",
+      "summary": "Can Singapore ever build a proper stock market? The Economist",
+      "published": "Thu, 13 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaXg3dWZDOTRkTFdPQWN3eGs5M1pjLXpfOVB3amxuMWZJQUR6V2tjc191UGkzUExldFhRcHJGbnAxbzNQUjdUOW9YOXBZOUpYMFJmc3dDaVNPbGpCa2dsZEFZNFRBbm5PUURBLXEwaDBBenBuZ3lVVnpmRmtBWFlTSUtjdWNvS3RtckpOVlZRZjRNS09SbjV3ZzN2R3d0NmNwVTZOaHJ2ZzM?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "SG",
+      "category": "stocks"
+    },
+    {
+      "source": "Yahoo Finance Singapore",
+      "title": "3 Singapore Stocks That Could Lead the Next Market Rally - Yahoo Finance Singapore",
+      "summary": "3 Singapore Stocks That Could Lead the Next Market Rally Yahoo Finance Singapore",
+      "published": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYTJZNC1JN2lXS2xsbWdEaC10cHM0RzV6eHRrSUlCZTdYQWo4bTlpMzdGRDFEZTlOVlRuRDBGWTJ2N1dzemRJWThaNENhdzd4clFMcURvc2MzWFhfNl8weUFiQW84VW1fdGg1T0xpSHpqLUp5ZldVT2JPY3VZa2VETGgzZVA?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "SG",
+      "category": "stocks"
+    },
+    {
+      "source": "Syfe",
+      "title": "Singapore Stock Market: A Beginner's Guide to Investing on the SGX - Syfe",
+      "summary": "Singapore Stock Market: A Beginner's Guide to Investing on the SGX Syfe",
+      "published": "Tue, 27 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zRVBjMVJTSTNOcldVbEVMZ2JuXzIyVHdQSm52YWVEbU9pTWFKeGd0OXREZEg4ckJodEhVMkN4QkthUzZ6Q3ZEOXBxeUh5QUZmSkNxb045bkRGeXdNQlptMW56NDdZWnR5SGNF?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "SG",
+      "category": "stocks"
+    },
+    {
+      "source": "The Business Times",
+      "title": "Gold prices hit one-year low, SGX gold-linked stocks and bullion prices drop - The Business Times",
+      "summary": "Gold prices hit one-year low, SGX gold-linked stocks and bullion prices drop The Business Times",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVUhIMmlyWEd4M3dTVE94NmdKRXNvTVU3emhTLWI2Qzl2eU9tVEh2ZWZQVzVPLXV4Z2pUTXVzbU1qU2R4MlFKY3pQNDQyTGRxVnNMTm5KX1FIMkFzdXk2eThhOHZIWk1nalhITFlVbWJqYlRISkVkbmZ4U1g1Y2lkLWJvdUtuWE5KcVJDQ01teE10X3VHRWNzVktpOFNxaEx0dkRrVVlLdTZLWnI4akRkcldYaDl2aDRkVjFyQmRjMWJjeV9rekRFZA?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "SG",
+      "category": "gold"
+    },
+    {
+      "source": "Yahoo Finance Singapore",
+      "title": "Hong Kong and Singapore pitch rival gold hubs to bullion market - Yahoo Finance Singapore",
+      "summary": "Hong Kong and Singapore pitch rival gold hubs to bullion market Yahoo Finance Singapore",
+      "published": "Tue, 06 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXhZd0xVanBQSGt6Q21Ca0Vucm5saDYwSDJvYWZvRW5lSTQ4UmdWVFFkMDRLSjlXMGM4MUYyd2F1NkFEOWN0a3dHTzhkRi01b1QwaFRZV09RV2RUanNLNlJTdFhhdmFoNHRTdXExdHVRZzIxTXRwNVZGTENaem5lSmZ6UGg1WG8?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "SG",
+      "category": "gold"
+    },
+    {
+      "source": "Monetary Authority of Singapore",
+      "title": "Singapore Sets out Key Focus Areas to Develop Singapore as a Gold Trading Centre - Monetary Authority of Singapore",
+      "summary": "Singapore Sets out Key Focus Areas to Develop Singapore as a Gold Trading Centre Monetary Authority of Singapore",
+      "published": "Fri, 27 Mar 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdy1HZVJhY015Wk9pVmZSeFZManlxWlhYTktOMGg2R1hqbzY4YzRuMGdtdnY4cjk4M2Z1V2RRT0ZicEdxc0VzdVhDNVNNdWN6NHpmRVhva1pmRGFoblFER3MxdG1SMUJydXZtUEdtTEJiemM0eXNrZjJ5UDZZODlaRnBqeEVtVHd2WFAtN3hRTWlvbXdJdkg1b0lfekRsV21DYkdmamdRX3RPWWUxUklvQTIwcWVfNFBEd3pidXlFV1R6TkZQRU1R?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "SG",
+      "category": "gold"
+    },
+    {
+      "source": "The Straits Times",
+      "title": "S’pore gold sellers bring in more stock, build vaults to meet higher demand amid Mid-East crisis - The Straits Times",
+      "summary": "S’pore gold sellers bring in more stock, build vaults to meet higher demand amid Mid-East crisis The Straits Times",
+      "published": "Wed, 18 Mar 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcHI0NnB2VEo5S3p0V3dEMU5VUmZmVk8zX1RibFVSbGxoNkVUTHdMSkdWc2VKV1Q5MDkxMHk0dmdkMTlnU1NiaTVmWjRKSnAwSTVVbzlQSjhzRTJQMkJoekdrZlljcHdFaDJwMDUzSU44cjllSnpLUDc5STBaSkhCa0dubnhmX3JTcEpJeHhVbG56eDBXM0ctQnU4YUdDWm9VdzFnaHl4Ny1rM1c4cUJCbUdvbWNRVDBySVFhR18zTjN4OVJkWVlxODc0SjZRUW92OUpRc054T21NSTVyUG55LUpWdVR3bFpS?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "SG",
+      "category": "gold"
+    },
+    {
+      "source": "Zawya",
+      "title": "International Affairs Office at the UAE Presidential Court hosts officials from 15 countries - Zawya",
+      "summary": "International Affairs Office at the UAE Presidential Court hosts officials from 15 countries Zawya",
+      "published": "Thu, 12 Nov 2026 12:21:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdkNyMExCWFBMXzZwbmppODREWkoxZFEta0ZvQndHZ3V6VXBsTkQ2T21CUFd3YmlRbEhURG1iU1RyS2ZvNWd3OE5wZnhqdFlmcU1acktrTVFDRmRUMlR0RUFpQml2Z3FBbDhsTGJXRGt2ZUY5ZmluLUQ4bVRUUlhyZUprTHRfTW0tcjdnVzhOaWtCd29MbkNXdEY3U08yQTVxcG90OGUwc1BUY05aR2ZRNEcxSllRWjVoY2FqMmFhSjJhQTlTcWtBc2JkX2dIeEkwb3laeTVTdEpfNXN0bE44ZV9oZUNhTVFNU1YzcUR5MA?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AE",
+      "category": "weather"
+    },
+    {
+      "source": "Gulf News",
+      "title": "UAE could see above-average rainfall as powerful El Niño phenomenon develops - Gulf News",
+      "summary": "UAE could see above-average rainfall as powerful El Niño phenomenon develops Gulf News",
+      "published": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVE90RGF3TS1JZW9Va1NDdjhoVFE0S3hSd1FVMHpJc1d2VHRpQ0NDbmRBVWFfbWdFNmdpanJOalBiSnpwMVhGVjlPbFpOV0RrUTBmV0pxMHlRbnpFUTZkVnQ5V0lfYzhMVFI3NWtRNFp4OEdYU01tVVNXcjdaOFRuTkIwX21QZnBuZXlCZHZyQmFsNmRNNklUU3d2U0pQWWhJZm1VVHJBREdKSl95Qng4MkR4S2dQUVBUSFV1c2JHSmpzZGts0gHXAUFVX3lxTE5LMkZhb3k3empwQktpZndsMWdfQ2Rja3QzUmUtWGJNSHRzQV9VanpRRHVPMFdqeUsxc241RXprVUhjMGtWM1RUQTNRbFp1N2tYVklsV3YxaHNMTVpFd0p1NXlXZDB3b1VtTEFGX0hTLWZyb1VFazBvS0tfVUpYY0ZPXzE4QkM0UEF5VTdoZ090NVR2OHVXS25rdlRSNXlRa3cyTGt4VDVzeXloVjA3aHkzbUZaY1dpMzk5b2paMHlnZVF3WngtVDhLYXQ0WndOM3VBS3dOaE4w?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AE",
+      "category": "weather"
+    },
+    {
+      "source": "The National",
+      "title": "Still sweating in October? UAE temperatures remain high as El Nino intensifies - The National",
+      "summary": "Still sweating in October? UAE temperatures remain high as El Nino intensifies The National",
+      "published": "Mon, 19 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNnEtOXo3bFNaaGUwV0hEeVVVT2IySmUxd3FmYnR3RWcwcC1BNU1JbzVJY3VNa1JRLTNJdzMyLUg1QXVJZU91YzdsdE1qU2piWFJEU1oySS1NXzNJeUlRSHFaTFk0Vkh5ZWIwbXZhRHpKcWg5TmFlSXhHNjFla1d1X3hrdHk5Nm5MN1M2MkRVREpGeGgySXpmaHVoTQ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AE",
+      "category": "weather"
+    },
+    {
+      "source": "Radio Free Europe/Radio Liberty",
+      "title": "Stealing Rain From Neighbors? Kazakhstan's Cloud-Seeding Experiment Sparks Regional Fears - Radio Free Europe/Radio Liberty",
+      "summary": "Stealing Rain From Neighbors? Kazakhstan's Cloud-Seeding Experiment Sparks Regional Fears Radio Free Europe/Radio Liberty",
+      "published": "Sun, 07 Jun 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTnIzdnk0ejRFZ3paRmhlYVNyMUhsU0pXcGY3aU1iOUs1UWg1S0NvU2tWUEF3dEx4TEphZ0F4N2lkZlctcEJWZTVFdU43TF94MjU0SXM4cGhzR2x2a3JMd2x5VWpBM09rUkJ5c0FQallYc2RQQW5QQVBnUTVFN05ReFQyRzNoU3VYYWRz0gGOAUFVX3lxTE5zNHRBaVFMUGZ6QmtEY3RBTi1vZDAwSkVsWmpjMkNPT2IzXzlyc3U5WkVlYk05R0RDWkZ0Q2RGY3JqaXIyY1BXbGZwYktKXzBMVU1BWU9JTWFwLUY1RVBGZTBSdDRlZnVrUlF3azh4MkhRYUxUOWxsak5QTWhvNmNIVm5NS3RJRGwyVTdfMEE?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AE",
+      "category": "weather"
+    },
+    {
+      "source": "Bloomberg.com",
+      "title": "Dubai Developers Chase Office Boom as Housing Market Cools - Bloomberg.com",
+      "summary": "Dubai Developers Chase Office Boom as Housing Market Cools Bloomberg.com",
+      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX0hnc0hvd0haXy1JQnY4MmRNNlh4bGp5UGlFYzJtZlQtc2Y3ekoxSERmUWx5RzJUejVwTlFQVGNVQXFPZ2J5bzhaQ1ExNkVDYVJzcVVpMDBiRGtKM2FaTDMtSC1rNGZlUGtyd1pYT29fQnRzVGxmYzZfbTFxMWVxRHJKNU9KQ0R4aFN0RFhxNzMxbkVScF8wMXNIdGxFMFVfR0N2YzkyWmFJdzYtZFE?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AE",
+      "category": "country"
     },
     {
       "source": "Al Jazeera",
-      "title": "Los Angeles residents receive evacuation warnings ahead of US winter storm - Al Jazeera",
-      "summary": "",
-      "published": "Mon, 30 Nov 2026 19:47:08 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeE1Bdm1UWHM2Y3JscGdrSlEwTFZaM2ozOVQ1RlU5RHhDbW9FMVlWeE1TUjNhY09fQ0VMZzZPbXo4ZlRWaG5ucnlURmQ4dGtEMVZ0NDRVY1lPckdhQnFURzNBZ0JjS2wxcWdyTVF0QmFPX0JXdm1NcFpxMEYzdmVDR1lfZzF3Y1ZqUWYzYVNZUkIyTDRGLXhsQzRXbkN3RGIxejdMLVYxRDhwS0V2MXBWR1BnSk9XejDSAbwBQVVfeXFMT19lemw2SkpnUFc2UVU3b0hVYkRQbjlxanJoNnB4Rm1JR0E4X0hHcGVVMlJWYV84bW5DOTVBSU1DaWxYSjJiU0Zyb183aU9sWVlyT2s3dzBiNDhmcVh2ZnJ6T0daWE5POWozbmNUcEtMU2o5RW5zajVWSEhhM05RYUVkUVhwaDJ3aDVYc1JtOGRZd203UVFNODRSVWh4ZjBCdllsU2dDdmFXRUFTcXBxUHFrdzRaZU5md0ZvdXI?oc=5",
-      "image": ""
+      "title": "Israeli opposition leader Bennett ‘visited UAE’ amid government talks - Al Jazeera",
+      "summary": "Israeli opposition leader Bennett ‘visited UAE’ amid government talks Al Jazeera",
+      "published": "Mon, 30 Nov 2026 18:02:39 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRncyOUxDRmFMUlBCNkdQdUdlWFotMmdCcDZhWXp0YmlUbXY0aThfTnlBWUFPZG4tOHd5eFRqRWtUejVDSXlSMGYxLVJSUHJNemtFSk11Y2JLTTJhR3h0aU5BcHZvdlc5Tk1oeW9uVDRyczJoWHVtbXF6VFZ3UHYzWkVIeW03Q1Y1OTdGQmMxU1YtR2xRWV9yajdzR3dmVFR3aDBaQ2ZQUWpqdTg0dDQ1Zm5aelpzMFnSAbwBQVVfeXFMUHd5b2o2VFY1U3YxS1YtU2YwTk1rMzVkNkVUb21wTWhiQTBFMXdfVXRFakdRdXpQYjNpeTRMbDd2WWlSWUYwcnc2WHhvU1BRZnVJQUx2QnZpYnhmSXFpXzlZTUxTbXV1cThjUnRabXBGX0JqbUpuSUVaU2UyUFZyQXFnVTJGQ2xOWnhrczNXN1NfUm9SMUhidXI3bmlMYVpJclc1NXZobDkwbXVVYVpYbktJOEtvRHdkbnZFakQ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AE",
+      "category": "country"
     },
     {
-      "source": "NBC 6 South Florida",
-      "title": "Today's forecast - NBC 6 South Florida",
-      "summary": "",
-      "published": "Mon, 30 Nov 2026 11:37:06 GMT",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXBoZHBiY3R4Sk1JQTRUR3NlQ2FYb0QyY3cySFItYjg3ZDBXWHk4cTdBX1ZwX2hndEhXU3dleHhUZzZhZFJBRGRmOHNwczhGblFUQ3ZBamZnbmw3T0hwZVhCUFR2RzdJc3NoeFN6VG1uWjFCcThqTFp1T0prc25rS0puUWQ0QnoxN0hjck4tbUlxWTItMzFpYzdyYTRiQdIBpgFBVV95cUxQOGZ5NlRXdjBrTkdUNzZPZzM4VjRmdVR1dVY4VVVNWWtwWFdLNmF3ZjFYNHAwdG9mRjB3YkZobG1PTDhqSDgyOFJ4ZkVpU2Z5cGczYWlLczZTckwzODh4RHZXc0RmTEczSWNJU0hIa21zcWN1RFZQOV9ZUlF5QVZoaWtLR005RV9ZRWZvN2tsOXFtY1Q5UFJkMU5DTVM3bG1GREtUMUJn?oc=5",
-      "image": ""
+      "source": "The Guardian",
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia - The Guardian",
+      "summary": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia The Guardian",
+      "published": "Mon, 30 Nov 2026 05:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUUZVcnlmLW1XLXJtV0VVQWRGbUhPbUM4WFVmVWJFQjJVckpYbVhQbGlUWkNteF9nOWI5eE13bFhwcUx5NGtyMjBtVWNmUlRaS0RGWE9VUXBaM0NYNW5YYWhHZFRsSF85NmR0NGw4Q0NMSnhDLTRSVXdtdWQxa0tZV25neldHZjk3YjJRbGc1S0ZRTUV3Z1BfWUgyZFRxZl8zbHNxWGQ1N3R0ZWtmRU85NUVEUkxZOWZzMk1QVWNXcE1uN08zNWJuenE1eURIM00?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AE",
+      "category": "country"
     },
     {
-      "source": "San Francisco Chronicle",
-      "title": "‘Dangerous and rare’ storm is on the doorstep of Southern California as forecast worsens - San Francisco Chronicle",
-      "summary": "",
-      "published": "Mon, 30 Nov 2026 23:18:08 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa1J1ZkhYTmZTLU1SdkZpRFU3MkI1cVVCTVlwUnpnekM5RGp3clZtWHZCTmVISlBrVklmdUhVX29jNVlFZzFaTTZ4d3p3RnNvNm16WFhBcjVFT2NhdHVXNFM5RjVJYS1WWlpoZnhUWVViUmJWQ1g0a0E1X1lqNFY1SjI1RWNodHVqYzJZOGl3ODRaYmhoOHc?oc=5",
-      "image": ""
+      "source": "Ynetnews",
+      "title": "UAE candidate gains momentum as race for next UN chief stalls - Ynetnews",
+      "summary": "UAE candidate gains momentum as race for next UN chief stalls Ynetnews",
+      "published": "Mon, 30 Nov 2026 23:21:37 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZUXB0Z1E4ZnExZDByR2ZLZE9NZTNrYWJFXzB0UmdIM0hwcDBRS0xUOXVOMERCOEtrNExPd0ZHU3A2R1poa2ZENVlacHFId0xTdWwyMlNR?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AE",
+      "category": "country"
     },
     {
-      "source": "Los Angeles Times",
-      "title": "‘Dune 3’ premiere in L.A. delayed due to severe weather - Los Angeles Times",
-      "summary": "",
-      "published": "Mon, 30 Nov 2026 23:56:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRFZDRkZjWjAwVXAyLWUzQi1EVFJTV3lpZktseGNRYWJWM1IydUp4QXI4ZVZqbU9rQ0dEcmdqZmVwNEdVakFsWFJpNnhWYl8wRGZNang5YWxJT01qSlNWeDRWc1locWo0VU9vTmJqR2JtTWY1TDZxZk9fU3ZBUG15eHl0eTlWOHZOZ1RRdmJyTEFEMGF3NmlLRm1fQUN5Nzg?oc=5",
-      "image": ""
+      "source": "Reuters",
+      "title": "Gulf markets rise as financial stocks and oil prices lift sentiment - Reuters",
+      "summary": "Gulf markets rise as financial stocks and oil prices lift sentiment Reuters",
+      "published": "Mon, 30 Nov 2026 13:45:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWGFhREh3aFhKaTRMd28tam14V2hXSW1jT1lGRUt0R0haWUxxOXJxTVRtLWVMcllBRE12V2hQUC1wNnp0dU1KbnZKaUY1ZXd4OEx0UWJhSy1BRTNRck1CZU9IOFhuUFQyem5ZTF96amRzbzdTbVdIaXJHRTFzd3lacVZobFZ3cnpraFZzZWN3cmFtcklLMkxhX0FJOEhCWW9nc0s5aGNVdnh0NzVHOXY2Z2hqVWV6dw?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AE",
+      "category": "stocks"
+    },
+    {
+      "source": "Bloomberg.com",
+      "title": "Dubai Stocks Erase Wartime Losses to Become a Top Gulf Performer - Bloomberg.com",
+      "summary": "Dubai Stocks Erase Wartime Losses to Become a Top Gulf Performer Bloomberg.com",
+      "published": "Fri, 27 Nov 2026 08:43:08 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWWI3X0tOWWl4YTA1YjBzUUg0NlhKVlFXdW53ZXlSa3FfQ1VSTkFPZGtQT2Y1T0VieklvRmR3dXo3UnpJcnlfbVJyaXBOUDZMeXQ2ZlByWXlVWVJaak40aDh5TFR4Z21yYVE2dnFaSEluX2luUDQtVGxjV2ZKd3F3cFdYRkdhUzUyb25VUFJqcEtEbDd2dE5qRG9Md21HSTdMbDJsdVBOZzJzSGJiU3pyLWhFSUhTdw?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AE",
+      "category": "stocks"
+    },
+    {
+      "source": "Reuters",
+      "title": "Oil gains lift UAE stocks amid Gulf supply disruption fears - Reuters",
+      "summary": "Oil gains lift UAE stocks amid Gulf supply disruption fears Reuters",
+      "published": "Fri, 27 Nov 2026 12:15:42 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQnFmTFlSRjMzQmVwcXRuVW9udDhWUXptaTV2VmFMdE1nWFhEamg5SjZTT0Q3dW00XzlsTzZqSldBQ1RPWWtTU0tCYm11VHVMVURFZWZ0alFmWEdqME1hNTcwVmpON3RMVlpDaHo3Y001bE1zU0kyNHpWWDI2NWlXQ2FUWlRIVV95MlVjc19EeEF0Q1RnM3RZbXhEeUp4aWFmTGZvZTlOcWJ3V2dpSXZVY0lWUQ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AE",
+      "category": "stocks"
+    },
+    {
+      "source": "Daily Sabah",
+      "title": "JPMorgan sees upside in Türkiye, UAE stocks, turns cautious on Greece | Daily Sabah - Daily Sabah",
+      "summary": "JPMorgan sees upside in Türkiye, UAE stocks, turns cautious on Greece | Daily Sabah Daily Sabah",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUk9qMjlEZ3k4MGRSamxIbzZWV0FKRE9RMHMtSWJpV1RjUldHS2lNOENhSXlFcmRlSFc4dWRSVlJOc194VjFsS3ppbjdWZnN5LV9kamRRZGN1NFAzeFJlQ0NNV1Z5RDFGM0hOMHRWV0lwMmh5c2FLLVoxSExFelMzLXRxX0hhUS1nbC1HckdiMVk1N2VGZ0RIM3NSdkNNeWxpZ2ZZa0hkMjg3dlBSMzByYtIBtgFBVV95cUxQS25rRU5vc0gtc001RTNZUC1HQTgzV0RIMENnOVNUWjZaSElhT25xMEZmdklpVFpYYkRYQ0c3NlFweDZhUldSZHQ2Y3hodWE5OWNlNTNRTG9kZWVBSlRFYV85b2dPQjd3ZHFNQy16dzY2YUlRUnhIZmpfdUI0dXJCUHp1bDhnVm5US3ZXcWVFU0x0ZTZxUFZwandybm5NZ1lRZkkydWpoOTQxaTZzUl94YzhmNVU1QQ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "AE",
+      "category": "stocks"
+    },
+    {
+      "source": "World Meteorological Organization WMO",
+      "title": "Western Europe has hottest June on record - World Meteorological Organization WMO",
+      "summary": "Western Europe has hottest June on record World Meteorological Organization WMO",
+      "published": "Thu, 09 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85dEdwTjNGU2c2QTRQRG1vTmRRVy0xaGl1SGl2QmU2dkhtU1J0eGxpU3Fxa0R0SlNpSUpvenVFTFh1Q3NBaldBOHFfc3VpeENsVEpHVlhqUHhJVy1ibW1fZ3JMU2JBbG5XSmtuVzFJdUFIaWs?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "DE",
+      "category": "weather"
+    },
+    {
+      "source": "TripSavvy",
+      "title": "The Weather and Climate in Germany - TripSavvy",
+      "summary": "The Weather and Climate in Germany TripSavvy",
+      "published": "Mon, 14 Dec 2020 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTeHBidlFoMXRHck9vZm0zbzhCRFNINGRhU0N3STM3Z1ZmdVZDRERaTGFEVkVfTnN0MXpEQ0RfSDBSdHlpN2pZdGFOOXhwdjhJRS0zeHJDUjhaNzJRa3ZDMUZnb245eU5yNnBEM1FPdE8?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "DE",
+      "category": "weather"
+    },
+    {
+      "source": "AccuWeather",
+      "title": "Germany Weather Radar - AccuWeather",
+      "summary": "Germany Weather Radar AccuWeather",
+      "published": "Fri, 27 Jan 2017 14:11:21 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvRFZNV1V0UTY3TllqQ090QUxmWlBoYUFJWWEya0oxRFVjWnAwWHcyX3J5U1B3b2FFMGFvQkItY1dnVE5qUGFTU1h3dXZZNG5lZGR5NVFidGw3S0ZEeHc?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "DE",
+      "category": "weather"
+    },
+    {
+      "source": "Germanwatch",
+      "title": "Climate Risk Index 2027 - Germanwatch",
+      "summary": "Climate Risk Index 2027 Germanwatch",
+      "published": "Sun, 09 Sep 2018 15:27:38 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE00V1Jyd3d6VEgxejQzbnE2cVZZNmhHRVg4RFpfWkFMTXVoTkRqWmN0aGVMNTcyRXpvdDNuVlRqeUl2NzY0cFhBQU1R?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "DE",
+      "category": "weather"
+    },
+    {
+      "source": "DW.com",
+      "title": "Germany news: Parliament approves €556 billion 2027 budget - DW.com",
+      "summary": "Germany news: Parliament approves €556 billion 2027 budget DW.com",
+      "published": "Fri, 27 Nov 2026 22:26:20 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQejdpQ1NEc2pFWnplMjBSbk41amhNY2picVVTWk94V05Zd2FuaXRLdnJ5cTA5TU0ySlBvQ3BueW5xSGhVNXFOckNzSTlTN19td1FGbzAteXpmM1ZVcXVGRHRoaWdzLUdhalBiVWw4OE9Yd2gxbF9aaThPeEh2SWdDTFBUMWRTeERaVTBYM3FETEtWX1U?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "DE",
+      "category": "country"
+    },
+    {
+      "source": "Bloomberg.com",
+      "title": "German Coalition Agrees on Reform of Renewable Energy Subsidies - Bloomberg.com",
+      "summary": "German Coalition Agrees on Reform of Renewable Energy Subsidies Bloomberg.com",
+      "published": "Mon, 30 Nov 2026 17:55:33 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMVNFZExjZkN0a042NVpQWldyR09VMHNCZmtVdDRjYUhTY1dLMU8xOFdqLU5KUVJ3V2wtdW5tNXFTQkNGWVRRbHZudWNJR2xDYUFHSVRCdll4ek1RSVJrQ3ladHRTM2NvWDBTeEo4VEh2R1g5TkRqNUg5Ymx4NThvYm1fUHNqWEZPcjB5YlR0QTFnRmlqdmZnOVZGTTR3Y1U5eUZSdUtyOXFBT0dwa3JXazdHbEY?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "DE",
+      "category": "country"
+    },
+    {
+      "source": "Euronews.com",
+      "title": "Germany braces for potential -30°C winter as Super El Niño looms - Euronews.com",
+      "summary": "Germany braces for potential -30°C winter as Super El Niño looms Euronews.com",
+      "published": "Mon, 30 Nov 2026 17:31:50 GMT",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa2UyQWxNTUdVN2tWOE5yLVFmWjlDZTl1R2tuSEg4VHBybEpMV2RENGYzekJRQTRuZWNmY29lZHgtVGhGdWl2ZmdZT29XdHdZVm1iOExpenZrLWtLOUJFem9sN2xwZ2pNY3hPR2RSWXd4VGs0QklaT2FORDJYU2RXeUZtQVhKcXE4QTJqYWpNbFNkWGV1a2d6RUtkbVdBNDZpX0FfeWsxaVdWbWpGWnBJNVFUZHQ1WVdhdXc1NlRnWUpJZ2tF?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "DE",
+      "category": "country"
+    },
+    {
+      "source": "Chemistry World",
+      "title": "Germany seeks partners to phaseout the most potent greenhouse gas in the world - Chemistry World",
+      "summary": "Germany seeks partners to phaseout the most potent greenhouse gas in the world Chemistry World",
+      "published": "Mon, 30 Nov 2026 15:54:34 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVEZGZ09mS2lfUU43RDgzU2FlV3JORWVfMlczOUZ6QmgyLTF6WGFrOVZwSXVrc0g2OHdhcFlMMmRsWVF3NHJMYnJ3UGJIM1p3ZUVCbE05ZW1vODNMc3dUaFlydFFXMnNSaWZPdW9oc0xWa0g2Y3FiZGtBVmhlVmhucU11SDN4dkt3YkRoNnl3Tk5TY2FJWnNQV09zN3JuVDd2c3ZtQUh6WTIwc1AxX0dZTkFKdldRSFB5VTAwS3Z3WmgwTDRqTTF4Sm9R?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "DE",
+      "category": "country"
+    },
+    {
+      "source": "Investing.com",
+      "title": "Germany stocks lower at close of trade; DAX down 0.31% - Investing.com",
+      "summary": "Germany stocks lower at close of trade; DAX down 0.31% Investing.com",
+      "published": "Mon, 30 Nov 2026 17:12:56 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbVYweEUtWUFvMm5uQWNoMEJaOFF6U29idUpoeU9JeC1YSzc3NWp1YjYwNnhSQ2dYY3V1cVNBcFBaSEtfSWdUYTNVYkVyRzhpQlpTRGdHWTJKU1EzX3FMYlZYVzZ3bDJKbXlTemU2QngzVWtvSE11dDZPczhqbUdIeWlrVTBUeFVGZWg0amFPcG5wcTAtVGdEbHRudTJ5aFZYZXFaT2xqV0pqbEJH?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "DE",
+      "category": "stocks"
+    },
+    {
+      "source": "Armenpress",
+      "title": "European Stocks down - 30-11-26 - Armenpress",
+      "summary": "European Stocks down - 30-11-26 Armenpress",
+      "published": "Tue, 01 Dec 2026 05:23:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqMXFmU25rYWkzSF9WQ29rdlAzQnFMMExtYmxJbzRuOVZLTjNaSXJYMkhRYXZkMm5McWZ2UllwdzFrQ1ZGdDF0MTM0VHJLUFBMLXfSAVdBVV95cUxPSXNjMW5OaE1FVW04TmktV1ptRVhNRjNiNVV0OGZWNEt3LU9KQldoNlRZNkhDMklLc3lpZXAxdWpGUURNRGhVcGdrNjJuNFVuSUhtNnI0Z0k?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "DE",
+      "category": "stocks"
+    },
+    {
+      "source": "marketscreener.com",
+      "title": "Frankfurt Stocks Close: DAX Ends November Without Momentum - marketscreener.com",
+      "summary": "Frankfurt Stocks Close: DAX Ends November Without Momentum marketscreener.com",
+      "published": "Mon, 30 Nov 2026 16:50:22 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSW1kdzYtUU1FWHU3Z1B2MHh6WWdkMkk4YWZDaFVzSmZMWThKWVFBd3ZRS1dtb19fUEE1bmNMNVNXd3hiYjMxSnQwZ0dwc1hOdmhuaTFGVmhCdDBZd3IzMHdsWldMVlhpVTVEUks5TXd0cjhXR2NwSW52eS1TYk5aS0g3SFF1S0M5UmpnZ205b0kwRk9nMVRSTG5fa3RoV2R5eEgzMDdhSHY2Tml4alJv?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "DE",
+      "category": "stocks"
+    },
+    {
+      "source": "Morningstar",
+      "title": "Germany Leads European Stock Market Declines in September - Morningstar",
+      "summary": "Germany Leads European Stock Market Declines in September Morningstar",
+      "published": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN25TVWRtdXo1MnVIeWtSZ1FzYTdFV09IQVczbHdINXdqUHd4dVNyRTd4SERpOFJfekI2U3lJTE1hMXVyeDdYSmJRcnNuMlFyNXpUdS1zSXJZZXdqeVBhSE9sMXRvNTRELXFzMDUzd1pqMnJxWlNiOTQ4NXFNNV9hWDJUMjZkVzlXZ0ZMYk4zT1NKX0JzX2p3cXZZVkdVbUU?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "DE",
+      "category": "stocks"
+    },
+    {
+      "source": "BullionVault",
+      "title": "Central Bank Gold Reserves By Country | Map - BullionVault",
+      "summary": "Central Bank Gold Reserves By Country | Map BullionVault",
+      "published": "Mon, 17 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMVZqS0tBZ1pnd0kyZzhaYUxKV2V2UUFURzlJVmVaUGJPMmhxZ1hSemEwVnhRVTRid0RPVDVJbjZIbnRvaFNQWTVQaUdnWlEzRnpLNXdaakI4b19uVTd0bHdWbU4tbFBjOWFYaGdoOXhqTGFZUDBiY3JicDJzN3JOa0F5NDdoZWhVNUxIOW9pLXJVU01EZk5TbHdnd2NfNU91cGE0?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "DE",
+      "category": "gold"
+    },
+    {
+      "source": "Euronews.com",
+      "title": "Does Trump want Germany's gold? The safety of US bullion reserves - Euronews.com",
+      "summary": "Does Trump want Germany's gold? The safety of US bullion reserves Euronews.com",
+      "published": "Mon, 02 Feb 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVTJ4Mm9aVDN5bFlJeUpYOVhhamVNMzB3cUEzSFozbFBjZWk3VWl2dHhVQkptODdpNWs5akIwb2p5TzdsVFlZcXM5Y2dZOTluVE5zZS1EbHhqRUdqSmFidVNYeVh3WXppSDI3XzdnSjkwZmphWF80amMwQnNmTWRoVFc2MjlPUUZ2M2tWOFB3cENLTDFOR1ZIYTNZeElJYW1x?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "DE",
+      "category": "gold"
+    },
+    {
+      "source": "Investing News Network",
+      "title": "Top 10 Central Bank Gold Reserves - Investing News Network",
+      "summary": "Top 10 Central Bank Gold Reserves Investing News Network",
+      "published": "Tue, 17 Feb 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmtoSjVkdVdqUVBJbzc1eGdjUnZZampEREpPdGRKMENGTW43c2F0a1UySjBlOFZ0US1oaG5zTkVyc1NXMWZZTVJQaGllaFdqeGkzV1V1TDJZeGxtQXBDWk9qaGl3ZmxaRFdYMVhuVThIZ2pzVlNEVTVBdy1QY2tLaG1Ed2lNUThwWEtkd2dTMmlwOWVPY3J1QkIxZzd1NC1oYnlQU09BSDFucnhkcTMzdFNSX2hjNlV6RFZWdGIwdnI?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "DE",
+      "category": "gold"
+    },
+    {
+      "source": "GoldSilver",
+      "title": "France’s Gold Repatriation Is Done. Germany Is Next - GoldSilver",
+      "summary": "France’s Gold Repatriation Is Done. Germany Is Next GoldSilver",
+      "published": "Thu, 16 Apr 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSEtPZ2JmU3RZZFFwVjR5em1PSjNHTWFQMzdHUG5YQ20tM2s0MVFYTnB4dmNiZS1sYTdKaUQtMi1LbjBVb0ZkaV9PUGRYUzhrMndrSEkyaEpqRmg4d2h2b1ZDMXZUS0wwTTRfZEw2ZERTWmlHdkhjVEpScDJWOWcyZXZOa0M2X2lEQ2pZb3VjZVlRZVNNQ3c4Y1h0YlFOMzlnUDZZRlpR?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "DE",
+      "category": "gold"
+    },
+    {
+      "source": "France 24",
+      "title": "El Nino set to intensify before peaking in December, UN warns - France 24",
+      "summary": "El Nino set to intensify before peaking in December, UN warns France 24",
+      "published": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLVFjTm80XzB2MWlGZFNDNldvNXN6SFNJNkF3dE5ySF9yMXBOQzJCQ0R0blp5Vi1KU2pVRENpVFZoUVlYRUx5WjBxVFVlczlVS2FPUXZSek95YWxvT0N1eFlHMk9zcFhjYzNkeVFqMk9nSDh3cmo0UjkwekN3NWRrUGxHMnJFajZsQVVlODh6cmxnNUJSZ29PakRaczdIS1JMTHY5dFJrYXM4ZDYwVmc?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "FR",
+      "category": "weather"
+    },
+    {
+      "source": "Yale E360",
+      "title": "Weather Whiplash Helped Fuel the Wildfires in France and Spain - Yale E360",
+      "summary": "Weather Whiplash Helped Fuel the Wildfires in France and Spain Yale E360",
+      "published": "Mon, 27 Jul 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEZFVMcTY1SGE4cDVxYVZDaVRaR2NreWhmVEEtakFfTFByTUNyN3p5WXdleWhEMTNhZTdmVHA2Ynp2cWlUM1kyZnNiQlV0UWl0NXh3VUpOU0ZEbnFlQ0ZEZzFNeXJiSVJ5RlprcTlOTk1Ndw?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "FR",
+      "category": "weather"
+    },
+    {
+      "source": "AP News",
+      "title": "UK and France prepare for another heat wave as western Europe sets new temperature record - AP News",
+      "summary": "UK and France prepare for another heat wave as western Europe sets new temperature record AP News",
+      "published": "Mon, 10 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWlXMklpT2cyRS16eEZiZFBpTElONGRxeDd3NXhRY1VfX0RPai16b0loVXhpdENxYzU1QVhaOHh6X2dNNDRmaHRNeTFGVnNyajAwaVFpQ042bjhDU3ZpQVhGaUNVWEVBYTlwZUh4YmVMT09BOXllMnIxU0RNVnlpTi1WcFNYSVRNX2hCbllBMlVldms?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "FR",
+      "category": "weather"
+    },
+    {
+      "source": "The New York Times",
+      "title": "After Record-Breaking Summer Start, Europe Braces for New Heat Wave - The New York Times",
+      "summary": "After Record-Breaking Summer Start, Europe Braces for New Heat Wave The New York Times",
+      "published": "Sun, 09 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYTI0dEhmSTMzdmRBRWJaTjhVMEN4dUxZYjB5NG9oS2JVblQzVWxkaHZDYzAyRVF2cUVGR05ZWnBiUVJIVFF5dUVzeFhKaEtpMlQ1R01kRmE1dXpHdWFHT29YQWF5eDJ1ZE9wamE2clR6a19pM2Z4c3ByRklPRUZpU0FGeTZCUnZkaGRSZWNfSWJMdFRJ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "FR",
+      "category": "weather"
+    },
+    {
+      "source": "The New York Times",
+      "title": "Opinion | The French Culture War That Became a Food Fight - The New York Times",
+      "summary": "Opinion | The French Culture War That Became a Food Fight The New York Times",
+      "published": "Mon, 30 Nov 2026 06:00:25 GMT",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kaWtwQlRFRS1uSUtpNTlxWG8yRjFGTXlMNUN6RnZsVWVjOFlka01EaWc5dlJZeHBKb0xneXRNWTJDYzdUNkFIWkdWOEFqTC1iZ2paQnkxWkx0dzV4TVo3TnNoV3hLVjV4WFp5dUxwOGx4dw?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "FR",
+      "category": "country"
+    },
+    {
+      "source": "Facebook",
+      "title": "The New York Times. . A Paris appeals court upheld the conviction of Nicolas Sarkozy, a former French president, in a campaign-finance scandal. He was found guilty last year of conspiring to seek presidential campaign funding from the Libyan government. ht - Facebook",
+      "summary": "The New York Times. . A Paris appeals court upheld the conviction of Nicolas Sarkozy, a former French president, in a campaign-finance scandal. He was found guilty last year of con",
+      "published": "Mon, 30 Nov 2026 22:00:45 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYmpkWGhSYnBQUTNRV3hudGxmdzlQU01PaVpBRFdJWGRBaFpHd2FHS2N6MGZCNXYxSXlwakZkZEJ2NUxhdktLUUo1cXF6dFNRd3RCQjJjRWhNUkxra0JEeEdmSjlBeF9qMG1mNGhVeTJISDg4YXVXQmlFU3JWUlQ5S2lNbXNndVJ3cGlHa0pTYWZtS3lFRGNRVkU2R3U0RGdzNk44blVDSjdoOXB3Wjk1ajB0cjBrb293ZmdqcWdKS01kbDRzdzJBd2k5SGNWU0R5bG8ybg?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "FR",
+      "category": "country"
+    },
+    {
+      "source": "CBS News",
+      "title": "Famous politician's body exhumed in France, reopening 47-year-old cold case - CBS News",
+      "summary": "Famous politician's body exhumed in France, reopening 47-year-old cold case CBS News",
+      "published": "Mon, 30 Nov 2026 11:36:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbktmQUVocUlEakdDbk1DRS14cWxaM0ZfUUNpU08tdERIZlNtVXh4WHFia0V6Q0xpZmtZQ1pmM3lLM3hpZE1jVVYyVlRCTFF4cldBOE5SVWd6aE1SVTZyQnRZVUhMTTd5bWhGTGNOeV9WYkxPal9fX2xINk95WW9NMlNjbU1icFBmTHc?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "FR",
+      "category": "country"
+    },
+    {
+      "source": "Euronews.com",
+      "title": "'Seismic verdict': Five year sentence for ex-president Nicolas Sarkozy - Euronews.com",
+      "summary": "'Seismic verdict': Five year sentence for ex-president Nicolas Sarkozy Euronews.com",
+      "published": "Mon, 30 Nov 2026 13:27:42 GMT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWXhHSGt2YkVKVmM0S21rMGRBU3VyczJNWWk1OUhnUUdTUGdUZThKanM1M1B6bnF6Uk5SSUl4M0NNckJEMTZCWThuZW8xVVVYcHhIcGZ4dWVsN3gzMG0tSmJUUFQ5U2lueFFsZlRqT04taXRvbExYY2pGOUlfRmx0bWNXMHl5UWRkUnpoeXRSSlloTXNYcWw4eWR6ZWRHYWV3?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "FR",
+      "category": "country"
+    },
+    {
+      "source": "Morningstar",
+      "title": "Amid the Crisis in France, Are Bank Stocks Attractive Buys? - Morningstar",
+      "summary": "Amid the Crisis in France, Are Bank Stocks Attractive Buys? Morningstar",
+      "published": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYVpwMGZIR3Q1d19GSnZPekNKalVDbmxJVnFHVGVNV1pseUVBQW1HaG9OdElMSG9xZmFJQTBhanl1TFI1OXpaT3QzdVhfNUJIMThQM2QyUXR5QVlpbGs0SGVTcVhoT3VFbl9YenktNkwzYVpSTllQTGhDd212dTZjcHpOUnNnQVYzc2dtbkxoYXJMMlhObGNDaXln?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "FR",
+      "category": "stocks"
+    },
+    {
+      "source": "Reuters",
+      "title": "Nasdaq hits record as dollar and Treasury yields climb, oil prices ease - Reuters",
+      "summary": "Nasdaq hits record as dollar and Treasury yields climb, oil prices ease Reuters",
+      "published": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUzk3bWZMY2M2d1ZHLWhKbzhqV2VPZjY0N2JCcm0tMGRLUTAzM2V5TmZ3RzI1dGZNZ0duR2NmZXIxQU1qaWZvdGI5SUwtRWpiQ0dkWTBVdUIxNFZzVDAxOWpQa0FmQWFTRWZUTV9lWE1yRGR5MmN6WG16UGJNamRNUzB4WQ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "FR",
+      "category": "stocks"
+    },
+    {
+      "source": "Euronext",
+      "title": "Paris stock exchange - Euronext",
+      "summary": "Paris stock exchange Euronext",
+      "published": "Fri, 27 Mar 2026 10:38:48 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83TmNHSnVrTVJ0dWlwWGJsRm5XWXk4X0lBd0FEY2RRdlNid0xEZF9lNWFKTTBvbEh1dkR2aDQ4ZnRadHYtNjZMcVZEOTRyeHNHWk0zNzFTLVd1dlNnNkJkdXJkTko0elE?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "FR",
+      "category": "stocks"
+    },
+    {
+      "source": "France 24",
+      "title": "European stocks plunge after US midterm election results shock markets - France 24",
+      "summary": "European stocks plunge after US midterm election results shock markets France 24",
+      "published": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVzBFYkRISnp6Q01vdDZFckppcEduSWlrdTIwRHVxa2NJT0ViQ2ItZl9TUEVmcE1yRzFQNTRkeWVDQm0yaExGdUR1Q2NVUTR1a3FYYmlwSWw5YWw0Rl9Vcmd0VE44LXZPdHR0aVdPY3dINmZVUHB5SzRoSkJJVWd5OVBBNGl5elAyMlVRMUVwUnhoZlF5bFlWV1RSVmhoOWxmN29hM1o0bDB1ZHBEMXd1M2QzWmdDRlpPRU1aRUh3?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "FR",
+      "category": "stocks"
+    },
+    {
+      "source": "Numismatic News",
+      "title": "Around the World: France Introduces Bullion Coins - Numismatic News",
+      "summary": "Around the World: France Introduces Bullion Coins Numismatic News",
+      "published": "Fri, 28 Aug 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZi1pcmtCNEJUQ1dNSVFWWV9KYWpqeWFFZkgwb3U3VEVaU1JlaXZxLThjX25JanJlYVAxZG9odm1hRTVIS3NjS0p0UzZpTWU3VWJkdzE4TW1NME9ZRnBfU1lXTGJiaFpFZHdOemgwOWh4MnM2SkgxY1NsVThzY2EzajRhVkg3QQ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "FR",
+      "category": "gold"
+    },
+    {
+      "source": "BullionVault",
+      "title": "Gold and Silver Fall as More Governments Meddle in Metals - BullionVault",
+      "summary": "Gold and Silver Fall as More Governments Meddle in Metals BullionVault",
+      "published": "Tue, 26 May 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS3hZX3UwbEFtaTUzblZPYVY2Q2F1QXBJMzhOQWZoNGtwR1BZQ1ExV3A2a3dEN241Rlh6RFBTeC1vZGg3eHNhWkpKUXBqbzdfbWZCd2dOR1RQczZWUlFwNE56UWlWT3pDQ2hvRmgzRjVZS1RlOHluVDU5WWU5YkwzenM0T0l2RTZ2ZjQzRA?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "FR",
+      "category": "gold"
+    },
+    {
+      "source": "GoldBroker",
+      "title": "Should the Bank of France’s Gold Be Used to Repay the Public Debt? - GoldBroker",
+      "summary": "Should the Bank of France’s Gold Be Used to Repay the Public Debt? GoldBroker",
+      "published": "Thu, 10 Sep 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQnBteERtbGwxdnBOQmF2dlBoZjZZTDNiZU15d0FwZzVKb0JGVTlNdW82dWVTNDZ6RXA5aENtWmZkbU9PZ0dOSlJYQUh2cVh3SkQ0QjJybEFYd0l5T2RjTmU5UTVxeWNXejh3ZlJlaklGekpnTDA4clMwbm1WbkFDQXRxdkllckt1UEhFVWZB?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "FR",
+      "category": "gold"
+    },
+    {
+      "source": "Al Majalla",
+      "title": "Why Europe’s gold is on the move - Al Majalla",
+      "summary": "Why Europe’s gold is on the move Al Majalla",
+      "published": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa2lSdDk3bHZqSWgyclBlb3pkak1zQmdtS095U1RKTUplVWpFb2hpQWxyY1dGVXBHcGEyUzVjemd1RGNJejlWUnFzQ2VTY1o5YUVHeWVOdmgtQUJ0UE9wd3VRaDVENHNTbElNV09TTUVfRG5nc0dVQkJaMnBXd0E1T1I2UV8wQW9VZkE?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "country": "FR",
+      "category": "gold"
     }
   ]
 }
