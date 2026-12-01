@@ -120,6 +120,19 @@ jobs:
               "stocks": lambda country: f"{country} stock market stocks",
               "gold": lambda country: f"{country} gold price bullion",
           }
+          topic_patterns = {
+              "weather": re.compile(
+                  r"\b(weather|climate|rain|storm|forecast|heat|flood|snow|drought|cyclone|"
+                  r"monsoon|temperature|hurricane|wildfire)\b",
+                  re.IGNORECASE,
+              ),
+              "stocks": re.compile(
+                  r"\b(stock|stocks|share|shares|equity|equities|market|markets|nifty|sensex|"
+                  r"dow|nasdaq|s&p 500|index|indices|trading|investor|investors|ipo|bonds)\b",
+                  re.IGNORECASE,
+              ),
+              "gold": re.compile(r"\b(gold|precious metals?)\b", re.IGNORECASE),
+          }
           items = []
           seen = set()
           for country_code, country_name, language, edition in regions:
@@ -143,6 +156,10 @@ jobs:
                       link = (item.findtext("link") or "").strip()
                       published = (item.findtext("pubDate") or "").strip()
                       source = item.find("source")
+                      summary = plain_text(item.findtext("description") or "")[:180]
+                      matcher = topic_patterns.get(category)
+                      if matcher and not matcher.search(f"{title} {summary}"):
+                          continue
                       story_key = (country_code, category, link)
                       if not title or not link or story_key in seen:
                           continue
@@ -150,7 +167,7 @@ jobs:
                       items.append({
                           "source": source.text if source is not None and source.text else "News publisher",
                           "title": title,
-                          "summary": plain_text(item.findtext("description") or "")[:180],
+                          "summary": summary,
                           "published": published,
                           "url": link,
                           "image": article_image(item),

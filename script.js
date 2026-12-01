@@ -10,6 +10,11 @@ const NEWS_TOPICS = [
   { id: "stocks", label: "Stock markets", query: (region) => `${region.name} stock market stocks` },
   { id: "gold", label: "Gold prices", query: (region) => `${region.name} gold price bullion` },
 ];
+const NEWS_TOPIC_MATCHERS = {
+  weather: /\b(weather|climate|rain|storm|forecast|heat|flood|snow|drought|cyclone|monsoon|temperature|hurricane|wildfire)\b/i,
+  stocks: /\b(stock|stocks|share|shares|equity|equities|market|markets|nifty|sensex|dow|nasdaq|s&p 500|index|indices|trading|investor|investors|ipo|bonds)\b/i,
+  gold: /\b(gold|precious metals?)\b/i,
+};
 const NEWS_REGIONS = {
   IN: { name: "India", language: "en-IN", edition: "IN:en" },
   US: { name: "United States", language: "en-US", edition: "US:en" },
@@ -592,10 +597,13 @@ function newsImageUrl(item) {
 function normalizeNewsItem(item, topicId) {
   const link = safeNewsUrl(item.link || item.url);
   if (!link || !item.title) return null;
+  const summary = stripHtml(item.description || item.content || item.summary || "").slice(0, 180);
+  const topicMatcher = NEWS_TOPIC_MATCHERS[topicId];
+  if (topicMatcher && !topicMatcher.test(`${item.title} ${summary}`)) return null;
   return {
     source: item.author || item.source || "News publisher",
     title: item.title,
-    summary: stripHtml(item.description || item.content || item.summary || "").slice(0, 180),
+    summary,
     published: item.pubDate || item.published || "",
     url: link,
     image: newsImageUrl(item),
@@ -707,6 +715,7 @@ function renderSelectedNews() {
   const stories = result?.items || [];
   if (stories.length) {
     grid.innerHTML = stories.map(renderNewsCard).join("");
+    attachNewsImageFallbacks();
     const updatedTime = result.fetchedAt
       ? new Intl.DateTimeFormat("en", { dateStyle: "medium", timeStyle: "short" }).format(result.fetchedAt)
       : "time unavailable";
@@ -745,6 +754,19 @@ function renderNewsCard(item) {
       </div>
     </article>
   `;
+}
+
+function attachNewsImageFallbacks() {
+  document.querySelectorAll("#newsGrid img").forEach((image) => {
+    image.addEventListener("error", () => {
+      const placeholder = document.createElement("div");
+      placeholder.className = "news-image-placeholder";
+      placeholder.setAttribute("role", "img");
+      placeholder.setAttribute("aria-label", "Publisher story image could not be loaded");
+      placeholder.textContent = "Publisher photo unavailable";
+      image.replaceWith(placeholder);
+    }, { once: true });
+  });
 }
 
 async function loadWeatherNews({ force = false } = {}) {
