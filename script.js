@@ -4,6 +4,7 @@ const FAVORITES_KEY = "atmos-favorites";
 const UNIT_KEY = "atmos-unit";
 const NEWS_COUNTRY_KEY = "atmos-news-country";
 const NEWS_CACHE_TTL = 15 * 60 * 1000;
+const AI_CHAT_ENDPOINT = "";
 const NEWS_TOPICS = [
   { id: "weather", label: "Weather", query: (region, city) => `${city} weather forecast ${region.name}` },
   { id: "country", label: "Country news", query: (region) => `${region.name} latest news` },
@@ -43,10 +44,12 @@ let localClockTimer = null;
 let refreshTimer = null;
 let currentTimezoneOffset = 0;
 let selectedNewsCountry = localStorage.getItem(NEWS_COUNTRY_KEY) || "";
+const assistantMessages = [];
 if (!NEWS_REGIONS[selectedNewsCountry]) selectedNewsCountry = "";
 let selectedNewsTopic = "weather";
 let newsRequestId = 0;
 const newsCache = new Map();
+let fallbackNewsPromise = null;
 
 const elements = {
   form: document.querySelector("#searchForm"),
@@ -586,7 +589,14 @@ function newsImageUrl(item) {
     if (typeof candidate !== "string" || !candidate.trim()) continue;
     try {
       const imageUrl = new URL(candidate, window.location.href);
-      if (imageUrl.protocol === "https:" && imageUrl.hostname) return imageUrl.href;
+      const hostname = imageUrl.hostname.toLowerCase();
+      const isGooglePlaceholder = hostname === "news.google.com"
+        || hostname.endsWith(".news.google.com")
+        || hostname === "googleusercontent.com"
+        || hostname.endsWith(".googleusercontent.com")
+        || hostname === "gstatic.com"
+        || hostname.endsWith(".gstatic.com");
+      if (imageUrl.protocol === "https:" && hostname && !isGooglePlaceholder) return imageUrl.href;
     } catch {
       // Ignore malformed image URLs and continue to the next feed-provided candidate.
     }
@@ -661,14 +671,44 @@ function newsCacheKey(countryCode, topicId) {
 }
 
 async function loadFallbackStories(countryCode, topicId) {
-  const response = await fetch(`./news.json?cache=${Date.now()}`, { cache: "no-store" });
-  if (!response.ok) throw new Error("Cached headlines unavailable");
-  const feed = await response.json();
+  const feed = await loadNewsArchive();
   const items = (feed.items || [])
     .filter((item) => (item.country || "US") === countryCode && (item.category || "weather") === topicId)
     .map((item) => normalizeNewsItem(item, topicId))
     .filter(Boolean);
   return { items, fetchedAt: feed.updated ? new Date(feed.updated).getTime() : 0, cached: true };
+}
+
+async function loadNewsArchive() {
+  if (!fallbackNewsPromise) {
+    fallbackNewsPromise = fetch(`./news.json?cache=${Date.now()}`, { cache: "no-store" })
+      .then((response) => {
+        if (!response.ok) throw new Error("Cached headlines unavailable");
+        return response.json();
+      })
+      .catch((error) => {
+        fallbackNewsPromise = null;
+        throw error;
+      });
+  }
+  return fallbackNewsPromise;
+}
+
+function enrichLiveStoriesWithPublisherPhotos(results, archive) {
+  for (const [topicId, result] of Object.entries(results)) {
+    const archivedStories = new Map(
+      (archive.items || [])
+        .filter((item) => (item.country || "US") === selectedNewsCountry
+          && (item.category || "weather") === topicId)
+        .map((item) => [item.title.trim().toLowerCase(), item]),
+    );
+    for (const story of result.items) {
+      const archivedStory = archivedStories.get(story.title.trim().toLowerCase());
+      if (!archivedStory) continue;
+      if (!story.image && archivedStory.image) story.image = archivedStory.image;
+      if (story.url.includes("news.google.com") && archivedStory.url) story.url = archivedStory.url;
+    }
+  }
 }
 
 function updateNewsHeading() {
@@ -714,7 +754,17 @@ function renderSelectedNews() {
   const updated = document.querySelector("#newsUpdated");
   const stories = result?.items || [];
   if (stories.length) {
-    grid.innerHTML = stories.map(renderNewsCard).join("");
+    const seenImages = new Set();
+    const cards = stories.map((story) => {
+      const image = safeNewsUrl(story.image);
+      if (!image) return renderNewsCard(story);
+      const imageUrl = new URL(image);
+      const imageKey = `${imageUrl.origin}${imageUrl.pathname}`;
+      if (seenImages.has(imageKey)) return renderNewsCard({ ...story, image: "" });
+      seenImages.add(imageKey);
+      return renderNewsCard(story);
+    });
+    grid.innerHTML = cards.join("");
     attachNewsImageFallbacks();
     const updatedTime = result.fetchedAt
       ? new Intl.DateTimeFormat("en", { dateStyle: "medium", timeStyle: "short" }).format(result.fetchedAt)
@@ -771,6 +821,7 @@ function attachNewsImageFallbacks() {
 
 async function loadWeatherNews({ force = false } = {}) {
   if (!NEWS_REGIONS[selectedNewsCountry]) selectedNewsCountry = "US";
+  if (force) fallbackNewsPromise = null;
   newsCountrySelect.value = selectedNewsCountry;
   updateNewsHeading();
   newsRefreshButton.disabled = true;
@@ -795,6 +846,11 @@ async function loadWeatherNews({ force = false } = {}) {
   if (requestId !== newsRequestId) return;
 
   const results = Object.fromEntries(topicResults);
+  try {
+    enrichLiveStoriesWithPublisherPhotos(results, await loadNewsArchive());
+  } catch (error) {
+    console.warn("Cached publisher photos are unavailable:", error);
+  }
   renderNewsTrends(results);
   renderSelectedNews();
   newsRefreshButton.disabled = false;
@@ -809,6 +865,154 @@ function formatNewsDate(value) {
     "day",
   );
 }
+
+const assistantElements = {
+  launcher: document.querySelector("#assistantLauncher"),
+  panel: document.querySelector("#assistantPanel"),
+  close: document.querySelector("#assistantClose"),
+  form: document.querySelector("#assistantForm"),
+  input: document.querySelector("#assistantInput"),
+  send: document.querySelector("#assistantSend"),
+  messages: document.querySelector("#assistantMessages"),
+  prompts: document.querySelector("#assistantPrompts"),
+};
+
+function openAssistant(open) {
+  assistantElements.panel.hidden = !open;
+  assistantElements.launcher.setAttribute("aria-expanded", String(open));
+  if (open) assistantElements.input.focus();
+  else assistantElements.launcher.focus();
+}
+
+function appendAssistantMessage(role, text, sources = []) {
+  const message = document.createElement("article");
+  message.className = `assistant-message ${role === "user" ? "assistant-message-user" : "assistant-message-bot"}`;
+  const content = document.createElement("p");
+  content.textContent = text;
+  message.append(content);
+
+  if (sources.length) {
+    const sourceList = document.createElement("div");
+    sourceList.className = "assistant-sources";
+    sources.forEach((source) => {
+      const sourceUrl = safeNewsUrl(source.url);
+      if (!sourceUrl) return;
+      const link = document.createElement("a");
+      link.href = sourceUrl;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = source.title || new URL(sourceUrl).hostname;
+      sourceList.append(link);
+    });
+    if (sourceList.childElementCount) message.append(sourceList);
+  }
+
+  assistantElements.messages.append(message);
+  assistantElements.messages.scrollTop = assistantElements.messages.scrollHeight;
+}
+
+function currentWeatherContext() {
+  if (!currentLocation) return {};
+  return {
+    location: `${currentLocation.name}, ${currentLocation.country}`,
+    condition: document.querySelector("#conditionDetail").textContent,
+    temperature: document.querySelector("#currentTemperature").textContent,
+    feelsLike: document.querySelector("#feelsLike").textContent,
+    humidity: document.querySelector("#humidityMetric").textContent,
+    wind: document.querySelector("#windMetric").textContent,
+    updated: document.querySelector("#updatedLabel").textContent,
+  };
+}
+
+function setAssistantLoading(loading) {
+  assistantElements.send.disabled = loading;
+  assistantElements.input.disabled = loading;
+  if (loading) {
+    const indicator = document.createElement("div");
+    indicator.id = "assistantTyping";
+    indicator.className = "assistant-message assistant-message-bot";
+    indicator.setAttribute("role", "status");
+    indicator.setAttribute("aria-label", "Atmos AI is thinking");
+    indicator.innerHTML = '<div class="assistant-typing" aria-hidden="true"><span></span><span></span><span></span></div>';
+    assistantElements.messages.append(indicator);
+    assistantElements.messages.scrollTop = assistantElements.messages.scrollHeight;
+  } else {
+    document.querySelector("#assistantTyping")?.remove();
+    assistantElements.input.focus();
+  }
+}
+
+async function submitAssistantMessage(value) {
+  const text = value.trim();
+  if (!text || assistantElements.send.disabled) return;
+  assistantElements.input.value = "";
+  assistantElements.prompts.hidden = true;
+  assistantMessages.push({ role: "user", content: text });
+  appendAssistantMessage("user", text);
+
+  if (!AI_CHAT_ENDPOINT) {
+    appendAssistantMessage(
+      "assistant",
+      "Live AI is not connected yet. Deploy the secure Cloudflare Worker and set AI_CHAT_ENDPOINT in script.js using the setup steps in README.md.",
+    );
+    return;
+  }
+
+  setAssistantLoading(true);
+  try {
+    const response = await fetch(AI_CHAT_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        messages: assistantMessages.slice(-10),
+        weather: currentWeatherContext(),
+      }),
+    });
+    let result;
+    try {
+      result = await response.json();
+    } catch {
+      throw new Error("Atmos AI returned an unreadable response. Please try again.");
+    }
+    if (!response.ok) throw new Error(result.error || "Atmos AI is unavailable right now.");
+    if (typeof result.answer !== "string" || !result.answer.trim()) {
+      throw new Error("Atmos AI returned an empty answer. Please try again.");
+    }
+    const sources = Array.isArray(result.sources) ? result.sources : [];
+    assistantMessages.push({ role: "assistant", content: result.answer });
+    assistantMessages.splice(0, Math.max(0, assistantMessages.length - 10));
+    appendAssistantMessage("assistant", result.answer, sources);
+  } catch (error) {
+    appendAssistantMessage(
+      "assistant",
+      error instanceof Error ? error.message : "Atmos AI could not connect. Please try again.",
+    );
+  } finally {
+    setAssistantLoading(false);
+  }
+}
+
+assistantElements.launcher.addEventListener("click", () => {
+  openAssistant(assistantElements.panel.hidden);
+});
+assistantElements.close.addEventListener("click", () => openAssistant(false));
+assistantElements.form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  void submitAssistantMessage(assistantElements.input.value);
+});
+assistantElements.input.addEventListener("keydown", (event) => {
+  if (event.key === "Enter" && !event.shiftKey) {
+    event.preventDefault();
+    assistantElements.form.requestSubmit();
+  }
+});
+assistantElements.prompts.addEventListener("click", (event) => {
+  const button = event.target.closest("button");
+  if (button) void submitAssistantMessage(button.textContent);
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && !assistantElements.panel.hidden) openAssistant(false);
+});
 
 function stripHtml(value) {
   const element = document.createElement("div");
