@@ -16,36 +16,159 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Fetch weather news
+      - name: Fetch regional briefing headlines
         run: |
           python - <<'PY'
+          import html
           import json
+          import re
           import urllib.parse
           import urllib.request
           import xml.etree.ElementTree as ET
+          from concurrent.futures import ThreadPoolExecutor
           from datetime import datetime, timezone
+          from html.parser import HTMLParser
+          from urllib.error import URLError
+          from urllib.parse import urlparse
 
-          query = urllib.parse.quote("weather OR climate OR forecast")
-          url = f"https://news.google.com/rss/search?q={query}&hl=en-US&gl=US&ceid=US:en"
-          request = urllib.request.Request(url, headers={"User-Agent": "AtmosWeather/1.0"})
-          with urllib.request.urlopen(request, timeout=20) as response:
-              root = ET.fromstring(response.read())
+          class ImageParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.image = ""
 
+              def handle_starttag(self, tag, attrs):
+                  values = dict(attrs)
+                  if tag.lower() == "meta":
+                      name = (values.get("property") or values.get("name") or "").lower()
+                      if not self.image and name in {"og:image", "og:image:url", "twitter:image"}:
+                          candidate = values.get("content", "")
+                          if candidate.startswith("https://"):
+                              self.image = candidate
+                  elif not self.image and tag.lower() == "link" and "image_src" in values.get("rel", "").lower():
+                      candidate = values.get("href", "")
+                      if candidate.startswith("https://"):
+                          self.image = candidate
+                  elif not self.image and tag.lower() == "img":
+                      candidate = values.get("src") or values.get("data-src") or ""
+                      if candidate.startswith("https://"):
+                          self.image = candidate
+
+          def valid_image(value):
+              if not value:
+                  return ""
+              parsed = urlparse(value)
+              return value if parsed.scheme == "https" and parsed.hostname else ""
+
+          def article_image(item):
+              for element in item.iter():
+                  kind = element.tag.rsplit("}", 1)[-1].lower()
+                  candidate = ""
+                  if kind == "thumbnail":
+                      candidate = element.attrib.get("url", "")
+                  elif kind == "content" and (
+                      element.attrib.get("medium") == "image"
+                      or element.attrib.get("type", "").startswith("image/")
+                  ):
+                      candidate = element.attrib.get("url", "")
+                  elif kind == "enclosure" and element.attrib.get("type", "").startswith("image/"):
+                      candidate = element.attrib.get("url", "")
+                  if valid_image(candidate):
+                      return candidate
+
+              description = item.findtext("description") or ""
+              parser = ImageParser()
+              parser.feed(html.unescape(description))
+              return valid_image(parser.image)
+
+          def publisher_image(article_url):
+              parsed = urlparse(article_url)
+              if parsed.scheme != "https" or parsed.hostname != "news.google.com":
+                  return ""
+              request = urllib.request.Request(
+                  article_url,
+                  headers={"User-Agent": "AtmosWeather/1.0 (publisher image preview)"},
+              )
+              try:
+                  with urllib.request.urlopen(request, timeout=8) as response:
+                      if "text/html" not in response.headers.get("Content-Type", ""):
+                          return ""
+                      page = response.read(700_000).decode("utf-8", errors="replace")
+                  parser = ImageParser()
+                  parser.feed(page)
+                  return valid_image(parser.image)
+              except (OSError, URLError, TimeoutError):
+                  return ""
+
+          def plain_text(value):
+              return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]*>", " ", value))).strip()
+
+          regions = [
+              ("IN", "India", "en-IN", "IN:en"),
+              ("US", "United States", "en-US", "US:en"),
+              ("GB", "United Kingdom", "en-GB", "GB:en"),
+              ("CA", "Canada", "en-CA", "CA:en"),
+              ("AU", "Australia", "en-AU", "AU:en"),
+              ("JP", "Japan", "en-US", "JP:en"),
+              ("SG", "Singapore", "en-SG", "SG:en"),
+              ("AE", "United Arab Emirates", "en-US", "AE:en"),
+              ("DE", "Germany", "en-US", "DE:en"),
+              ("FR", "France", "en-US", "FR:en"),
+          ]
+          topics = {
+              "weather": lambda country: f"{country} weather forecast climate",
+              "country": lambda country: f"{country} latest news",
+              "stocks": lambda country: f"{country} stock market stocks",
+              "gold": lambda country: f"{country} gold price bullion",
+          }
           items = []
-          for item in root.findall("./channel/item")[:12]:
-              title = (item.findtext("title") or "").strip()
-              link = (item.findtext("link") or "").strip()
-              published = (item.findtext("pubDate") or "").strip()
-              source = item.find("source")
-              if title and link:
-                  items.append({
-                      "source": source.text if source is not None and source.text else "Weather news",
-                      "title": title,
-                      "summary": "",
-                      "published": published,
-                      "url": link,
-                      "image": "",
+          seen = set()
+          for country_code, country_name, language, edition in regions:
+              for category, query_for_country in topics.items():
+                  url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({
+                      "q": query_for_country(country_name),
+                      "hl": language,
+                      "gl": country_code,
+                      "ceid": edition,
                   })
+                  request = urllib.request.Request(url, headers={"User-Agent": "AtmosWeather/1.0 RSS reader"})
+                  try:
+                      with urllib.request.urlopen(request, timeout=20) as response:
+                          root = ET.fromstring(response.read())
+                  except (OSError, ET.ParseError) as error:
+                      print(f"Skipping unavailable {country_name} {category} feed: {error}")
+                      continue
+
+                  for item in root.findall("./channel/item")[:4]:
+                      title = (item.findtext("title") or "").strip()
+                      link = (item.findtext("link") or "").strip()
+                      published = (item.findtext("pubDate") or "").strip()
+                      source = item.find("source")
+                      story_key = (country_code, category, link)
+                      if not title or not link or story_key in seen:
+                          continue
+                      seen.add(story_key)
+                      items.append({
+                          "source": source.text if source is not None and source.text else "News publisher",
+                          "title": title,
+                          "summary": plain_text(item.findtext("description") or "")[:180],
+                          "published": published,
+                          "url": link,
+                          "image": article_image(item),
+                          "country": country_code,
+                          "category": category,
+                      })
+
+          if not items:
+              raise SystemExit("All live news feeds failed; leaving the previous backup unchanged.")
+
+          with ThreadPoolExecutor(max_workers=8) as pool:
+              pending = {
+                  index: pool.submit(publisher_image, item["url"])
+                  for index, item in enumerate(items)
+                  if not item["image"]
+              }
+              for index, future in pending.items():
+                  items[index]["image"] = future.result()
 
           payload = {
               "updated": datetime.now(timezone.utc).isoformat(),
