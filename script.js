@@ -4,7 +4,6 @@ const FAVORITES_KEY = "atmos-favorites";
 const UNIT_KEY = "atmos-unit";
 const NEWS_COUNTRY_KEY = "atmos-news-country";
 const NEWS_CACHE_TTL = 15 * 60 * 1000;
-const AI_CHAT_ENDPOINT = "";
 const NEWS_TOPICS = [
   { id: "weather", label: "Weather", query: (region, city) => `${city} weather forecast ${region.name}` },
   { id: "country", label: "Country news", query: (region) => `${region.name} latest news` },
@@ -37,6 +36,9 @@ if ("serviceWorker" in navigator) {
 
 let unit = localStorage.getItem(UNIT_KEY) || "metric";
 let currentLocation = null;
+let latestCurrentWeather = null;
+let latestForecastData = null;
+let latestAirQuality = null;
 let suggestionTimer = null;
 let locationRequestLocked = false;
 let activeSuggestion = -1;
@@ -44,7 +46,6 @@ let localClockTimer = null;
 let refreshTimer = null;
 let currentTimezoneOffset = 0;
 let selectedNewsCountry = localStorage.getItem(NEWS_COUNTRY_KEY) || "";
-const assistantMessages = [];
 if (!NEWS_REGIONS[selectedNewsCountry]) selectedNewsCountry = "";
 let selectedNewsTopic = "weather";
 let newsRequestId = 0;
@@ -211,6 +212,9 @@ async function loadWeather(lat, lon, name = "", country = "") {
       api("/data/2.5/air_pollution", { lat, lon }),
     ]);
 
+    latestCurrentWeather = current;
+    latestForecastData = forecast;
+    latestAirQuality = air;
     currentLocation = {
       lat,
       lon,
@@ -870,12 +874,13 @@ const assistantElements = {
   launcher: document.querySelector("#assistantLauncher"),
   panel: document.querySelector("#assistantPanel"),
   close: document.querySelector("#assistantClose"),
+  reset: document.querySelector("#assistantReset"),
   form: document.querySelector("#assistantForm"),
   input: document.querySelector("#assistantInput"),
-  send: document.querySelector("#assistantSend"),
   messages: document.querySelector("#assistantMessages"),
   prompts: document.querySelector("#assistantPrompts"),
 };
+const assistantWelcomeMessage = "Hi! I’m Atmos Weather Guide. I use the weather data already on this page to help you plan—no AI account or key needed. Try an idea below.";
 
 function openAssistant(open) {
   assistantElements.panel.hidden = !open;
@@ -884,114 +889,120 @@ function openAssistant(open) {
   else assistantElements.launcher.focus();
 }
 
-function appendAssistantMessage(role, text, sources = []) {
+function appendAssistantMessage(role, text) {
   const message = document.createElement("article");
-  message.className = `assistant-message ${role === "user" ? "assistant-message-user" : "assistant-message-bot"}`;
+  message.className = `assistant-message assistant-message-enter ${role === "user" ? "assistant-message-user" : "assistant-message-bot"}`;
   const content = document.createElement("p");
   content.textContent = text;
   message.append(content);
-
-  if (sources.length) {
-    const sourceList = document.createElement("div");
-    sourceList.className = "assistant-sources";
-    sources.forEach((source) => {
-      const sourceUrl = safeNewsUrl(source.url);
-      if (!sourceUrl) return;
-      const link = document.createElement("a");
-      link.href = sourceUrl;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      link.textContent = source.title || new URL(sourceUrl).hostname;
-      sourceList.append(link);
-    });
-    if (sourceList.childElementCount) message.append(sourceList);
-  }
-
   assistantElements.messages.append(message);
   assistantElements.messages.scrollTop = assistantElements.messages.scrollHeight;
 }
 
-function currentWeatherContext() {
-  if (!currentLocation) return {};
-  return {
-    location: `${currentLocation.name}, ${currentLocation.country}`,
-    condition: document.querySelector("#conditionDetail").textContent,
-    temperature: document.querySelector("#currentTemperature").textContent,
-    feelsLike: document.querySelector("#feelsLike").textContent,
-    humidity: document.querySelector("#humidityMetric").textContent,
-    wind: document.querySelector("#windMetric").textContent,
-    updated: document.querySelector("#updatedLabel").textContent,
-  };
-}
-
-function setAssistantLoading(loading) {
-  assistantElements.send.disabled = loading;
-  assistantElements.input.disabled = loading;
-  if (loading) {
-    const indicator = document.createElement("div");
-    indicator.id = "assistantTyping";
-    indicator.className = "assistant-message assistant-message-bot";
-    indicator.setAttribute("role", "status");
-    indicator.setAttribute("aria-label", "Atmos AI is thinking");
-    indicator.innerHTML = '<div class="assistant-typing" aria-hidden="true"><span></span><span></span><span></span></div>';
-    assistantElements.messages.append(indicator);
-    assistantElements.messages.scrollTop = assistantElements.messages.scrollHeight;
-  } else {
-    document.querySelector("#assistantTyping")?.remove();
-    assistantElements.input.focus();
+function localWeatherGuideAnswer(question) {
+  if (
+    !latestCurrentWeather
+    || !latestForecastData?.list?.length
+    || !latestAirQuality?.list?.length
+    || !currentLocation
+  ) {
+    return "I’m still waiting for the weather to load. Try again once the current conditions appear.";
   }
+
+  const query = question.toLowerCase();
+  const current = latestCurrentWeather;
+  const city = currentLocation.name;
+  const condition = current.weather[0].description;
+  const currentTemp = temp(current.main.temp);
+  const feelsLike = temp(current.main.feels_like);
+  const hours = latestForecastData.list.slice(0, 8);
+  const peakRain = hours.reduce((best, item) => item.pop > best.pop ? item : best, hours[0]);
+  const dryWindow = hours.reduce((best, item) => item.pop < best.pop ? item : best, hours[0]);
+  const lowTemp = Math.min(...hours.map((item) => item.main.temp));
+  const highTemp = Math.max(...hours.map((item) => item.main.temp));
+  const rainPercent = Math.round(peakRain.pop * 100);
+  const airIndex = latestAirQuality.list[0].main.aqi;
+  const airLevel = AQI[airIndex - 1];
+  const windKmh = unit === "metric" ? current.wind.speed * 3.6 : current.wind.speed * 1.60934;
+  const windDescription = windSpeed(current.wind.speed);
+  const updated = formatTime(current.dt, current.timezone);
+  const snapshot = `${city}: ${condition}, ${currentTemp} (feels like ${feelsLike}).`;
+
+  if (/\b(news|headline|stock|stocks|market|gold|world event)\b/.test(query)) {
+    return "I’m the free, local Weather Guide, so I can’t generate live news or market answers. Open the Live briefing section for current publisher links and topic filters.";
+  }
+  if (/\b(umbrella|rain|raincoat|precipitation|precip)\b/.test(query)) {
+    const outlook = rainPercent >= 30
+      ? `Rain is possible, with a peak chance of ${rainPercent}% around ${formatHour(peakRain.dt, latestForecastData.city.timezone)}. Carrying an umbrella is a sensible precaution.`
+      : `The highest rain chance in the next 24 hours is ${rainPercent}%, around ${formatHour(peakRain.dt, latestForecastData.city.timezone)}. Rain risk looks low.`;
+    return `${outlook}\n\nWhy: I checked the next eight forecast periods for ${city}. Updated ${updated} local time.`;
+  }
+  if (/\b(wear|clothes|clothing|outfit|dress)\b/.test(query)) {
+    const feelsLikeC = unit === "metric" ? current.main.feels_like : (current.main.feels_like - 32) * 5 / 9;
+    let suggestion = "A comfortable outfit with an optional light layer should work.";
+    if (feelsLikeC >= 29) suggestion = "Choose light, breathable clothing and take shade and water breaks.";
+    else if (feelsLikeC <= 7) suggestion = "Wear a warm jacket and cover exposed skin.";
+    else if (feelsLikeC <= 14) suggestion = "Bring a light-to-medium jacket for comfort.";
+    if (rainPercent >= 40) suggestion += " Add a rain layer or umbrella; showers are possible.";
+    if (windKmh >= 35) suggestion += " A wind-resistant outer layer may help.";
+    return `${suggestion}\n\nWhy: ${snapshot} The next 24-hour range is ${temp(lowTemp)} to ${temp(highTemp)}.`;
+  }
+  if (/\b(air quality|aqi|pollution|pm2\.?5|pm10|ozone)\b/.test(query)) {
+    return `Air quality in ${city} is rated ${airLevel.title} (AQI ${airIndex}/5). ${airLevel.description}\n\nWhy: this rating comes from the latest air-quality reading loaded by the app. It is general guidance, not medical advice.`;
+  }
+  if (/\b(wind|breeze|gust)\b/.test(query)) {
+    const gust = current.wind.gust ? ` Gusts may reach ${windSpeed(current.wind.gust)}.` : "";
+    return `Wind in ${city} is ${windDescription}.${gust}\n\nWhy: this is the current wind reading${windKmh >= 35 ? ", so secure loose items outdoors" : ""}.`;
+  }
+  if (/\b(sunrise|sunset)\b/.test(query)) {
+    const event = /\bsunrise\b/.test(query) ? "sunrise" : "sunset";
+    const timestamp = event === "sunrise" ? current.sys.sunrise : current.sys.sunset;
+    return `${event === "sunrise" ? "Sunrise" : "Sunset"} in ${city} is at ${formatTime(timestamp, current.timezone)} local time.`;
+  }
+  if (/\b(humidity|humid)\b/.test(query)) {
+    return `Humidity in ${city} is ${current.main.humidity}%. Higher humidity can make warm weather feel more uncomfortable. The current temperature is ${currentTemp}, with a feels-like reading of ${feelsLike}.`;
+  }
+  if (/\b(pressure|barometer)\b/.test(query)) {
+    return `Atmospheric pressure in ${city} is ${current.main.pressure} hPa. This is a single current reading; Atmos doesn’t use it alone to predict storms.`;
+  }
+  if (/\b(visibility|fog)\b/.test(query)) {
+    return `Visibility in ${city} is ${visibilityLabel(current.visibility || 0)}. Take extra care when driving if visibility is reduced.`;
+  }
+  if (/\b(alert|warning|danger|storm|thunder)\b/.test(query)) {
+    const title = document.querySelector("#advisoryTitle").textContent;
+    const detail = document.querySelector("#advisoryDetail").textContent;
+    return `${title}: ${detail}\n\nThis is an app-generated forecast hint, not an official emergency alert. Check local authorities for warnings.`;
+  }
+  if (/\b(outside|outdoor|walk|run|cycle|picnic|activity|best time)\b/.test(query)) {
+    const rating = rainPercent >= 70 || windKmh >= 50 || airIndex >= 4
+      ? "Conditions may call for extra caution"
+      : rainPercent >= 35 || airIndex >= 3
+        ? "A short outdoor plan may work with a little preparation"
+        : "Conditions look broadly favorable for a short outdoor plan";
+    return `${rating} in ${city}. The driest forecast period is around ${formatHour(dryWindow.dt, latestForecastData.city.timezone)} (${Math.round(dryWindow.pop * 100)}% rain chance). Air quality is ${airLevel.title} (AQI ${airIndex}/5), and current wind is ${windDescription}.\n\nWhy: I combine the next 24 hours of rain chances with current wind and the latest air-quality reading.`;
+  }
+  if (/\b(forecast|today|tomorrow|weather|temperature|temp|cold|hot|conditions)\b/.test(query)) {
+    return `${snapshot}\n\nOver the next 24 hours, temperatures range from ${temp(lowTemp)} to ${temp(highTemp)}. Peak rain chance is ${rainPercent}% around ${formatHour(peakRain.dt, latestForecastData.city.timezone)}. Air quality is ${airLevel.title} (AQI ${airIndex}/5). Updated ${updated} local time.`;
+  }
+  return "I can help with your current conditions, forecast, rain and umbrella planning, clothing, outdoor plans, wind, air quality, visibility, humidity, pressure, sunrise, and sunset. For live headlines, use the Live briefing section.";
 }
 
-async function submitAssistantMessage(value) {
+function submitAssistantMessage(value) {
   const text = value.trim();
-  if (!text || assistantElements.send.disabled) return;
+  if (!text) return;
   assistantElements.input.value = "";
   assistantElements.prompts.hidden = true;
-  assistantMessages.push({ role: "user", content: text });
   appendAssistantMessage("user", text);
-
-  if (!AI_CHAT_ENDPOINT) {
-    appendAssistantMessage(
-      "assistant",
-      "Live AI is not connected yet. Deploy the secure Cloudflare Worker and set AI_CHAT_ENDPOINT in script.js using the setup steps in README.md.",
-    );
-    return;
-  }
-
-  setAssistantLoading(true);
-  try {
-    const response = await fetch(AI_CHAT_ENDPOINT, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        messages: assistantMessages.slice(-10),
-        weather: currentWeatherContext(),
-      }),
-    });
-    let result;
-    try {
-      result = await response.json();
-    } catch {
-      throw new Error("Atmos AI returned an unreadable response. Please try again.");
-    }
-    if (!response.ok) throw new Error(result.error || "Atmos AI is unavailable right now.");
-    if (typeof result.answer !== "string" || !result.answer.trim()) {
-      throw new Error("Atmos AI returned an empty answer. Please try again.");
-    }
-    const sources = Array.isArray(result.sources) ? result.sources : [];
-    assistantMessages.push({ role: "assistant", content: result.answer });
-    assistantMessages.splice(0, Math.max(0, assistantMessages.length - 10));
-    appendAssistantMessage("assistant", result.answer, sources);
-  } catch (error) {
-    appendAssistantMessage(
-      "assistant",
-      error instanceof Error ? error.message : "Atmos AI could not connect. Please try again.",
-    );
-  } finally {
-    setAssistantLoading(false);
-  }
+  appendAssistantMessage("assistant", localWeatherGuideAnswer(text));
 }
 
+assistantElements.reset.addEventListener("click", () => {
+  assistantElements.messages.replaceChildren();
+  appendAssistantMessage("assistant", assistantWelcomeMessage);
+  assistantElements.prompts.hidden = false;
+  assistantElements.input.value = "";
+  assistantElements.input.focus();
+});
 assistantElements.launcher.addEventListener("click", () => {
   openAssistant(assistantElements.panel.hidden);
 });

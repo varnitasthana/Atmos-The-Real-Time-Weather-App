@@ -234,33 +234,35 @@
       <header class="assistant-header">
         <div class="assistant-avatar" aria-hidden="true">✦</div>
         <div>
-          <h2 id="assistantTitle">Atmos AI</h2>
-          <p>Weather-aware · live web answers</p>
+          <h2 id="assistantTitle">Atmos Weather Guide</h2>
+          <p><span class="assistant-local-dot" aria-hidden="true"></span>Local guidance · no AI key</p>
         </div>
-        <button id="assistantClose" class="assistant-close" type="button" aria-label="Close Atmos AI">×</button>
+        <button id="assistantReset" class="assistant-reset" type="button" aria-label="Clear conversation" title="Start a new chat">↻</button>
+        <button id="assistantClose" class="assistant-close" type="button" aria-label="Close Atmos Weather Guide">×</button>
       </header>
       <div id="assistantMessages" class="assistant-messages" role="log" aria-live="polite" aria-relevant="additions" tabindex="0">
         <article class="assistant-message assistant-message-bot">
-          <p>Hi! I’m Atmos AI. Ask about the weather here, what to wear, travel conditions, or what’s happening right now.</p>
+          <p>Hi! I’m Atmos Weather Guide. I use the weather data already on this page to help you plan—no AI account or key needed. Try an idea below.</p>
         </article>
       </div>
       <div id="assistantPrompts" class="assistant-prompts" aria-label="Suggested questions">
-        <button type="button">What should I wear today?</button>
-        <button type="button">Any weather alerts nearby?</button>
-        <button type="button">What’s in the news today?</button>
+        <button type="button">Should I take an umbrella?</button>
+        <button type="button">What should I wear?</button>
+        <button type="button">Good time for a walk?</button>
+        <button type="button">Explain today’s forecast</button>
       </div>
       <form id="assistantForm" class="assistant-form">
-        <label class="sr-only" for="assistantInput">Ask Atmos AI</label>
-        <textarea id="assistantInput" rows="1" maxlength="500" placeholder="Ask Atmos anything..." required></textarea>
-        <button id="assistantSend" type="submit" aria-label="Send message">
+        <label class="sr-only" for="assistantInput">Ask Atmos Weather Guide</label>
+        <textarea id="assistantInput" rows="1" maxlength="500" placeholder="Ask about rain, plans, or air quality..." required></textarea>
+        <button id="assistantSend" type="submit" aria-label="Send question">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.4 3.8 21 11.1c.8.4.8 1.4 0 1.8L4.4 20.2c-.9.4-1.8-.4-1.5-1.3l2.2-6.1 8.1-.8-8.1-.8-2.2-6.1c-.3-.9.6-1.7 1.5-1.3Z"/></svg>
         </button>
       </form>
-      <p class="assistant-disclaimer">AI can make mistakes. Check linked sources for live facts.</p>
+      <p class="assistant-disclaimer">Runs in your browser · Uses forecast data, not official emergency alerts</p>
     </aside>
-    <button id="assistantLauncher" class="assistant-launcher" type="button" aria-label="Open Atmos AI" aria-controls="assistantPanel" aria-expanded="false">
+    <button id="assistantLauncher" class="assistant-launcher" type="button" aria-label="Open Atmos Weather Guide" aria-controls="assistantPanel" aria-expanded="false">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a1 1 0 0 1 .93.63l2.1 5.1 5.46.46a1 1 0 0 1 .57 1.75l-4.16 3.56 1.27 5.32a1 1 0 0 1-1.5 1.08L12 17.56l-4.67 2.84a1 1 0 0 1-1.5-1.08l1.27-5.32-4.16-3.56a1 1 0 0 1 .57-1.75l5.46-.46 2.1-5.1A1 1 0 0 1 12 2.5Z"/></svg>
-      <span>Ask Atmos</span>
+      <span>Weather Guide</span>
     </button>
 
     <script src="script.js"></script>
