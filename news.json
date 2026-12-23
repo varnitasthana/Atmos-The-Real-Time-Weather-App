@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-22T22:52:15.831000+00:00",
+  "updated": "2026-12-23T05:29:17.896483+00:00",
   "items": [
     {
       "source": "Press Information Bureau",
-      "title": "IMD and Climate Trends hold media workshop on El Niño and India's weather risks - Press Information Bureau",
-      "summary": "IMD and Climate Trends hold media workshop on El Niño and India's weather risks Press Information Bureau",
-      "published": "Tue, 15 Dec 2026 14:26:00 GMT",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350014",
+      "title": "AI-enabled Systems introduced by IMD to provide Hyper-Local Weather forecasts: Dr Jitendra Singh - Press Information Bureau",
+      "summary": "AI-enabled Systems introduced by IMD to provide Hyper-Local Weather forecasts: Dr Jitendra Singh Press Information Bureau",
+      "published": "Fri, 18 Dec 2026 03:09:05 GMT",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260258&amp;reg=3&amp;lang=1",
       "image": "",
       "country": "IN",
       "category": "weather"
@@ -17,6 +17,16 @@
       "summary": "Climate of India | Weather, Seasons, Temperature, Rainfall, Climatic Regions, Map, & Factors Britannica",
       "published": "Tue, 01 Dec 2026 08:00:00 GMT",
       "url": "https://www.britannica.com/science/climate-of-India",
+      "image": "",
+      "country": "IN",
+      "category": "weather"
+    },
+    {
+      "source": "Press Information Bureau",
+      "title": "IMD and Climate Trends hold media workshop on El Niño and India's weather risks - Press Information Bureau",
+      "summary": "IMD and Climate Trends hold media workshop on El Niño and India's weather risks Press Information Bureau",
+      "published": "Tue, 15 Dec 2026 14:26:00 GMT",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350014",
       "image": "",
       "country": "IN",
       "category": "weather"
@@ -33,41 +43,41 @@
     },
     {
       "source": "NDTV",
-      "title": "CCTV Inside DTC Bus Shows How Driver Ran Over Dozens, Then Blamed Brakes - NDTV",
-      "summary": "CCTV Inside DTC Bus Shows How Driver Ran Over Dozens, Then Blamed Brakes NDTV",
-      "published": "Tue, 22 Dec 2026 11:48:38 GMT",
-      "url": "https://www.ndtv.com/india-news/cctv-shows-moment-dtc-bus-ran-over-dozens-in-delhi-passengers-fleeing-12499342",
+      "title": "'Sheikh Hasina Tried To Slip Past Border, Was Returned': Bangladesh PM Tarique Rehman's Aide - NDTV",
+      "summary": "'Sheikh Hasina Tried To Slip Past Border, Was Returned': Bangladesh PM Tarique Rehman's Aide NDTV",
+      "published": "Wed, 23 Dec 2026 02:17:42 GMT",
+      "url": "https://www.ndtv.com/world-news/sheikh-hasina-tried-to-cross-petrapole-border-was-turned-back-bangladesh-pms-aide-rashed-khan-12501795",
       "image": "",
       "country": "IN",
       "category": "country"
     },
     {
-      "source": "The Hindu",
-      "title": "IT Ministry summons Meta officials over content takedowns in India - The Hindu",
-      "summary": "IT Ministry summons Meta officials over content takedowns in India The Hindu",
-      "published": "Tue, 22 Dec 2026 11:56:29 GMT",
-      "url": "https://www.thehindu.com/news/national/government-summons-meta-over-takedowns-blockings-of-posts-on-instagram-facebook/article71844840.ece",
-      "image": "https://th-i.thgim.com/public/incoming/763gun/article71844853.ece/alternates/LANDSCAPE_1200/2026-12-16T215906Z_435025788_RC2B6OAMVN6L_RTRMADP_3_META-PLATFORMS-AI.JPG",
+      "source": "The Times of India",
+      "title": "55 out of 62 roads along India-China border completed with 100% connectivity: PAC report - The Times of India",
+      "summary": "55 out of 62 roads along India-China border completed with 100% connectivity: PAC report The Times of India",
+      "published": "Tue, 22 Dec 2026 23:15:00 GMT",
+      "url": "https://timesofindia.indiatimes.com/defence/news/55-out-of-62-roads-along-india-china-border-completed-with-100-connectivity-pac-report/articleshow/136965442.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136965468,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
       "country": "IN",
       "category": "country"
     },
     {
-      "source": "The Economic Times",
-      "title": "School assembly headlines for December 22: Read the latest updates across India, world, business and sport - The Economic Times",
-      "summary": "School assembly headlines for December 22: Read the latest updates across India, world, business and sport The Economic Times",
-      "published": "Mon, 21 Dec 2026 14:00:16 GMT",
-      "url": "https://m.economictimes.com/news/new-updates/school-assembly-headlines-for-december-22-read-the-latest-updates-across-india-world-business-and-sports/articleshow/136923927.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-203783,resizemode-75,msid-136923927/news/new-updates/school-assembly-headlines-for-december-22-read-the-latest-updates-across-india-world-business-and-sports.jpg",
+      "source": "Hindustan Times",
+      "title": "Delhi airport operations hit as dense fog engulfs Capital, airlines issue advisories | India News - Hindustan Times",
+      "summary": "Delhi airport operations hit as dense fog engulfs Capital, airlines issue advisories | India News Hindustan Times",
+      "published": "Wed, 23 Dec 2026 03:53:32 GMT",
+      "url": "https://www.hindustantimes.com/india-news/delhi-airport-operations-hit-as-dense-fog-engulfs-capital-airlines-issue-advisory-air-india-indigo-igi-airport-101797997721743.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/23/1600x900/Fog-16_1797998071927_9FI6_1797998081663_G8JV_1fb8e58a-53cb-4bb9-853d-c93a00203788_kqs8.jpg",
       "country": "IN",
       "category": "country"
     },
     {
       "source": "BBC",
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots - BBC",
-      "summary": "Hydropower project threatens one of India's richest biodiversity hotspots BBC",
-      "published": "Tue, 22 Dec 2026 12:25:25 GMT",
-      "url": "https://www.bbc.com/news/articles/cqkgr84npymno",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return - BBC",
+      "summary": "India-Bangladesh tensions simmer as Hasina signals bid to return BBC",
+      "published": "Wed, 23 Dec 2026 01:18:57 GMT",
+      "url": "https://www.bbc.com/news/articles/cx622r8r0mqqo",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
       "country": "IN",
       "category": "country"
     },
@@ -75,19 +85,9 @@
       "source": "Kotak Neo",
       "title": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today’s Trade - Kotak Neo",
       "summary": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today’s Trade Kotak Neo",
-      "published": "Thu, 01 Jan 1970 00:00:00 GMT",
+      "published": "Tue, 22 Dec 2026 22:26:51 GMT",
       "url": "https://www.kotakneo.com/news/market-news/why-stock-market-is-down-today/",
       "image": "https://www.kotakneo.com/uploads/Why_Is_The_Stock_Market_Down_ef0b3ed7c2.webp",
-      "country": "IN",
-      "category": "stocks"
-    },
-    {
-      "source": "The Economic Times",
-      "title": "Ahead of Market: 10 things that will decide stock market action on Wednesday - The Economic Times",
-      "summary": "Ahead of Market: 10 things that will decide stock market action on Wednesday The Economic Times",
-      "published": "Tue, 22 Dec 2026 16:03:05 GMT",
-      "url": "https://m.economictimes.com/markets/stocks/news/ahead-of-market-10-things-that-will-decide-stock-market-action-on-wednesday/articleshow/136957071.cms",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-116884,resizemode-75,msid-136957071/markets/stocks/news/ahead-of-market-10-things-that-will-decide-stock-market-action-on-wednesday.jpg",
       "country": "IN",
       "category": "stocks"
     },
@@ -108,6 +108,16 @@
       "published": "Fri, 11 Dec 2026 08:00:00 GMT",
       "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
       "image": "https://image.cnbcfm.com/api/v1/image/108365976-1790044367129-gettyimages-2293925074-INDIA_NSE.jpeg?v=1790044395&w=1920&h=1080",
+      "country": "IN",
+      "category": "stocks"
+    },
+    {
+      "source": "Livemint",
+      "title": "Top stocks to watch today: Jio Financial, Vedanta Aluminium, BSE shares in focus on Wednesday, Dec 23 | Full list here - Livemint",
+      "summary": "Top stocks to watch today: Jio Financial, Vedanta Aluminium, BSE shares in focus on Wednesday, Dec 23 | Full list here Livemint",
+      "published": "Wed, 23 Dec 2026 01:55:39 GMT",
+      "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-jio-financial-vedanta-aluminium-bse-shares-in-focus-on-wednesday-dec-23-full-list-here-11797989733769.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/23/1600x900/STW_1797990881948_U4uM_1797990882041_YYXx_fa97691a-e0e6-4094-a0d5-fe3c4b287983_rUkN.png",
       "country": "IN",
       "category": "stocks"
     },
@@ -172,16 +182,6 @@
       "category": "weather"
     },
     {
-      "source": "National Weather Service (.gov)",
-      "title": "Winter Outlook 2026-2027 for Southeastern North Carolina and Northeastern South Carolina - National Weather Service (.gov)",
-      "summary": "Winter Outlook 2026-2027 for Southeastern North Carolina and Northeastern South Carolina National Weather Service (.gov)",
-      "published": "Sun, 29 Nov 2026 08:00:00 GMT",
-      "url": "https://www.weather.gov/ilm/WinterOutlook2026-2027",
-      "image": "",
-      "country": "US",
-      "category": "weather"
-    },
-    {
       "source": "Nebraska State Climate Office",
       "title": "Christmas storm to be concerned about? - Nebraska State Climate Office",
       "summary": "Christmas storm to be concerned about? Nebraska State Climate Office",
@@ -193,10 +193,20 @@
     },
     {
       "source": "AFP.com",
-      "title": "New Israel PM in US to befriend Trump, talk Iran - AFP.com",
-      "summary": "New Israel PM in US to befriend Trump, talk Iran AFP.com",
-      "published": "Tue, 22 Dec 2026 20:05:43 GMT",
-      "url": "https://www.afp.com/en/new-israel-pm-us-befriend-trump-talk-iran",
+      "title": "New Israel PM meets Trump as Iran looms - AFP.com",
+      "summary": "New Israel PM meets Trump as Iran looms AFP.com",
+      "published": "Wed, 23 Dec 2026 00:22:30 GMT",
+      "url": "https://www.afp.com/en/new-israel-pm-meets-trump-iran-looms",
+      "image": "",
+      "country": "US",
+      "category": "country"
+    },
+    {
+      "source": "Reuters",
+      "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
+      "summary": "Trump backs Israel against Hamas, expects Israeli pullback from Syria Reuters",
+      "published": "Wed, 23 Dec 2026 02:24:33 GMT",
+      "url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/",
       "image": "",
       "country": "US",
       "category": "country"
@@ -205,59 +215,39 @@
       "source": "The New York Times",
       "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times",
       "summary": "U.S. Ramps Up Planning for Possible Strikes on Cuba The New York Times",
-      "published": "Tue, 22 Dec 2026 21:33:56 GMT",
+      "published": "Tue, 22 Dec 2026 17:45:24 GMT",
       "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
       "image": "",
       "country": "US",
       "category": "country"
     },
     {
-      "source": "BBC",
-      "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster' - BBC",
-      "summary": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster' BBC",
-      "published": "Tue, 22 Dec 2026 14:06:08 GMT",
-      "url": "https://www.bbc.com/news/articles/ckddd7d41nljo",
-      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/a884/live/6ee46040-fd8e-11f1-a7a5-0965963a8806.jpg",
-      "country": "US",
-      "category": "country"
-    },
-    {
-      "source": "The Guardian",
-      "title": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war - The Guardian",
-      "summary": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war The Guardian",
-      "published": "Tue, 22 Dec 2026 14:51:00 GMT",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
-      "image": "https://i.guim.co.uk/img/media/4d8d0c361fd5e8ba518d7a7099062b665768e34c/467_0_6882_5504/master/6882.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5440077f46687b379a310cf9f0040493",
+      "source": "PBS",
+      "title": "What a new bill to restrict AI chip exports means for the U.S. and China - PBS",
+      "summary": "What a new bill to restrict AI chip exports means for the U.S. and China PBS",
+      "published": "Tue, 22 Dec 2026 23:45:05 GMT",
+      "url": "https://www.pbs.org/newshour/show/what-a-new-bill-to-restrict-ai-chip-exports-means-for-the-u-s-and-china",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/restrictingchips-1024x683.jpg",
       "country": "US",
       "category": "country"
     },
     {
       "source": "CNBC",
-      "title": "Jonathan Boyar shares his top 'forgotten' value stocks heading into 2027 - CNBC",
-      "summary": "Jonathan Boyar shares his top 'forgotten' value stocks heading into 2027 CNBC",
-      "published": "Tue, 22 Dec 2026 22:16:48 GMT",
-      "url": "https://www.cnbc.com/video/2026/12/22/jonathan-boyar-shares-his-top-forgotten-value-stocks-heading-into-2027.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108576514-17979768161797976813-50409598639-1080pnbcnews.jpg?v=1797976815&w=1920&h=1080",
+      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids - CNBC",
+      "summary": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids CNBC",
+      "published": "Tue, 22 Dec 2026 23:56:51 GMT",
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/107109968-NUP_198430_00193r.jpg?v=1696632386&w=1920&h=1080",
       "country": "US",
       "category": "stocks"
     },
     {
-      "source": "WSJ",
-      "title": "U.S. Stocks Fall as AI, War Worries Return - WSJ",
-      "summary": "U.S. Stocks Fall as AI, War Worries Return WSJ",
-      "published": "Tue, 22 Dec 2026 21:25:00 GMT",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384",
+      "source": "Reuters",
+      "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+      "summary": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade Reuters",
+      "published": "Wed, 23 Dec 2026 00:22:05 GMT",
+      "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
       "image": "",
-      "country": "US",
-      "category": "stocks"
-    },
-    {
-      "source": "The Motley Fool",
-      "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules - The Motley Fool",
-      "summary": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules The Motley Fool",
-      "published": "Tue, 22 Dec 2026 22:20:02 GMT",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F743170078e024778e35fe4eed349e8ac05aac77a-1280x854.jpg&w=1200&op=resize",
       "country": "US",
       "category": "stocks"
     },
@@ -272,72 +262,72 @@
       "category": "stocks"
     },
     {
-      "source": "BullionVault",
-      "title": "Gold Price Hits 4-Week Low, Rebounds on US Tech Sell-Off - BullionVault",
-      "summary": "Gold Price Hits 4-Week Low, Rebounds on US Tech Sell-Off BullionVault",
-      "published": "Tue, 22 Dec 2026 15:40:46 GMT",
-      "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-price-ai-tech-122220261",
-      "image": "https://www.bullionvault.com/gold-news/sites/default/files/inline-images/2026-12-22-gold-price-5-yrs.png",
-      "country": "US",
-      "category": "gold"
-    },
-    {
-      "source": "Livemint",
-      "title": "Gold, silver price outlook: US inflation data and Fed signals to drive bullion prices next week; key factors to watch - Livemint",
-      "summary": "Gold, silver price outlook: US inflation data and Fed signals to drive bullion prices next week; key factors to watch Livemint",
-      "published": "Mon, 21 Dec 2026 11:36:50 GMT",
-      "url": "https://www.livemint.com/money/personal-finance/gold-silver-price-outlook-us-inflation-data-and-fed-signals-to-drive-bullion-prices-next-week-key-factors-to-watch-11797852134641.html",
+      "source": "Reuters",
+      "title": "Gold muted as markets await US inflation data - Reuters",
+      "summary": "Gold muted as markets await US inflation data Reuters",
+      "published": "Wed, 23 Dec 2026 04:12:24 GMT",
+      "url": "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/",
       "image": "",
       "country": "US",
       "category": "gold"
     },
     {
-      "source": "Mena FN",
-      "title": "Gold Prices Retreat as Strong Dollar Pressures Bullion Demand - Mena FN",
-      "summary": "Gold Prices Retreat as Strong Dollar Pressures Bullion Demand Mena FN",
-      "published": "Tue, 22 Dec 2026 07:56:48 GMT",
-      "url": "https://menafn.com/1112150137/Gold-Prices-Retreat-as-Strong-Dollar-Pressures-Bullion-Demand",
-      "image": "https://menafn.com/updates/pr/Menafn_News_Images\\local_forexcommodities_2.jpg",
+      "source": "CNBC",
+      "title": "The price of gold today, Dec. 22, 2026 — and the best places to buy - CNBC",
+      "summary": "The price of gold today, Dec. 22, 2026 — and the best places to buy CNBC",
+      "published": "Tue, 22 Dec 2026 14:55:52 GMT",
+      "url": "https://www.cnbc.com/select/the-price-of-gold-today-dec-22-2026/",
+      "image": "https://image.cnbcfm.com/api/v1/image/108275813-1773112343136-gettyimages-135929357-25fe3659-2928-40c9-9894-209f0202a474.jpeg?v=1774341769&w=1920&h=1080",
       "country": "US",
       "category": "gold"
     },
     {
-      "source": "CoinCodex",
-      "title": "Gold Price Slides Toward $3,600 as Bullion Heads for Worst Year Since 2013 - CoinCodex",
-      "summary": "Gold Price Slides Toward $3,600 as Bullion Heads for Worst Year Since 2013 CoinCodex",
-      "published": "Mon, 21 Dec 2026 15:50:00 GMT",
-      "url": "https://coincodex.com/article/97306/gold-price-slides-toward-3600-as-bullion-heads-for-worst-year-since-2013/",
-      "image": "https://imagecodex.com/v1/media/c1da3a54-f42e-4cbe-d579-24c7388c6c00/w=1600,h=900,fit=cover,f=jpg",
+      "source": "Investing.com",
+      "title": "Gold set for three-session losing streak a day ahead of key U.S. inflation data - Investing.com",
+      "summary": "Gold set for three-session losing streak a day ahead of key U.S. inflation data Investing.com",
+      "published": "Tue, 22 Dec 2026 01:04:14 GMT",
+      "url": "https://www.investing.com/news/commodities-news/gold-prices-hold-losses-as-rising-oil-prices-fuel-inflation-fed-rate-hike-concern-5099265",
+      "image": "",
+      "country": "US",
+      "category": "gold"
+    },
+    {
+      "source": "Kitco",
+      "title": "Gold extends losses as dollar firms ahead of US inflation data - Kitco",
+      "summary": "Gold extends losses as dollar firms ahead of US inflation data Kitco",
+      "published": "Tue, 22 Dec 2026 13:40:20 GMT",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-22/gold-extends-losses-dollar-firms-ahead-us-inflation-data",
+      "image": "https://images.kitco.com/img/extract_0_0_1279_720,width_1200,enlarge,format_jpeg/icms/a38de551-3f2a-4d0d-b3a0-9fa10f80323c.webp",
       "country": "US",
       "category": "gold"
     },
     {
       "source": "BBC",
-      "title": "UK weather: Rain and wind forecast ahead of mild Christmas Day - BBC",
-      "summary": "UK weather: Rain and wind forecast ahead of mild Christmas Day BBC",
-      "published": "Tue, 22 Dec 2026 00:56:38 GMT",
-      "url": "https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro",
-      "image": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/a792/live/5423b1c0-fd5c-11f1-bba1-1dc7aaef0ea9.png",
+      "title": "UK weather: Met Office ice warning as snow forecast for Christmas week - BBC",
+      "summary": "UK weather: Met Office ice warning as snow forecast for Christmas week BBC",
+      "published": "Sun, 20 Dec 2026 13:34:53 GMT",
+      "url": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno",
+      "image": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/da13/live/bab6b680-fc6c-11f1-833b-81c7d06cc3f7.jpg",
+      "country": "GB",
+      "category": "weather"
+    },
+    {
+      "source": "London Evening Standard",
+      "title": "Snow and ice warning for New Year as Met Office says ‘wintry hazards’ more likely - London Evening Standard",
+      "summary": "Snow and ice warning for New Year as Met Office says ‘wintry hazards’ more likely London Evening Standard",
+      "published": "Tue, 22 Dec 2026 17:15:38 GMT",
+      "url": "https://www.standard.co.uk/news/uk/snow-ice-new-year-met-office-weather-el-nino-polar-vortex-b1309909.html",
+      "image": "https://static.standard.co.uk/2026/01/07/18/a64a75da12fcd5abe91e580ade6da6e7Y29udGVudHNlYXJjaGFwaSwxNzY3ODk1MDM2-2.82963199.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
       "country": "GB",
       "category": "weather"
     },
     {
       "source": "Daily Express",
-      "title": "UK snow forecast as weather maps show England blanketed in 3 day blizzard - Daily Express",
-      "summary": "UK snow forecast as weather maps show England blanketed in 3 day blizzard Daily Express",
-      "published": "Mon, 21 Dec 2026 19:48:00 GMT",
-      "url": "https://www.express.co.uk/news/weather/2276080/uk-snow-forecast-weather-maps-blizzard",
-      "image": "https://cdn.images.express.co.uk/img/dynamic/153/1200x630/7283183.jpg",
-      "country": "GB",
-      "category": "weather"
-    },
-    {
-      "source": "The Mirror",
-      "title": "UK weather forecast as 6 major cities face snow during New Year's celebrations - The Mirror",
-      "summary": "UK weather forecast as 6 major cities face snow during New Year's celebrations The Mirror",
-      "published": "Tue, 22 Dec 2026 14:45:51 GMT",
-      "url": "https://www.mirror.co.uk/news/uk-news/uk-winter-weather-charts-snow-38003637",
-      "image": "https://i2-prod.mirror.co.uk/article38003597.ece/ALTERNATES/s1200d/2_Screenshot-2026-12-22-at-133206.jpg",
+      "title": "UK weather maps turn white as six UK cities face snow on New Year's Eve - Daily Express",
+      "summary": "UK weather maps turn white as six UK cities face snow on New Year's Eve Daily Express",
+      "published": "Tue, 22 Dec 2026 21:29:00 GMT",
+      "url": "https://www.express.co.uk/news/weather/2276415/uk-weather-maps-turn-white",
+      "image": "https://cdn.images.express.co.uk/img/dynamic/153/1200x630/7285034.jpg",
       "country": "GB",
       "category": "weather"
     },
@@ -352,12 +342,12 @@
       "category": "country"
     },
     {
-      "source": "Legal 500",
-      "title": "Non-competes: Latest Government Consultation Widens The Net - Legal 500",
-      "summary": "Non-competes: Latest Government Consultation Widens The Net Legal 500",
-      "published": "Tue, 22 Dec 2026 15:53:00 GMT",
-      "url": "https://www.legal500.com/intelligence/united-kingdom/employment-and-hr/non-competes-latest-government-consultation-widens-the-net",
-      "image": "https://www.legal500.com/assets/dynamic/98d64a06945ada5fdae0a9246fe6178de7225e1bd59cc50f8154c8928345b6db/2076.jpg",
+      "source": "BNP Paribas Economic Research",
+      "title": "United Kingdom | Strong growth, but a slowdown is expected in 2027 - BNP Paribas Economic Research",
+      "summary": "United Kingdom | Strong growth, but a slowdown is expected in 2027 BNP Paribas Economic Research",
+      "published": "Tue, 22 Dec 2026 11:30:29 GMT",
+      "url": "https://economic-research.bnpparibas.com/en/articles/united-kingdom-strong-growth-but-a-slowdown-is-expected-in-2027",
+      "image": "https://economic-research.bnpparibas.com/Images/2616",
       "country": "GB",
       "category": "country"
     },
@@ -372,12 +362,12 @@
       "category": "country"
     },
     {
-      "source": "BNP Paribas Economic Research",
-      "title": "United Kingdom | Strong growth, but a slowdown is expected in 2027 - BNP Paribas Economic Research",
-      "summary": "United Kingdom | Strong growth, but a slowdown is expected in 2027 BNP Paribas Economic Research",
-      "published": "Tue, 22 Dec 2026 11:30:29 GMT",
-      "url": "https://economic-research.bnpparibas.com/en/articles/united-kingdom-strong-growth-but-a-slowdown-is-expected-in-2027",
-      "image": "https://economic-research.bnpparibas.com/Images/2616",
+      "source": "Legal 500",
+      "title": "Non-competes: Latest Government Consultation Widens The Net - Legal 500",
+      "summary": "Non-competes: Latest Government Consultation Widens The Net Legal 500",
+      "published": "Tue, 22 Dec 2026 15:53:00 GMT",
+      "url": "https://www.legal500.com/intelligence/united-kingdom/employment-and-hr/non-competes-latest-government-consultation-widens-the-net",
+      "image": "https://www.legal500.com/assets/dynamic/98d64a06945ada5fdae0a9246fe6178de7225e1bd59cc50f8154c8928345b6db/2076.jpg",
       "country": "GB",
       "category": "country"
     },
@@ -392,6 +382,16 @@
       "category": "stocks"
     },
     {
+      "source": "The Times",
+      "title": "Could a Santa rally herald a strong 2027 for the stock market? - The Times",
+      "summary": "Could a Santa rally herald a strong 2027 for the stock market? The Times",
+      "published": "Mon, 21 Dec 2026 19:30:00 GMT",
+      "url": "https://www.thetimes.com/business/companies-markets/article/could-a-santa-rally-presage-a-strong-2027-for-the-stock-market-gq50npgp3",
+      "image": "https://www.thetimes.com/imageserver/image/7ce7777f-bdf5-40cc-97e3-d1a0c7da2584.jpg?strip=all&format=webp&crop=6000px%2C3375px%2C0px%2C312px&resize=1200",
+      "country": "GB",
+      "category": "stocks"
+    },
+    {
       "source": "ING THINK Economic and financial analysis | ING THINK",
       "title": "Why it matters where central banks keep their gold - ING THINK Economic and financial analysis | ING THINK",
       "summary": "Why it matters where central banks keep their gold ING THINK Economic and financial analysis | ING THINK",
@@ -402,22 +402,22 @@
       "category": "gold"
     },
     {
-      "source": "BullionVault",
-      "title": "Gold Snaps Longest Losing Streak in 3 Decades - BullionVault",
-      "summary": "Gold Snaps Longest Losing Streak in 3 Decades BullionVault",
-      "published": "Fri, 16 Oct 2026 07:00:00 GMT",
-      "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-price-falls-longest-30-years-101620261",
-      "image": "https://www.bullionvault.com/gold-news/sites/default/files/inline-images/2026-10-16-gold-3m.png",
-      "country": "GB",
-      "category": "gold"
-    },
-    {
       "source": "www.bullionvault.co.uk",
       "title": "Gold Price Rallies as 8-Week Trading Low Blamed on China, Rates, Trump - www.bullionvault.co.uk",
       "summary": "Gold Price Rallies as 8-Week Trading Low Blamed on China, Rates, Trump www.bullionvault.co.uk",
       "published": "Tue, 29 Sep 2026 07:00:00 GMT",
       "url": "https://www.bullionvault.co.uk/gold-news/gold-price-news/gold-silver-china-trading-09292061",
       "image": "https://www.bullionvault.co.uk/gold-news/sites/default/files/inline-images/2026-09-29-sge-premium.png",
+      "country": "GB",
+      "category": "gold"
+    },
+    {
+      "source": "BullionVault",
+      "title": "Gold Snaps Longest Losing Streak in 3 Decades - BullionVault",
+      "summary": "Gold Snaps Longest Losing Streak in 3 Decades BullionVault",
+      "published": "Fri, 16 Oct 2026 07:00:00 GMT",
+      "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-price-falls-longest-30-years-101620261",
+      "image": "https://www.bullionvault.com/gold-news/sites/default/files/inline-images/2026-10-16-gold-3m.png",
       "country": "GB",
       "category": "gold"
     },
@@ -442,24 +442,14 @@
       "category": "weather"
     },
     {
-      "source": "insauga.com",
-      "title": "Weather alert issued for freezing rain in parts of Ontario - insauga.com",
-      "summary": "Weather alert issued for freezing rain in parts of Ontario insauga.com",
-      "published": "Tue, 22 Dec 2026 12:32:45 GMT",
-      "url": "https://www.insauga.com/weather-alert-issued-for-freezing-rain-in-parts-of-ontario/",
-      "image": "",
+      "source": "CityNews Toronto",
+      "title": "GTA under a special weather statement ahead of rain, strong wind gusts Wednesday-Thursday - CityNews Toronto",
+      "summary": "GTA under a special weather statement ahead of rain, strong wind gusts Wednesday-Thursday CityNews Toronto",
+      "published": "Tue, 22 Dec 2026 19:14:00 GMT",
+      "url": "https://toronto.citynews.ca/2026/12/22/toronto-gta-special-weather-statement-rain-wind/",
+      "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/22/windy-stock-december-2026.jpg",
       "country": "CA",
       "category": "weather"
-    },
-    {
-      "source": "CBC",
-      "title": "'Je me souviens' to 'Maîtres chez nous': Quebec premier wants licence plate change - CBC",
-      "summary": "'Je me souviens' to 'Maîtres chez nous': Quebec premier wants licence plate change CBC",
-      "published": "Tue, 22 Dec 2026 12:24:38 GMT",
-      "url": "https://www.cbc.ca/news/canada/montreal/je-me-souviens-license-plate-change-9.7471327",
-      "image": "",
-      "country": "CA",
-      "category": "country"
     },
     {
       "source": "CTV News",
@@ -467,6 +457,16 @@
       "summary": "Special weather statements issued nationally: Environment Canada CTV News",
       "published": "Tue, 22 Dec 2026 18:09:17 GMT",
       "url": "https://www.ctvnews.ca/climate-and-environment/article/special-weather-statements-issued-nationally-environment-canada/",
+      "image": "",
+      "country": "CA",
+      "category": "country"
+    },
+    {
+      "source": "CBC",
+      "title": "OpenAI is launching a new office in Toronto. Experts are divided over what that means for digital sovereignty - CBC",
+      "summary": "OpenAI is launching a new office in Toronto. Experts are divided over what that means for digital sovereignty CBC",
+      "published": "Wed, 23 Dec 2026 03:56:15 GMT",
+      "url": "https://www.cbc.ca/news/canada/toronto/openai-toronto-office-new-9.7471845",
       "image": "",
       "country": "CA",
       "category": "country"
@@ -492,16 +492,6 @@
       "category": "country"
     },
     {
-      "source": "Yahoo! Finance Canada",
-      "title": "Top Canadian Stocks to Buy Immediately With Just $1,000 - Yahoo! Finance Canada",
-      "summary": "Top Canadian Stocks to Buy Immediately With Just $1,000 Yahoo! Finance Canada",
-      "published": "Tue, 22 Dec 2026 21:20:00 GMT",
-      "url": "https://ca.finance.yahoo.com/news/top-canadian-stocks-buy-immediately-212000846.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/0123baa6650062c64abcf07acb780ed25f656d9250ef4d55b992289d076870de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_motley_fool_261%2Fc6568c5a974db95b9ac529e9dc9b6172.jpg",
-      "country": "CA",
-      "category": "stocks"
-    },
-    {
       "source": "The Motley Fool Canada",
       "title": "TSX Today: Why Canadian Stocks Are Falling Despite a 3% Surge in Oil Prices - The Motley Fool Canada",
       "summary": "TSX Today: Why Canadian Stocks Are Falling Despite a 3% Surge in Oil Prices The Motley Fool Canada",
@@ -512,22 +502,22 @@
       "category": "stocks"
     },
     {
-      "source": "Nasdaq",
-      "title": "Stantec Inc. Files Base Shelf Prospectus in Canada - Nasdaq",
-      "summary": "Stantec Inc. Files Base Shelf Prospectus in Canada Nasdaq",
-      "published": "Tue, 22 Dec 2026 16:28:00 GMT",
-      "url": "https://www.nasdaq.com/articles/stantec-inc-files-base-shelf-prospectus-canada",
-      "image": "",
+      "source": "Yahoo Finance",
+      "title": "Canadian Stock Market Today: TSX Futures Dip As Bond Yields Weigh On Sentiment - Yahoo Finance",
+      "summary": "Canadian Stock Market Today: TSX Futures Dip As Bond Yields Weigh On Sentiment Yahoo Finance",
+      "published": "Tue, 22 Dec 2026 13:10:32 GMT",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-stock-market-today-tsx-131032648.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/5ff9296b85a1c1f09f3352f623ab9fa9390130bbd0084a23742bf9a9295707e0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F635c45e47b5fcaf3e73667b1bbb826a4.jpg",
       "country": "CA",
       "category": "stocks"
     },
     {
-      "source": "Morningstar",
-      "title": "4 Top-Performing Canadian Stock Funds - Morningstar",
-      "summary": "4 Top-Performing Canadian Stock Funds Morningstar",
-      "published": "Mon, 21 Dec 2026 11:00:00 GMT",
-      "url": "https://global.morningstar.com/en-ca/funds/4-top-performing-canadian-stock-funds",
-      "image": "",
+      "source": "MoneySense",
+      "title": "S&P/TSX composite up Monday morning, U.S. stock markets also rise - MoneySense",
+      "summary": "S&P/TSX composite up Monday morning, U.S. stock markets also rise MoneySense",
+      "published": "Mon, 21 Dec 2026 18:00:38 GMT",
+      "url": "https://www.moneysense.ca/news/canada-stock-index-tsx-us-market-dec-21-2026/",
+      "image": "https://www.moneysense.ca/wp-content/uploads/2026/12/stock-index-21.jpg",
       "country": "CA",
       "category": "stocks"
     },
@@ -535,19 +525,9 @@
       "source": "Kitco",
       "title": "Gold Price Canada Today | Live Gold Price in CAD - Kitco",
       "summary": "Gold Price Canada Today | Live Gold Price in CAD Kitco",
-      "published": "Tue, 22 Dec 2026 16:53:39 GMT",
+      "published": "Wed, 05 Aug 2026 20:29:52 GMT",
       "url": "https://www.kitco.com/price/gold-price-cad",
       "image": "https://www.kitco.com/fallbacks/kitco-social-card-1200x630.jpg",
-      "country": "CA",
-      "category": "gold"
-    },
-    {
-      "source": "Invezz",
-      "title": "Gold price today: bullion falls below $3,700 on global rate hike fears - Invezz",
-      "summary": "Gold price today: bullion falls below $3,700 on global rate hike fears Invezz",
-      "published": "Fri, 18 Dec 2026 10:40:32 GMT",
-      "url": "https://invezz.com/ca/news/2026/12/18/gold-price-today-bullion-falls-below-dollar3700-on-global-rate-hike-fears/",
-      "image": "https://invezz-wp-media.lon1.digitaloceanspaces.com/2026/12/Workers-arranging-gold-bars.png",
       "country": "CA",
       "category": "gold"
     },
@@ -568,6 +548,16 @@
       "published": "Wed, 19 Aug 2026 07:00:00 GMT",
       "url": "https://canadiancoinnews.com/gold-silver-showing-signs-of-a-rebound/",
       "image": "",
+      "country": "CA",
+      "category": "gold"
+    },
+    {
+      "source": "Invezz",
+      "title": "Gold price today: bullion falls below $3,700 on global rate hike fears - Invezz",
+      "summary": "Gold price today: bullion falls below $3,700 on global rate hike fears Invezz",
+      "published": "Fri, 18 Dec 2026 10:40:32 GMT",
+      "url": "https://invezz.com/ca/news/2026/12/18/gold-price-today-bullion-falls-below-dollar3700-on-global-rate-hike-fears/",
+      "image": "https://invezz-wp-media.lon1.digitaloceanspaces.com/2026/12/Workers-arranging-gold-bars.png",
       "country": "CA",
       "category": "gold"
     },
@@ -613,19 +603,19 @@
     },
     {
       "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "title": "Let's stop the hyperbole about falling property prices - ABC News & Headlines – Australian Broadcasting Corporation",
-      "summary": "Let's stop the hyperbole about falling property prices ABC News & Headlines – Australian Broadcasting Corporation",
-      "published": "Tue, 22 Dec 2026 18:00:00 GMT",
-      "url": "https://www.abc.net.au/news/2026-12-23/falling-property-prices-hyperbole-housing-correction/107523518",
-      "image": "https://live-production.wcms.abc-cdn.net.au/61f4b46f8be42d294aa21709f0d82e21?impolicy=wcms_watermark_news&cropH=532&cropW=946&xPos=167&yPos=0&width=862&height=485&imformat=generic",
+      "title": "Breaking: Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96 - ABC News & Headlines – Australian Broadcasting Corporation",
+      "summary": "Breaking: Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96 ABC News & Headlines – Australian Broadcasting Corporation",
+      "published": "Wed, 23 Dec 2026 02:01:18 GMT",
+      "url": "https://www.abc.net.au/news/2026-12-23/dirty-harry-good-bad-the-ugly-star-clint-eastwood-dies/106877980",
+      "image": "https://live-production.wcms.abc-cdn.net.au/a03378789a07e13dbef25b29d5eb9281?impolicy=wcms_watermark_news&cropH=1742&cropW=3096&xPos=0&yPos=0&width=862&height=485&imformat=generic",
       "country": "AU",
       "category": "country"
     },
     {
       "source": "News.com.au",
-      "title": "Hackers’ next move, iPhone users told to act - News.com.au",
-      "summary": "Hackers’ next move, iPhone users told to act News.com.au",
-      "published": "Tue, 22 Dec 2026 21:09:32 GMT",
+      "title": "Government shuts down its own websites - News.com.au",
+      "summary": "Government shuts down its own websites News.com.au",
+      "published": "Wed, 23 Dec 2026 02:56:34 GMT",
       "url": "https://www.news.com.au/finance/business/finance-cybersecurity-live/live-coverage/ee03db547f7c65167d3d5e0356a6b278",
       "image": "",
       "country": "AU",
@@ -633,61 +623,61 @@
     },
     {
       "source": "The Guardian",
-      "title": "Nearly one in 10 recently bought properties selling at a loss as Australia’s house price downturn hits - The Guardian",
-      "summary": "Nearly one in 10 recently bought properties selling at a loss as Australia’s house price downturn hits The Guardian",
-      "published": "Tue, 22 Dec 2026 20:03:00 GMT",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners",
-      "image": "https://i.guim.co.uk/img/media/01a6ba8c63e4609b64e66b868d87a33d2ec037c1/681_0_6772_5418/master/6772.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0970ab1f9c443d3022944d307dd9fec0",
+      "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis - The Guardian",
+      "summary": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis The Guardian",
+      "published": "Wed, 23 Dec 2026 02:12:00 GMT",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+      "image": "https://i.guim.co.uk/img/media/badd43f51554d6b02ded5aaba2db2817b75dd1d2/766_0_7660_6129/master/7660.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2f2433b41ffa50200125e76c68d0c19e",
       "country": "AU",
       "category": "country"
     },
     {
-      "source": "Nine.com.au",
-      "title": "Cyberattack live updates: ‘Horse has bolted’ expert warns, as fears attacks could ramp up in new year - Nine.com.au",
-      "summary": "Cyberattack live updates: ‘Horse has bolted’ expert warns, as fears attacks could ramp up in new year Nine.com.au",
-      "published": "Tue, 22 Dec 2026 22:18:57 GMT",
-      "url": "https://www.nine.com.au/australia-news/cyberattack-live-updates-expert-says-hacks-will-get-worse-in-the-new-year-woolworths-tries-to-entice-shoppers-20261223-p61oda.html",
-      "image": "https://static.ffx.io/images/$zoom_0.4693%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_22%2C$y_0/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/d359f4fdfeffa59f8852cc4437c95d20bd3c6567f091ab60ce7c43255a190f70",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "title": "Cyber attacks have put Chinese-developed ARTEX in the spotlight - ABC News & Headlines – Australian Broadcasting Corporation",
+      "summary": "Cyber attacks have put Chinese-developed ARTEX in the spotlight ABC News & Headlines – Australian Broadcasting Corporation",
+      "published": "Wed, 23 Dec 2026 02:16:31 GMT",
+      "url": "https://www.abc.net.au/news/2026-12-23/cyber-attacks-chinese-developed-online-tool-artex/107528438",
+      "image": "https://live-production.wcms.abc-cdn.net.au/2537d4ab63eff70167b39a4ec9095f64?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
       "country": "AU",
       "category": "country"
     },
     {
-      "source": "Market Index",
-      "title": "Evening Wrap: ASX 200 scrapes win as energy and consumer stocks rally – tech and miners fall - Market Index",
-      "summary": "Evening Wrap: ASX 200 scrapes win as energy and consumer stocks rally – tech and miners fall Market Index",
-      "published": "Tue, 22 Dec 2026 07:28:35 GMT",
-      "url": "https://www.marketindex.com.au/news/evening-wrap-asx-200-scrapes-win-as-energy-and-consumer-stocks-rally-tech",
-      "image": "https://assets.marketindex.com.au/webclip/mi/images/content/52/7f05719c45bfb7f159575d7dff16b80a/Tuesday%20Evening%20Wrap.jpg",
+      "source": "CommBank",
+      "title": "Aussie shares edge higher as RBA minutes cool rate cut hopes - CommBank",
+      "summary": "Aussie shares edge higher as RBA minutes cool rate cut hopes CommBank",
+      "published": "Tue, 22 Dec 2026 06:20:29 GMT",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-edge-higher-rba-minutes.html",
+      "image": "https://assets.commbank.com.au/is/image/commbank/aap-newsroom-asx:Large",
       "country": "AU",
       "category": "stocks"
     },
     {
-      "source": "CommBank",
-      "title": "Aussie shares rebound but end lower for the week - CommBank",
-      "summary": "Aussie shares rebound but end lower for the week CommBank",
-      "published": "Fri, 18 Dec 2026 05:57:23 GMT",
-      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rebound-end-lower-for-week.html",
-      "image": "https://assets.commbank.com.au/is/image/commbank/newsroom-young-people-asx-board:Large",
+      "source": "Mining.com.au",
+      "title": "ASX copper stocks rally in countdown to Christmas - Mining.com.au",
+      "summary": "ASX copper stocks rally in countdown to Christmas Mining.com.au",
+      "published": "Wed, 23 Dec 2026 01:25:37 GMT",
+      "url": "https://mining.com.au/asx-counts-down-to-christmas-upward-trajectory/",
+      "image": "https://mining.com.au/wp-content/uploads/2026/12/Stock-exchange-trading-image-from-Pexels-1024x576.png",
       "country": "AU",
       "category": "stocks"
     },
     {
       "source": "Kalkine",
-      "title": "Vanguard Australian Shares Index ETF (ASX:VAS): December Fund-Flow Disclosure Keeps Broad Australian Exposure in Focus - Kalkine",
-      "summary": "Vanguard Australian Shares Index ETF (ASX:VAS): December Fund-Flow Disclosure Keeps Broad Australian Exposure in Focus Kalkine",
-      "published": "Tue, 22 Dec 2026 14:01:01 GMT",
-      "url": "https://kalkine.com.au/education/funds-management/vanguard-australian-shares-index-etf-asxvas-december-fund-flow-disclosure-keeps-broad-australian-exposure-in-focus",
+      "title": "Australian United Investment Company Cancels 435,728 Shares Under On-Market Buy-Back for A$5.35 Million - Kalkine",
+      "summary": "Australian United Investment Company Cancels 435,728 Shares Under On-Market Buy-Back for A$5.35 Million Kalkine",
+      "published": "Wed, 23 Dec 2026 05:01:17 GMT",
+      "url": "https://kalkine.com.au/news/announcements/australian-united-investment-company-cancels-435728-shares-under-on-market-buy-back-for-a535-million",
       "image": "",
       "country": "AU",
       "category": "stocks"
     },
     {
-      "source": "Mitrade",
-      "title": "Where to Buy Gold in Australia in 2026: Is Now a Good Time? - Mitrade",
-      "summary": "Where to Buy Gold in Australia in 2026: Is Now a Good Time? Mitrade",
-      "published": "Thu, 17 Dec 2026 08:00:00 GMT",
-      "url": "https://www.mitrade.com/au/insights/commodity/gold/where-to-buy-gold",
-      "image": "https://tw.mitrade.com/cms_uploads/img/20250224/1f53282409af91df2ba3a1e5e668503e.jpg",
+      "source": "Mining.com.au",
+      "title": "ASX gold stocks: Australian producers, developers, and explorers - Mining.com.au",
+      "summary": "ASX gold stocks: Australian producers, developers, and explorers Mining.com.au",
+      "published": "Tue, 22 Dec 2026 20:30:39 GMT",
+      "url": "https://mining.com.au/asx-gold-stocks/",
+      "image": "https://mining.com.au/wp-content/uploads/2026/12/Gold-iStock-scaled.jpg",
       "country": "AU",
       "category": "gold"
     },
@@ -702,21 +692,21 @@
       "category": "gold"
     },
     {
+      "source": "Mitrade",
+      "title": "Where to Buy Gold in Australia in 2026: Is Now a Good Time? - Mitrade",
+      "summary": "Where to Buy Gold in Australia in 2026: Is Now a Good Time? Mitrade",
+      "published": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "url": "https://www.mitrade.com/au/insights/commodity/gold/where-to-buy-gold",
+      "image": "https://tw.mitrade.com/cms_uploads/img/20250224/1f53282409af91df2ba3a1e5e668503e.jpg",
+      "country": "AU",
+      "category": "gold"
+    },
+    {
       "source": "Invezz",
       "title": "Gold price today: bullion falls below $3,700 on global rate hike fears - Invezz",
       "summary": "Gold price today: bullion falls below $3,700 on global rate hike fears Invezz",
       "published": "Fri, 18 Dec 2026 10:56:43 GMT",
       "url": "https://invezz.com/au/news/2026/12/18/gold-price-today-bullion-falls-below-dollar3700-on-global-rate-hike-fears/",
-      "image": "",
-      "country": "AU",
-      "category": "gold"
-    },
-    {
-      "source": "InvestorDaily",
-      "title": "Record gold prices reshape Australian investors’ demand for bullion - InvestorDaily",
-      "summary": "Record gold prices reshape Australian investors’ demand for bullion InvestorDaily",
-      "published": "Thu, 30 Apr 2026 07:00:00 GMT",
-      "url": "https://www.investordaily.com.au/record-gold-prices-reshape-australian-investors-demand-for-bullion/",
       "image": "",
       "country": "AU",
       "category": "gold"
@@ -732,12 +722,12 @@
       "category": "weather"
     },
     {
-      "source": "World Economic Forum",
-      "title": "How Japan is preparing for the extreme heat of summer 2026 - World Economic Forum",
-      "summary": "How Japan is preparing for the extreme heat of summer 2026 World Economic Forum",
-      "published": "Fri, 12 Jun 2026 07:00:00 GMT",
-      "url": "https://www.weforum.org/stories/climate-action-and-waste-reduction/japan-extreme-heat-summer-2026",
-      "image": "",
+      "source": "株式会社ウェザーニューズ",
+      "title": "Weather & Climate Forecast Conference 2026 December - ウェザーニューズ - 株式会社ウェザーニューズ",
+      "summary": "Weather & Climate Forecast Conference 2026 December - ウェザーニューズ 株式会社ウェザーニューズ",
+      "published": "Tue, 15 Dec 2026 20:54:32 GMT",
+      "url": "https://wxtech.weathernews.com/event/20261215-wcfc-en/",
+      "image": "https://gvs.weathernews.jp/wxtech_cms/EN_WCFC_202612_4_54af05be33.jpg",
       "country": "JP",
       "category": "weather"
     },
@@ -765,39 +755,39 @@
       "source": "The New York Times",
       "title": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs - The New York Times",
       "summary": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs The New York Times",
-      "published": "Tue, 22 Dec 2026 11:34:55 GMT",
+      "published": "Tue, 22 Dec 2026 15:54:21 GMT",
       "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
       "image": "",
       "country": "JP",
       "category": "country"
     },
     {
+      "source": "CGTN",
+      "title": "The historical betrayal of Japan's new security documents - CGTN",
+      "summary": "The historical betrayal of Japan's new security documents CGTN",
+      "published": "Wed, 23 Dec 2026 05:16:49 GMT",
+      "url": "https://news.cgtn.com/news/2026-12-23/The-historical-betrayal-of-Japan-s-new-security-documents-1T6zUbHt6co/p.html",
+      "image": "https://news.cgtn.com/news/2026-12-23/The-historical-betrayal-of-Japan-s-new-security-documents-1T6zUbHt6co/img/8836513b132a4350a5b778fcd819d62f/8836513b132a4350a5b778fcd819d62f-1920.png?t=20261223131651181",
+      "country": "JP",
+      "category": "country"
+    },
+    {
       "source": "Al Jazeera",
-      "title": "Is Japan’s $410bn defence overhaul aimed at countering China? - Al Jazeera",
-      "summary": "Is Japan’s $410bn defence overhaul aimed at countering China? Al Jazeera",
-      "published": "Tue, 22 Dec 2026 10:43:06 GMT",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2566d107-1797613265.jpg?resize=1920%2C1440",
+      "title": "Drones, arms exports: What’s in Japan’s new national security strategy? - Al Jazeera",
+      "summary": "Drones, arms exports: What’s in Japan’s new national security strategy? Al Jazeera",
+      "published": "Fri, 18 Dec 2026 20:49:23 GMT",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2563a17549-1797612449.jpg?resize=1920%2C1440",
       "country": "JP",
       "category": "country"
     },
     {
       "source": "Reuters",
-      "title": "Japan's navy is set to shrink. Can drones fill the gap? - Reuters",
-      "summary": "Japan's navy is set to shrink. Can drones fill the gap? Reuters",
-      "published": "Tue, 22 Dec 2026 08:29:57 GMT",
-      "url": "https://www.reuters.com/world/asia-pacific/japans-navy-is-set-shrink-can-drones-fill-gap-2026-12-22/",
+      "title": "Japan defence minister faces scrutiny over death of soldier in suspected beating - Reuters",
+      "summary": "Japan defence minister faces scrutiny over death of soldier in suspected beating Reuters",
+      "published": "Tue, 22 Dec 2026 08:17:40 GMT",
+      "url": "https://www.reuters.com/world/japan-defence-minister-faces-scrutiny-over-death-soldier-suspected-beating-2026-12-22/",
       "image": "",
-      "country": "JP",
-      "category": "country"
-    },
-    {
-      "source": "Japan Wire by Kyodo News",
-      "title": "FOCUS: Separate trips, hotel stays reshape Japan's New Year homecomings - Japan Wire by Kyodo News",
-      "summary": "FOCUS: Separate trips, hotel stays reshape Japan's New Year homecomings Japan Wire by Kyodo News",
-      "published": "Tue, 22 Dec 2026 08:06:00 GMT",
-      "url": "https://english.kyodonews.net/articles/-/95306",
-      "image": "https://english-kyodo.ismcdn.jp/mwimgs/9/1/1200x/img_91c2a2efc34ba201b6984b87d60c0dd61571999.jpg",
       "country": "JP",
       "category": "country"
     },
@@ -822,12 +812,12 @@
       "category": "stocks"
     },
     {
-      "source": "Yahoo Finance",
-      "title": "3 Japanese Financial Stocks for Higher Rates and SME Credit Stress - Yahoo Finance",
-      "summary": "3 Japanese Financial Stocks for Higher Rates and SME Credit Stress Yahoo Finance",
-      "published": "Mon, 21 Dec 2026 20:06:53 GMT",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-japanese-financial-stocks-higher-200653326.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/e78f82a42143cced3c65d700e81ace045c7537c69afbdf15da6bdb205ae98c3a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F1fa46f6a208062a2656f86aef934ca1a.jpg",
+      "source": "The Economic Times",
+      "title": "Japan's Nikkei falls for second session as US chip stocks slump - The Economic Times",
+      "summary": "Japan's Nikkei falls for second session as US chip stocks slump The Economic Times",
+      "published": "Wed, 23 Dec 2026 04:04:47 GMT",
+      "url": "https://m.economictimes.com/markets/us-stocks/news/japans-nikkei-falls-for-second-session-as-us-chip-stocks-slump/articleshow/136968706.cms",
+      "image": "",
       "country": "JP",
       "category": "stocks"
     },
@@ -892,12 +882,12 @@
       "category": "weather"
     },
     {
-      "source": "Green Central Banking",
-      "title": "Singapore’s central bank conducts first scenario analysis on physical climate risks - Green Central Banking",
-      "summary": "Singapore’s central bank conducts first scenario analysis on physical climate risks Green Central Banking",
-      "published": "Fri, 24 Jul 2026 07:00:00 GMT",
-      "url": "https://greencentralbanking.com/2026/07/24/singapores-central-bank-first-climate-scenario-analysis-physical-risks/",
-      "image": "https://greencentralbanking.com/wp-content/uploads/2026/07/14156347614_9aa568d75a_c.jpg",
+      "source": "World Meteorological Organization WMO",
+      "title": "El Niño set to become very strong, raising risks of extreme weather into 2027 - World Meteorological Organization WMO",
+      "summary": "El Niño set to become very strong, raising risks of extreme weather into 2027 World Meteorological Organization WMO",
+      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+      "url": "https://wmo.int/media/press-release/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027",
+      "image": "",
       "country": "SG",
       "category": "weather"
     },
@@ -923,41 +913,31 @@
     },
     {
       "source": "The Business Times",
-      "title": "CBRE veteran David McKellar to join Knight Frank Singapore as CEO - The Business Times",
-      "summary": "CBRE veteran David McKellar to join Knight Frank Singapore as CEO The Business Times",
-      "published": "Mon, 21 Dec 2026 13:41:00 GMT",
-      "url": "https://www.businesstimes.com.sg/property/cbre-veteran-david-mckellar-join-knight-frank-singapore-ceo",
-      "image": "https://cassette.sphdigital.com.sg/image/businesstimes/e6a09845d3f80c50a9fb8ae27ce84b1441ca5c1a6b305200ae06acd4f55b2409?t=og&f=webp&w=240",
+      "title": "Singapore chocolatier Janice Wong’s latest venture is an AI-backed app for the kitchen - The Business Times",
+      "summary": "Singapore chocolatier Janice Wong’s latest venture is an AI-backed app for the kitchen The Business Times",
+      "published": "Wed, 23 Dec 2026 04:00:00 GMT",
+      "url": "https://www.businesstimes.com.sg/singapore/smes/singapore-chocolatier-janice-wongs-latest-venture-ai-backed-app-kitchen",
+      "image": "https://cassette.sphdigital.com.sg/image/businesstimes/c69ecfd69b96b58652d086aeadb71e032f5707c29573e75c7021492345c12bef?t=og&f=webp&w=240",
+      "country": "SG",
+      "category": "country"
+    },
+    {
+      "source": "AsiaOne.com",
+      "title": "'No empathy': Shiba Inu allegedly caged outdoors in Eunos under direct sunlight, enrages netizens - AsiaOne.com",
+      "summary": "'No empathy': Shiba Inu allegedly caged outdoors in Eunos under direct sunlight, enrages netizens AsiaOne.com",
+      "published": "Tue, 22 Dec 2026 23:30:00 GMT",
+      "url": "https://www.asiaone.com/singapore/shiba-inu-caged-outdoors-eunos-avs",
+      "image": "https://www.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Dec2026/221226_shibainuoutdoors_fb.jpg?itok=ahVLNsch",
       "country": "SG",
       "category": "country"
     },
     {
       "source": "联合早报",
-      "title": "Training participation rate among Singapore residents rose to 54.8% last year - 联合早报",
-      "summary": "Training participation rate among Singapore residents rose to 54.8% last year 联合早报",
-      "published": "Tue, 22 Dec 2026 13:26:51 GMT",
-      "url": "https://www.zaobao.com.sg/en/news/singapore/training-participation-rate-among-singapore-residents-rose-54-8-last-year",
-      "image": "https://cassette.sphdigital.com.sg/image/zaobao/aef7df78d48d4e96287f1b8870ab6f8a9e4b852b905f7bcb511694a55f7fc53d",
-      "country": "SG",
-      "category": "country"
-    },
-    {
-      "source": "Singapore Exchange (SGX)",
-      "title": "Technology Sector Trading Value Triples, Semiconductor Stocks Led 2026 Gains - Singapore Exchange (SGX)",
-      "summary": "Technology Sector Trading Value Triples, Semiconductor Stocks Led 2026 Gains Singapore Exchange (SGX)",
-      "published": "Mon, 21 Dec 2026 08:39:03 GMT",
-      "url": "https://www.sgx.com/research-education/market-updates/20261221-technology-sector-trading-value-triples-semiconductor",
-      "image": "",
-      "country": "SG",
-      "category": "stocks"
-    },
-    {
-      "source": "联合早报",
-      "title": "Singapore tech stocks deliver 29% total return year to date despite sharp fourth-quarter pullback - 联合早报",
-      "summary": "Singapore tech stocks deliver 29% total return year to date despite sharp fourth-quarter pullback 联合早报",
-      "published": "Mon, 21 Dec 2026 10:12:16 GMT",
-      "url": "https://www.zaobao.com.sg/en/finance/singapore/singapore-tech-stocks-deliver-29-total-return-year-date-despite-sharp-fourth-quarter-pullback",
-      "image": "https://cassette.sphdigital.com.sg/image/zaobao/cc739fe081bf25e83c9692dc89aa5bbb67b368fcf6918a91a3e50cb2b6df89bc",
+      "title": "Stocks to watch on Wednesday - 联合早报",
+      "summary": "Stocks to watch on Wednesday 联合早报",
+      "published": "Wed, 23 Dec 2026 01:20:45 GMT",
+      "url": "https://www.zaobao.com.sg/en/finance/singapore/stocks-watch-wednesday5?ref=today-newsen-section-card-1",
+      "image": "https://cassette.sphdigital.com.sg/image/zaobao/5b1d15822e8ff34ba6b6d233cc23bc60050afc8757f96b0b743311d357cc2272",
       "country": "SG",
       "category": "stocks"
     },
@@ -1032,22 +1012,22 @@
       "category": "weather"
     },
     {
-      "source": "The New York Times",
-      "title": "Storms Forecast to Bring Heavy Rain Across the Middle East - The New York Times",
-      "summary": "Storms Forecast to Bring Heavy Rain Across the Middle East The New York Times",
+      "source": "The Washington Post",
+      "title": "Rare Middle East storm could bring floods, damaging winds and tornadoes - The Washington Post",
+      "summary": "Rare Middle East storm could bring floods, damaging winds and tornadoes The Washington Post",
       "published": "Wed, 25 Mar 2026 07:00:00 GMT",
-      "url": "https://www.nytimes.com/2026/03/25/weather/iran-uae-storm-flooding-rain.html",
+      "url": "https://www.washingtonpost.com/weather/2026/03/24/middle-east-storm-flooding-tornado-iran-dubai/",
       "image": "",
       "country": "AE",
       "category": "weather"
     },
     {
-      "source": "Common Dreams",
-      "title": "Sanders and Ansari Lead Demand for US to Block Nusseibeh as UN Secretary-General - Common Dreams",
-      "summary": "Sanders and Ansari Lead Demand for US to Block Nusseibeh as UN Secretary-General Common Dreams",
-      "published": "Tue, 22 Dec 2026 18:32:40 GMT",
-      "url": "https://www.commondreams.org/news/lana-nusseibeh",
-      "image": "https://www.commondreams.org/media-library/image.jpg?id=68984829&width=1200&height=600&coordinates=0%2C166%2C0%2C167",
+      "source": "Bloomberg.com",
+      "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market - Bloomberg.com",
+      "summary": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market Bloomberg.com",
+      "published": "Wed, 23 Dec 2026 02:34:00 GMT",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/european-gas-edges-higher-as-traders-weigh-mideast-developments",
+      "image": "",
       "country": "AE",
       "category": "country"
     },
@@ -1062,22 +1042,22 @@
       "category": "country"
     },
     {
-      "source": "Euronews.com",
-      "title": "Iran accuses UAE of 'interference' after ex-commander's strike claims - Euronews.com",
-      "summary": "Iran accuses UAE of 'interference' after ex-commander's strike claims Euronews.com",
-      "published": "Mon, 21 Dec 2026 13:36:41 GMT",
-      "url": "https://www.euronews.com/2026/12/21/iran-accuses-uae-of-interference-after-ex-commanders-strike-claims",
-      "image": "https://images.euronews.com/articles/stories/10/04/33/27/1200x675_cmsv2_1a36b5ac-6874-5ee7-856e-577e422cff1c-10043327.jpg",
-      "country": "AE",
-      "category": "country"
-    },
-    {
       "source": "Iran International",
       "title": "Iran threatens retaliation after ex-UAE commander claims strikes on Tehran - Iran International",
       "summary": "Iran threatens retaliation after ex-UAE commander claims strikes on Tehran Iran International",
       "published": "Tue, 22 Dec 2026 01:25:22 GMT",
       "url": "https://www.iranintl.com/en/202612227969",
       "image": "https://i.iranintl.com/images/rdk9umy0/production/9eaaa9e00b3cffc81b10fcdd501f9ff4a9ca66c7-1200x800.png?rect=0,85,1200,630&w=1200&h=630&q=66&fit=max&auto=format",
+      "country": "AE",
+      "category": "country"
+    },
+    {
+      "source": "Radio Free Europe/Radio Liberty",
+      "title": "Iran Presses UAE Over Ex-Commander's Air Raid Claims - Radio Free Europe/Radio Liberty",
+      "summary": "Iran Presses UAE Over Ex-Commander's Air Raid Claims Radio Free Europe/Radio Liberty",
+      "published": "Mon, 21 Dec 2026 11:12:04 GMT",
+      "url": "https://www.rferl.org/a/iran-uae-attack-tehran-us-war/33924960.html",
+      "image": "https://gdb.rferl.org/DBD08D84-3989-4ECE-9A7C-5FA2B6FA8A1F.jpg",
       "country": "AE",
       "category": "country"
     },
@@ -1112,12 +1092,12 @@
       "category": "stocks"
     },
     {
-      "source": "Reuters",
-      "title": "UAE stocks fall as US-Iran deadlock weighs - Reuters",
-      "summary": "UAE stocks fall as US-Iran deadlock weighs Reuters",
-      "published": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "url": "https://www.reuters.com/world/middle-east/uae-stocks-fall-us-iran-deadlock-weighs-2026-10-02/",
-      "image": "",
+      "source": "The National",
+      "title": "UAE launches unified stock market index for DFM and ADX investors - The National",
+      "summary": "UAE launches unified stock market index for DFM and ADX investors The National",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "url": "https://www.thenationalnews.com/business/markets/2026/12/10/uae-launches-unified-stock-markets-index-for-dfm-and-adx-investors/",
+      "image": "https://www.thenationalnews.com/resizer/v2/5SXTB22T6BHQXFTXSAPWELWADY.jpg?auth=2247990d0d9d320c356ac7d73d90fdadeac83a680909ff59f08f9d26b204ce92&smart=true&width=1200&height=630",
       "country": "AE",
       "category": "stocks"
     },
@@ -1162,12 +1142,22 @@
       "category": "gold"
     },
     {
+      "source": "Nature",
+      "title": "LOCC-GER - A georeferenced local climate policy database for Germany - Nature",
+      "summary": "LOCC-GER - A georeferenced local climate policy database for Germany Nature",
+      "published": "Wed, 07 Oct 2026 07:00:00 GMT",
+      "url": "https://www.nature.com/articles/s41597-026-08183-2",
+      "image": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41597-026-08183-2/MediaObjects/41597_2026_8183_Fig1_HTML.png",
+      "country": "DE",
+      "category": "weather"
+    },
+    {
       "source": "DW.com",
-      "title": "Climate change: Heat wave costs the German economy billions - DW.com",
-      "summary": "Climate change: Heat wave costs the German economy billions DW.com",
-      "published": "Wed, 24 Jun 2026 07:00:00 GMT",
-      "url": "https://www.dw.com/en/climate-change-heat-wave-costs-the-german-economy-billions/a-77694558",
-      "image": "https://static.dw.com/image/77635920_6.jpg",
+      "title": "Germany slips in climate protection rankings as other countries make gains - DW.com",
+      "summary": "Germany slips in climate protection rankings as other countries make gains DW.com",
+      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "url": "https://www.dw.com/en/germany-slips-in-climate-protection-rankings-as-other-countries-make-gains/a-79913635",
+      "image": "https://static.dw.com/image/70822465_6.jpg",
       "country": "DE",
       "category": "weather"
     },
@@ -1182,20 +1172,10 @@
       "category": "weather"
     },
     {
-      "source": "Al Jazeera",
-      "title": "Germany records new all-time temperature high as Europe heatwave moves east - Al Jazeera",
-      "summary": "Germany records new all-time temperature high as Europe heatwave moves east Al Jazeera",
-      "published": "Sat, 27 Jun 2026 07:00:00 GMT",
-      "url": "https://www.aljazeera.com/news/2026/6/27/germany-braces-for-record-breaking-temperatures-as-heatwave-moves-east",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/06/ap_6a3f79181a87f-1782544664.jpg?resize=1920%2C1440",
-      "country": "DE",
-      "category": "weather"
-    },
-    {
-      "source": "dw.com",
-      "title": "Merz rejects joint federal-state working group on banning AfD, says states can act alone - dw.com",
-      "summary": "Merz rejects joint federal-state working group on banning AfD, says states can act alone dw.com",
-      "published": "Tue, 22 Dec 2026 08:41:28 GMT",
+      "source": "DW.com",
+      "title": "Merz rejects joint federal-state working group on banning AfD, says states can act alone - DW.com",
+      "summary": "Merz rejects joint federal-state working group on banning AfD, says states can act alone DW.com",
+      "published": "Tue, 22 Dec 2026 11:01:19 GMT",
       "url": "https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512",
       "image": "https://static.dw.com/image/80170728_6.jpg",
       "country": "DE",
@@ -1205,7 +1185,7 @@
       "source": "Bloomberg.com",
       "title": "Germany’s Debt Binge Puts Its Coveted AAA Rating to the Test - Bloomberg.com",
       "summary": "Germany’s Debt Binge Puts Its Coveted AAA Rating to the Test Bloomberg.com",
-      "published": "Tue, 22 Dec 2026 22:31:58 GMT",
+      "published": "Wed, 23 Dec 2026 04:32:01 GMT",
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/germany-s-credit-rating-could-be-put-to-the-test-in-2027",
       "image": "",
       "country": "DE",
@@ -1252,16 +1232,6 @@
       "category": "stocks"
     },
     {
-      "source": "Morningstar",
-      "title": "Germany Leads European Stock Market Declines in September - Morningstar",
-      "summary": "Germany Leads European Stock Market Declines in September Morningstar",
-      "published": "Thu, 08 Oct 2026 07:00:00 GMT",
-      "url": "https://global.morningstar.com/en-gb/stocks/germany-leads-european-stock-market-declines-september",
-      "image": "",
-      "country": "DE",
-      "category": "stocks"
-    },
-    {
       "source": "Yahoo Finance",
       "title": "3 Utility Stocks for Germany’s Power Gap Including Uniper Stock - Yahoo Finance",
       "summary": "3 Utility Stocks for Germany’s Power Gap Including Uniper Stock Yahoo Finance",
@@ -1272,10 +1242,20 @@
       "category": "stocks"
     },
     {
+      "source": "Morningstar",
+      "title": "Germany Leads European Stock Market Declines in September - Morningstar",
+      "summary": "Germany Leads European Stock Market Declines in September Morningstar",
+      "published": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "url": "https://global.morningstar.com/en-gb/stocks/germany-leads-european-stock-market-declines-september",
+      "image": "",
+      "country": "DE",
+      "category": "stocks"
+    },
+    {
       "source": "BullionVault",
       "title": "Central Bank Gold Reserves By Country | Map - BullionVault",
       "summary": "Central Bank Gold Reserves By Country | Map BullionVault",
-      "published": "Mon, 17 Aug 2026 07:00:00 GMT",
+      "published": "Thu, 01 Jan 1970 00:00:00 GMT",
       "url": "https://www.bullionvault.com/gold-news/infographics/which-country-owns-most-gold-gold-reserves-nation",
       "image": "https://www.bullionvault.com/images/homepage/gold-bars-in-vault.png",
       "country": "DE",
@@ -1342,16 +1322,6 @@
       "category": "weather"
     },
     {
-      "source": "CIDRAP",
-      "title": "New Public Health Alerts report highlights 2 MERS cases in France - CIDRAP",
-      "summary": "New Public Health Alerts report highlights 2 MERS cases in France CIDRAP",
-      "published": "Tue, 22 Dec 2026 15:02:00 GMT",
-      "url": "https://www.cidrap.umn.edu/mers-cov/new-public-health-alerts-report-highlights-2-mers-cases-france",
-      "image": "",
-      "country": "FR",
-      "category": "country"
-    },
-    {
       "source": "AFP.com",
       "title": "French cities stage new cleanup after protest clashes - AFP.com",
       "summary": "French cities stage new cleanup after protest clashes AFP.com",
@@ -1362,11 +1332,11 @@
       "category": "country"
     },
     {
-      "source": "Breakingviews",
-      "title": "France’s next president will choose austerity - Breakingviews",
-      "summary": "France’s next president will choose austerity Breakingviews",
-      "published": "Tue, 22 Dec 2026 07:24:25 GMT",
-      "url": "https://www.breakingviews.com/columns/considered-view/frances-next-president-will-choose-austerity-2026-12-22/",
+      "source": "CIDRAP",
+      "title": "New Public Health Alerts report highlights 2 MERS cases in France - CIDRAP",
+      "summary": "New Public Health Alerts report highlights 2 MERS cases in France CIDRAP",
+      "published": "Tue, 22 Dec 2026 15:02:00 GMT",
+      "url": "https://www.cidrap.umn.edu/mers-cov/new-public-health-alerts-report-highlights-2-mers-cases-france",
       "image": "",
       "country": "FR",
       "category": "country"
@@ -1377,6 +1347,16 @@
       "summary": "Macron suggests new multinational mission in Lebanon after UNIFIL withdrawal Reuters",
       "published": "Tue, 22 Dec 2026 08:28:21 GMT",
       "url": "https://www.reuters.com/world/middle-east/frances-macron-visit-french-un-troops-deployed-south-lebanon-2026-12-21/",
+      "image": "",
+      "country": "FR",
+      "category": "country"
+    },
+    {
+      "source": "Breakingviews",
+      "title": "France’s next president will choose austerity - Breakingviews",
+      "summary": "France’s next president will choose austerity Breakingviews",
+      "published": "Tue, 22 Dec 2026 07:24:25 GMT",
+      "url": "https://www.breakingviews.com/columns/considered-view/frances-next-president-will-choose-austerity-2026-12-22/",
       "image": "",
       "country": "FR",
       "category": "country"
@@ -1420,36 +1400,6 @@
       "image": "",
       "country": "FR",
       "category": "stocks"
-    },
-    {
-      "source": "BullionVault",
-      "title": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves - BullionVault",
-      "summary": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves BullionVault",
-      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-china-central-bank-120720261",
-      "image": "https://www.bullionvault.com/gold-news/sites/default/files/inline-images/2026-12-07-pboc-gold-purchases.png",
-      "country": "FR",
-      "category": "gold"
-    },
-    {
-      "source": "GoldBroker",
-      "title": "Should the Bank of France’s Gold Be Used to Repay the Public Debt? - GoldBroker",
-      "summary": "Should the Bank of France’s Gold Be Used to Repay the Public Debt? GoldBroker",
-      "published": "Thu, 10 Sep 2026 07:00:00 GMT",
-      "url": "https://goldbroker.com/news/should-bank-of-france-gold-be-used-repay-public-debt-3750",
-      "image": "https://goldbroker.com/_api/media/file/6aa2448ca2b5b971721012.jpg?prefix=production",
-      "country": "FR",
-      "category": "gold"
-    },
-    {
-      "source": "Yahoo Finance",
-      "title": "France pulled $15B in gold from US vaults, and more European countries may follow. Is a global currency shift coming? - Yahoo Finance",
-      "summary": "France pulled $15B in gold from US vaults, and more European countries may follow. Is a global currency shift coming? Yahoo Finance",
-      "published": "Sat, 18 Jul 2026 07:00:00 GMT",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/france-pulled-15b-gold-us-134500746.html",
-      "image": "https://s.yimg.com/lo/mysterio/api/80854784954f29e7cc73f48c5c503318615087f61522b76a7cd2846919dd9f4e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoneywise_ecomm_711%2Fe32489864a2fc1564e87d3681bf8a345",
-      "country": "FR",
-      "category": "gold"
     }
   ]
 }
